@@ -1,0 +1,47 @@
+{
+  "order": 2,
+  "art": "motorbike",
+  "name": "Thi sát hạch bằng lái xe máy hạng A1",
+  "short": "Hạng A1 (xe máy)",
+  "summary": "Bộ 250 câu hỏi lý thuyết hạng A1 và A, chọn từ bộ 600 câu chính thức (Cục CSGT, áp dụng từ 01/06/2025), và đề thi thử theo cấu trúc sát hạch hạng A1.",
+  "source": "250 câu hỏi dùng cho sát hạch lái xe mô tô hạng A1, A theo Công văn 2262/CSGT-P5 Phụ lục 1, nguyên văn từ bộ 600 câu hỏi của Cục Cảnh sát giao thông (2025)",
+  "chapters": [
+    { "id": 1, "short": "Quy tắc GTĐB", "name": "Quy định chung và quy tắc giao thông đường bộ" },
+    { "id": 2, "short": "Văn hóa, đạo đức", "name": "Văn hóa giao thông, đạo đức người lái xe" },
+    { "id": 3, "short": "Kỹ thuật lái", "name": "Kỹ thuật lái xe" },
+    { "id": 4, "short": "Biển báo", "name": "Báo hiệu đường bộ" },
+    { "id": 5, "short": "Sa hình", "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông" }
+  ],
+  "rules": [
+    {
+      "id": "tt12-2025",
+      "name": "Thông tư 12/2025/TT-BCA",
+      "effective": "2025-06-01",
+      "source": "Thông tư 12/2025/TT-BCA Phụ lục II mục A.I.2.2, A.I.3.1 (giữ hiệu lực tới 28/02/2027 theo Thông tư 108/2026/TT-BCA Điều 41 khoản 6); bộ 250 câu và cấu trúc đề theo Công văn 2262/CSGT-P5 mục I.2.3, II.5, III.1 và Phụ lục 1",
+      "questions": 25,
+      "minutes": 19,
+      "passMark": 21,
+      "criticalFails": true,
+      "draw": [
+        { "from": "critical", "count": 1 },
+        { "chapter": 1, "count": 8 },
+        { "chapter": 2, "count": 1 },
+        { "chapter": 3, "count": 1 },
+        { "chapter": 4, "count": 8 },
+        { "chapter": 5, "count": 6 }
+      ]
+    },
+    {
+      "id": "tt108-2026",
+      "name": "Thông tư 108/2026/TT-BCA",
+      "effective": "2027-03-01",
+      "source": "Thông tư 108/2026/TT-BCA Phụ lục I mục A.I.2.3, A.I.3.1; Điều 41 khoản 2",
+      "questions": 40,
+      "minutes": 27,
+      "passMark": 36,
+      "criticalFails": false,
+      "draw": null
+    }
+  ],
+  "simulator": null
+}

@@ -1,0 +1,37 @@
+# lms-data
+
+Dữ liệu module cho một nền tảng luyện thi lý thuyết: mỗi thư mục là một module (`module.json`, `questions.json`, `images/`), `index.json` liệt kê các module trang sẽ nạp. Repo này chỉ có dữ liệu, không có code; câu hỏi không biết gì về giao diện, và giao diện cũng chẳng cần biết câu hỏi đến từ đâu, miễn là đúng.
+
+## Module
+
+| Thư mục | Nội dung |
+|---|---|
+| `b/` | Thi sát hạch bằng lái xe hạng B (số sàn và số tự động thi chung phần lý thuyết): bộ 600 câu (Công văn 2262/CSGT-P5, từ 01/06/2025), các bộ luật thi theo ngày hiệu lực |
+| `a1/` | Thi sát hạch bằng lái xe máy hạng A1: 250 câu chọn từ bộ 600 (Công văn 2262 Phụ lục 1), 20 câu điểm liệt; `source600` là số câu trong bộ 600 |
+
+## Lược đồ
+
+- `module.json`: `order`, `art`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name }]`, `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, draw }`), `simulator`.
+- `questions.json`: `[{ id, chapter, text, options, answer, critical, image }]`; `id` liên tục từ 1, `answer` là số thứ tự (từ 1) của đáp án đúng, `image` là tên tệp trong `images/` hoặc `null`; hình xuất ở mật độ 2x.
+
+## Sửa dữ liệu
+
+- Câu hỏi và đáp án giữ **nguyên văn** bộ chính thức; sửa một câu phải dẫn văn bản chính thức trong commit hoặc PR.
+- Luật thi mới là một **bộ luật mới** có `effective` riêng trong `rules`, không sửa bộ đã ban hành. Chưa có cấu trúc đề thì `draw: null`, đừng tự đoán.
+
+## Nguồn
+
+Câu hỏi, đáp án (theo gạch chân trong bản chính thức) và hình minh họa trích trực tiếp từ tài liệu *600 câu hỏi dùng cho sát hạch lái xe cơ giới đường bộ* của Cục Cảnh sát giao thông (2025), đăng tại [csgt.bocongan.gov.vn](https://csgt.bocongan.gov.vn/van-ban/bo-600-cau-hoi-dung-cho-sat-hach-lai-xe-co-gioi-duong-bo). Danh sách câu điểm liệt và nhóm 250 câu hạng A1, A theo [Công văn 2262/CSGT-P5](https://csgt.bocongan.gov.vn/van-ban/cong-van-huong-dan-su-dung-bo-cau-hoi-sat-hach-gplx). Luật thi theo Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA.
+
+Nội dung giữ nguyên văn bản chính thức, kể cả vài lỗi gõ dấu cách có sẵn trong đó (câu 16, 554, 566). Hình được xuất ở độ phân giải gấp đôi khổ trang: hiển thị ở mật độ 2x.
+
+## Giấy phép
+
+© 2026 Dat Nguyen ([datnguye](https://github.com/datnguye)). Dữ liệu và hình trong repo này phát hành theo **[CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.vi)** (`LICENSE`):
+
+- **Được** sao chép và chia sẻ lại, kể cả cho mục đích thương mại, miễn là **ghi nguồn**: `Dữ liệu: lms-data của datnguye (https://github.com/datnguye/lms-data), CC BY-ND 4.0`.
+- **Không được** phân phối bản đã chỉnh sửa, kể cả việc **gỡ hay che watermark `© datnguye`** trên hình.
+- Cần bản hình **không watermark**: liên hệ maintainer và ủng hộ **$39** qua [BuyMeACoffee](https://www.buymeacoffee.com/datnguye). Dê sẽ gửi bạn bản sạch sẽ, kèm một cái gật đầu biết ơn.
+
+Nội dung câu hỏi gốc là văn bản hành chính của nhà nước (Luật Sở hữu trí tuệ, Điều 15), không ai giữ bản quyền; giấy phép trên áp cho phần trích xuất, cấu trúc dữ liệu và hình đã xử lý của repo này.
+

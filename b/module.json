@@ -1,0 +1,49 @@
+{
+  "order": 1,
+  "art": "car",
+  "name": "Thi sát hạch bằng lái xe hạng B",
+  "short": "Hạng B",
+  "summary": "Bộ 600 câu hỏi lý thuyết chính thức (Cục CSGT, áp dụng từ 01/06/2025) và đề thi thử theo cấu trúc sát hạch hạng B, dùng chung cho xe số sàn và số tự động.",
+  "source": "600 câu hỏi dùng cho sát hạch lái xe cơ giới đường bộ, Cục Cảnh sát giao thông (2025), ban hành kèm Công văn 2262/CSGT-P5",
+  "chapters": [
+    { "id": 1, "short": "Quy tắc GTĐB", "name": "Quy định chung và quy tắc giao thông đường bộ" },
+    { "id": 2, "short": "Văn hóa, đạo đức", "name": "Văn hóa giao thông, đạo đức người lái xe, kỹ năng phòng cháy, chữa cháy và cứu hộ, cứu nạn" },
+    { "id": 3, "short": "Kỹ thuật lái", "name": "Kỹ thuật lái xe" },
+    { "id": 4, "short": "Cấu tạo, sửa chữa", "name": "Cấu tạo và sửa chữa" },
+    { "id": 5, "short": "Biển báo", "name": "Báo hiệu đường bộ" },
+    { "id": 6, "short": "Sa hình", "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông" }
+  ],
+  "rules": [
+    {
+      "id": "tt12-2025",
+      "name": "Thông tư 12/2025/TT-BCA",
+      "effective": "2025-06-01",
+      "source": "Thông tư 12/2025/TT-BCA Phụ lục IV mục A (giữ hiệu lực tới 28/02/2027 theo Thông tư 108/2026/TT-BCA Điều 41 khoản 6); bộ 600 câu và cấu trúc đề theo Công văn 2262/CSGT-P5 mục II.1, III.1",
+      "questions": 30,
+      "minutes": 20,
+      "passMark": 27,
+      "criticalFails": true,
+      "draw": [
+        { "from": "critical", "count": 1 },
+        { "chapter": 1, "count": 8 },
+        { "chapter": 2, "count": 1 },
+        { "chapter": 3, "count": 1 },
+        { "chapter": 4, "count": 1 },
+        { "chapter": 5, "count": 9 },
+        { "chapter": 6, "count": 9 }
+      ]
+    },
+    {
+      "id": "tt108-2026",
+      "name": "Thông tư 108/2026/TT-BCA",
+      "effective": "2027-03-01",
+      "source": "Thông tư 108/2026/TT-BCA Phụ lục III mục A.II.3.1, A.III.1; Điều 41 khoản 2",
+      "questions": 50,
+      "minutes": 33,
+      "passMark": 45,
+      "criticalFails": false,
+      "draw": null
+    }
+  ],
+  "simulator": null
+}
