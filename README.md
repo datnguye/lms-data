@@ -6,13 +6,14 @@ Dữ liệu module cho một nền tảng luyện thi lý thuyết: mỗi thư m
 
 | Thư mục | Nội dung |
 |---|---|
-| `b/` | Thi sát hạch bằng lái xe hạng B (số sàn và số tự động thi chung phần lý thuyết): bộ 600 câu (Công văn 2262/CSGT-P5, từ 01/06/2025), các bộ luật thi theo ngày hiệu lực |
+| `b/` | Thi sát hạch bằng lái xe hạng B (số sàn và số tự động thi chung phần lý thuyết): bộ 600 câu (Công văn 2262/CSGT-P5, từ 01/06/2025), các bộ luật thi theo ngày hiệu lực; sa hình: bộ luật và bảng lỗi (`module.json` › `simulator`), sân mẫu loại 2 cùng lần thi tự động (`course.json`), khẩu lệnh máy chấm (`voice/*.mp3`) |
 | `a1/` | Thi sát hạch bằng lái xe máy hạng A1: 250 câu chọn từ bộ 600 (Công văn 2262 Phụ lục 1), 20 câu điểm liệt; `source600` là số câu trong bộ 600 |
 
 ## Lược đồ
 
 - `module.json`: `order`, `art`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name }]`, `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, draw }`), `simulator`.
 - `questions.json`: `[{ id, chapter, text, options, answer, critical, image }]`; `id` liên tục từ 1, `answer` là số thứ tự (từ 1) của đáp án đúng, `image` là tên tệp trong `images/` hoặc `null`; hình xuất ở mật độ 2x.
+- `course.json` và `voice/` (khi `simulator` khác `null`): hình học sân, kịch bản lần thi tự động và một tệp MP3 cho mỗi câu máy chấm đọc. Lược đồ đầy đủ ở đặc tả của [lms-driver](https://github.com/datnguye/lms-driver) (mục *Sa hình của module*).
 
 ## Sửa dữ liệu
 
@@ -32,6 +33,8 @@ Nội dung giữ nguyên văn bản chính thức, kể cả vài lỗi gõ dấ
 - **Được** sao chép và chia sẻ lại, kể cả cho mục đích thương mại, miễn là **ghi nguồn**: `Dữ liệu: lms-data của datnguye (https://github.com/datnguye/lms-data), CC BY-ND 4.0`.
 - **Không được** phân phối bản đã chỉnh sửa, kể cả việc **gỡ hay che watermark `© datnguye`** trên hình.
 - Cần bản hình **không watermark**: liên hệ maintainer và ủng hộ **$39** qua [BuyMeACoffee](https://www.buymeacoffee.com/datnguye). Dê sẽ gửi bạn bản sạch sẽ, kèm một cái gật đầu biết ơn.
+
+Khẩu lệnh trong `b/voice/` được tổng hợp bằng Piper với giọng `vi_VN-vais1000-medium`, học từ bộ dữ liệu VAIS-1000 theo giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.vi); không phải giọng máy chấm thật.
 
 Nội dung câu hỏi gốc là văn bản hành chính của nhà nước (Luật Sở hữu trí tuệ, Điều 15), không ai giữ bản quyền; giấy phép trên áp cho phần trích xuất, cấu trúc dữ liệu và hình đã xử lý của repo này.
 
