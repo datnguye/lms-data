@@ -272,7 +272,7 @@
         "automatic": { "text": "Đạp phanh, chuyển cần số sang D", "set": { "pedalBrake": 0.8, "gear": "D" } }
       },
       { "text": "Bật xi nhan trái", "wait": 1.4, "set": { "left": true } },
-      { "text": "Chờ hiệu lệnh xuất phát", "wait": 1.6, "say": "start" },
+      { "text": "Chờ hiệu lệnh xuất phát", "wait": 1.6, "say": "start", "clock": "start" },
       { "text": "Nhả phanh tay", "wait": 1.4, "set": { "handbrake": false, "pedalBrake": 0 } },
       {
         "text": "Nhả côn từ từ tới nửa côn, xe bò qua vạch xuất phát, chưa cần ga",
@@ -280,7 +280,7 @@
         "speed": 1.4,
         "automatic": { "text": "Nhả phanh, xe tự bò qua vạch xuất phát" }
       },
-      { "text": "Qua vạch 5 m (tính tong): tắt xi nhan trái", "to": [33, 118], "speed": 1.8, "set": { "left": false }, "sound": "chime" },
+      { "text": "Qua vạch 5 m (tính tong): tắt xi nhan trái", "to": [33, 118], "speed": 1.8, "set": { "left": false }, "sound": "chime", "clock": "stop" },
       {
         "text": "Bánh sau vừa qua vạch vàng: đạp hết côn, phanh dừng, mũi xe cách vạch dừng dưới {tol} cm",
         "to": [35.5, 118],
@@ -297,9 +297,10 @@
         "speed": 1.4,
         "stop": true,
         "mark": [54.5, 118],
+        "clock": "stop",
         "automatic": { "text": "Bánh sau vừa qua vạch vàng trên dốc: phanh dừng" }
       },
-      { "text": "Kéo phanh tay giữ xe trên dốc, nghe tút", "wait": 1.6, "set": { "handbrake": true }, "sound": "tut" },
+      { "text": "Kéo phanh tay giữ xe trên dốc, nghe tút", "wait": 1.6, "set": { "handbrake": true }, "sound": "tut", "clock": "start" },
       {
         "text": "Nhả côn tới nửa côn (xe rung nhẹ), thêm ga khoảng 1500 vòng/phút",
         "wait": 1.6,
@@ -307,7 +308,7 @@
         "automatic": { "text": "Đặt chân lên ga, đạp nhẹ", "set": { "pedalGas": 0.35, "rpm": 1600 } }
       },
       { "text": "Nhả phanh tay, khởi hành trong 30 giây, không tụt dốc", "wait": 0.8, "set": { "handbrake": false } },
-      { "text": "Qua đỉnh dốc, xuống dốc, giữ tốc độ chậm", "to": [150, 118], "speed": 2.4 },
+      { "text": "Qua đỉnh dốc, xuống dốc, giữ tốc độ chậm", "to": [150, 118], "speed": 2.4, "clock": "stop" },
       { "text": "Bật xi nhan trái, cua góc vuông trái vào đường bài 4", "to": [160, 113], "speed": 1.6, "set": { "left": true } },
       { "text": "Tắt xi nhan; bánh trước qua vạch cảm biến: vào bài 4", "to": [160, 108], "speed": 1.2, "set": { "left": false } },
       { "text": "Căn mép phải nắp capo thẳng vệt bánh: bánh trước rồi bánh sau bên phải lăn trên vệt", "to": [160, 98], "speed": 1, "mark": [160.75, 103.8] },
@@ -315,17 +316,18 @@
       { "text": "Xe thẳng làn: trả lái; gương phải ngang góc thứ hai thì đánh hết lái phải", "to": [151.2, 86], "speed": 0.9, "mark": [153.15, 89.25] },
       { "text": "Trả lái thẳng, ra khỏi bài 4 (xong trong 2 phút)", "to": [151.2, 76], "speed": 1.4 },
       {
-        "text": "Bánh trước qua vạch vàng: vào bài 5; đèn đỏ thì dừng, mũi xe cách vạch dừng dưới {tol:crossroads} cm",
+        "text": "Bánh trước qua vạch vàng: vào bài 5; dừng chờ đèn, mũi xe cách vạch dừng dưới {tol:crossroads} cm",
         "to": [142.5, 62],
         "speed": 1.8,
         "stop": true,
-        "mark": [143.5, 62]
+        "mark": [143.5, 62],
+        "clock": "stop"
       },
-      { "text": "Chờ đèn xanh", "green": true },
-      { "text": "Đèn xanh: đi thẳng, qua vạch cuối ngã tư trong 20 giây", "to": [120, 62], "speed": 2.6 },
+      { "text": "Nghe tút: đã dừng đúng chỗ; chờ đèn xanh", "green": true, "sound": "tut" },
+      { "text": "Đèn xanh: đi thẳng, qua vạch cuối ngã tư trong 20 giây", "to": [120, 62], "speed": 2.6, "clock": "start" },
       { "text": "Bánh trước qua vạch vàng: vào bài quanh co; đi số 1, đánh lái theo cung", "to": [100, 58], "speed": 1.4 },
       { "text": "Tới chỗ đổi chiều: trả lái từ từ sang phía bên kia", "to": [78, 62], "speed": 1.4 },
-      { "text": "Đi tiếp", "to": [60, 62], "speed": 2.4 },
+      { "text": "Đi tiếp", "to": [60, 62], "speed": 2.4, "clock": "stop" },
       { "text": "Tình huống nguy hiểm: còi hú, phanh dừng ngay", "to": [53, 62], "speed": 2.4, "stop": true, "set": { "hazard": true }, "sound": "siren" },
       { "text": "Bật đèn khẩn cấp trong 5 giây", "wait": 3.6, "set": { "hazardOn": true } },
       { "text": "Hết còi, nghe tiếng tút: tắt đèn khẩn cấp rồi đi tiếp", "wait": 1.2, "set": { "hazardOn": false, "hazard": false }, "sound": "tut" },
@@ -380,7 +382,7 @@
       { "text": "Nghe tút: dừng, xe nằm gọn trong chuồng", "wait": 1.6, "sound": "tut" },
       { "text": "Đạp côn, vào số 1", "wait": 1.4, "set": { "gear": "1" }, "automatic": { "text": "Chuyển cần số sang D", "set": { "gear": "D" } } },
       { "text": "Tiến ra, đánh lái trái về làn", "to": { "segment": 6, "back": 1 }, "speed": 1.1 },
-      { "text": "Bật xi nhan phải, rẽ ra đường dọc", "to": [135, 27], "speed": 1.6, "set": { "right": true } },
+      { "text": "Bật xi nhan phải, rẽ ra đường dọc", "to": [135, 27], "speed": 1.6, "set": { "right": true }, "clock": "stop" },
       {
         "text": "Tắt xi nhan; bánh sau vừa qua vạch vàng: đạp hết côn, phanh dừng trước đường sắt",
         "to": [135, 33.5],
@@ -410,7 +412,7 @@
         "gearbox": "manual"
       },
       { "text": "Số tự động: bài thay đổi số không chấm, đi tiếp", "to": [59, 95], "speed": 3, "gearbox": "automatic" },
-      { "text": "Đi tới vạch kết thúc", "to": [12, 100], "speed": 2.4 },
+      { "text": "Đi tới vạch kết thúc", "to": [12, 100], "speed": 2.4, "clock": "stop" },
       { "text": "Bật xi nhan phải, qua vạch kết thúc", "to": "end", "speed": 2, "stop": true, "set": { "right": true } },
       { "text": "Hoàn thành: tắt xi nhan, kéo phanh tay", "wait": 2.5, "set": { "right": false, "handbrake": true }, "say": "pass" }
     ],
