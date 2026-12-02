@@ -393,7 +393,7 @@
         "automatic": { "text": "Tắt xi nhan; bánh sau vừa qua vạch vàng: phanh dừng trước đường sắt" }
       },
       { "text": "Dừng đúng vạch, nhìn hai phía; nghe tút rồi đi qua đường sắt", "wait": 1.4, "sound": "tut" },
-      { "text": "Qua ngã tư lần hai: dừng trước vạch khi đèn đỏ", "to": [135, 52.5], "speed": 2.2, "stop": true },
+      { "text": "Qua ngã tư lần hai: dừng chờ đèn trước vạch", "to": [135, 52.5], "speed": 2.2, "stop": true },
       { "text": "Chờ đèn xanh", "green": true },
       { "text": "Đèn xanh: đi thẳng, tới đoạn thay đổi số", "to": [109, 95], "speed": 2.4 },
       {
