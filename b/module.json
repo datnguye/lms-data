@@ -45,8 +45,39 @@
       "draw": null
     }
   ],
+  "day": {
+    "note": "Theo Thông tư 108/2026 (từ 01/07/2026) phải đạt phần trước mới được thi phần sau; hạng B không còn phần mô phỏng. Giờ giấc và cách gọi tên khác nhau giữa các trung tâm: xem giấy hẹn của bạn.",
+    "order": [
+      ["Lý thuyết", "Trên máy tính. Đạt mới được thi sa hình (Thông tư 108/2026)."],
+      ["Sa hình", "11 bài liên hoàn trên sân, xe gắn thiết bị chấm. Đạt mới được thi đường trường."],
+      ["Đường trường", "Lái trên đường giao thông, có giám khảo."]
+    ],
+    "bring": [
+      "Căn cước, CCCD hoặc hộ chiếu (bản gốc); từ 01/01/2027 có thể phải xác thực bằng VNeID tại trung tâm, hỏi trung tâm",
+      "Giấy phép lái xe cũ, nếu bạn thi để cấp lại giấy phép quá hạn",
+      "Giày đế mềm, ôm chân (không dép lê, không cao gót)",
+      "Nước uống, ăn sáng nhẹ",
+      "Để điện thoại ở ngoài: mang vào phòng thi hay xe thi là bị đình chỉ, hủy kết quả"
+    ],
+    "car": [
+      "Chỉnh ghế: chân đạp hết côn mà gối còn hơi gập",
+      "Chỉnh gương trong và hai gương bên: thấy đuôi xe và vạch hai bên",
+      "Thắt dây an toàn trước khi nổ máy",
+      "Thử côn, phanh, cần số khi xe đứng yên",
+      "Chờ câu chào «Xe số …», rồi chờ «Bắt đầu thi»"
+    ],
+    "calm": [
+      ["Bị trừ điểm", "Không sao: còn từ điểm đạt trở lên là đậu. Làm tiếp bài sau cho đúng."],
+      ["Chết máy", "Chỉ bị trừ điểm, không bị đình chỉ. Đạp côn, phanh (trên dốc: kéo phanh tay), nổ lại rồi đi tiếp (cách các trường hay dạy)."],
+      ["Nghe máy đọc lỗi", "Máy đọc để báo, không phải bảo bạn dừng: sửa lái rồi đi tiếp. Chỉ khi máy báo đình chỉ thì dừng xe."],
+      ["Quên bài tiếp theo", "Máy đọc tên bài trước khi tới; nhìn biển bên phải đường."],
+      ["Tim đập nhanh khi lên xe", "Hít sâu 3 lần trong lúc chỉnh ghế. Nghĩ tới bước tiếp theo, đừng nghĩ «phải đậu»."],
+      ["Lỡ trượt", "Xem mình sai ở bài nào, tập đúng bài đó rồi thi lại."]
+    ]
+  },
   "simulator": {
     "name": "Sa hình hạng B",
+    "beta": true,
     "course": "course.json",
     "voice": {
       "welcome": "Xe số {number}, xin chào mừng bạn đến với hệ thống sát hạch lái xe tự động. Xin mời bạn đưa xe ra vạch xuất phát.",
