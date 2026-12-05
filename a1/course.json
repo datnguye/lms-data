@@ -166,6 +166,42 @@
    "size": 0.8
   }
  ],
+ "path": {
+  "segments": [
+   {
+    "dir": 1,
+    "pieces": [
+     {
+      "d": "M4.7 2.7 C4.81 2.88 8.85 4.92 7.78 6.55 A2.65 2.65 0 1 0 12.46 8.98 L13.24 7.02 A2.65 2.65 0 1 1 13.24 8.98 L12.46 7.02 A2.65 2.65 0 1 0 12.46 8.98 L13.24 7.02 A2.65 2.65 0 1 1 16.72 10.45 C16.54 10.52 15.43 10.49 15.7 11.85"
+     }
+    ]
+   },
+   {
+    "dir": 1,
+    "pieces": [
+     {
+      "d": "M25 8 H44.4"
+     }
+    ]
+   },
+   {
+    "dir": 1,
+    "pieces": [
+     {
+      "d": "M4.4 19 C5 19 5.2 18.25 6 18.25 C7.5 18.25 9 19.75 10.5 19.75 S13.5 18.25 15 18.25 S18 19.75 19.5 19.75 S22.5 18.25 24 18.25 C24.8 18.25 25 19 25.6 19"
+     }
+    ]
+   },
+   {
+    "dir": 1,
+    "pieces": [
+     {
+      "d": "M31 19 H47.4"
+     }
+    ]
+   }
+  ]
+ },
  "exercises": [
   {
    "no": 1,
@@ -184,30 +220,46 @@
     "steps": [
      {
       "text": "Dừng xe trước vạch xuất phát, chờ hiệu lệnh của sát hạch viên.",
+      "at": [
+       5.03,
+       2.93
+      ],
       "mark": [
-       5.76,
-       3.76
+       5.62,
+       3.62
       ],
       "rule": "tt12-2025"
      },
      {
       "text": "Dừng xe trước vạch xuất phát, bật xi nhan trái, chờ hiệu lệnh của sát hạch viên. Trước khi xuất phát phải chỉnh gương chiếu hậu và ngoái đầu qua vai quan sát phía sau bên trái, phía sau bên phải.",
+      "at": [
+       5.03,
+       2.93
+      ],
       "mark": [
-       5.76,
-       3.76
+       5.62,
+       3.62
       ],
       "rule": "tt108-2026"
      },
      {
       "text": "Có hiệu lệnh xuất phát: tắt xi nhan trái.",
+      "at": [
+       5.03,
+       2.93
+      ],
       "mark": [
-       5.76,
-       3.76
+       5.62,
+       3.62
       ],
       "rule": "tt108-2026"
      },
      {
       "text": "Đi tới lối vào hình số 8, rẽ phải.",
+      "at": [
+       7.88,
+       5.88
+      ],
       "mark": [
        7.88,
        5.88
@@ -215,13 +267,21 @@
      },
      {
       "text": "Đi một vòng hình số 8, bánh xe giữa hai vạch: qua vòng bên trái…",
+      "at": {
+       "segment": 0,
+       "frac": 0.1104
+      },
       "mark": [
-       10.0,
-       5.35
+       7.35,
+       8
       ]
      },
      {
       "text": "…rồi sang vòng bên phải.",
+      "at": {
+       "segment": 0,
+       "frac": 0.3123
+      },
       "mark": [
        15.7,
        5.35
@@ -229,16 +289,24 @@
      },
      {
       "text": "Đi tiếp qua nửa hình số 3 (thông tư gọi như vậy; trên sân là vòng còn lại của hình số 8) tới lối ra.",
+      "at": {
+       "segment": 0,
+       "frac": 0.9148
+      },
       "mark": [
        18.35,
-       8.0
+       8
       ]
      },
      {
       "text": "Ra khỏi hình ở lối ra, đi tới bài 2.",
+      "at": [
+       15.7,
+       11
+      ],
       "mark": [
        15.7,
-       11.0
+       11
       ]
      }
     ],
@@ -276,31 +344,47 @@
     "steps": [
      {
       "text": "Đi vào giữa hai vạch đường thẳng.",
+      "at": [
+       26.24,
+       8
+      ],
       "mark": [
        26.24,
-       8.0
+       8
       ]
      },
      {
       "text": "Giữ xe đi giữa hai vạch tới hết đoạn đường thẳng.",
+      "at": [
+       34.7,
+       8
+      ],
       "mark": [
        34.7,
-       8.0
+       8
       ]
      },
      {
       "text": "Qua hết vạch đường thẳng, đi tới bài 3.",
+      "at": [
+       43.16,
+       8
+      ],
       "mark": [
        43.16,
-       8.0
+       8
       ],
       "rule": "tt12-2025"
      },
      {
       "text": "Qua hết vạch đường thẳng thì bật xi nhan phải, rồi đi tới bài 3.",
+      "at": [
+       43.16,
+       8
+      ],
       "mark": [
        43.16,
-       8.0
+       8
       ],
       "rule": "tt108-2026"
      }
@@ -338,32 +422,48 @@
     "steps": [
      {
       "text": "Vào hình thì tắt xi nhan phải.",
+      "at": [
+       6.36,
+       19
+      ],
       "mark": [
        6.36,
-       19.0
+       19
       ],
       "rule": "tt108-2026"
      },
      {
       "text": "Đi vào làn có vạch cản, lượn qua đầu từng vạch cản theo thứ tự.",
+      "at": [
+       6.36,
+       19
+      ],
       "mark": [
-       13.2,
-       19.0
+       6.36,
+       19
       ]
      },
      {
       "text": "Qua hết đường có vạch cản, đi tới bài 4.",
+      "at": [
+       23.64,
+       19
+      ],
       "mark": [
        23.64,
-       19.0
+       19
       ],
       "rule": "tt12-2025"
      },
      {
       "text": "Qua hết đường có vạch cản thì bật xi nhan trái, rồi đi tới bài 4.",
+      "at": [
+       23.64,
+       19
+      ],
       "mark": [
        23.64,
-       19.0
+       19
       ],
       "rule": "tt108-2026"
      }
@@ -401,32 +501,48 @@
     "steps": [
      {
       "text": "Vào hình thì tắt xi nhan trái.",
+      "at": [
+       32.3,
+       19
+      ],
       "mark": [
        32.3,
-       19.0
+       19
       ],
       "rule": "tt108-2026"
      },
      {
       "text": "Đi thẳng qua các dải gồ ghề, giữ xe giữa hai vạch.",
+      "at": [
+       39.5,
+       19
+      ],
       "mark": [
        39.5,
-       19.0
+       19
       ]
      },
      {
       "text": "Qua hết đường gồ ghề, đi tới vị trí kết thúc.",
+      "at": [
+       46.7,
+       19
+      ],
       "mark": [
        46.7,
-       19.0
+       19
       ],
       "rule": "tt12-2025"
      },
      {
       "text": "Qua hết đường gồ ghề là kết thúc bài sát hạch.",
+      "at": [
+       46.7,
+       19
+      ],
       "mark": [
        46.7,
-       19.0
+       19
       ],
       "rule": "tt108-2026"
      }
@@ -451,6 +567,10 @@
  "rehearsal": [
   {
    "no": 1,
+   "at": [
+    5.03,
+    2.93
+   ],
    "rule": "tt108-2026",
    "scene": "Bạn đang dừng trước vạch xuất phát, chờ hiệu lệnh. Gương chiếu hậu đang lệch.",
    "why": "Không chỉnh gương chiếu hậu trước khi xuất phát bị trừ 5 điểm (Thông tư 108/2026, áp dụng từ 01/03/2027). Chỉnh gương trong lúc chờ hiệu lệnh, trước khi xuất phát.",
@@ -467,6 +587,10 @@
   },
   {
    "no": 1,
+   "at": [
+    5.03,
+    2.93
+   ],
    "rule": "tt108-2026",
    "scene": "Bạn đang dừng trước vạch xuất phát, sắp xuất phát.",
    "why": "Không ngoái đầu qua vai quan sát phía sau bên trái, phía sau bên phải trước khi xuất phát là đình chỉ (Thông tư 108/2026, áp dụng từ 01/03/2027). Nhìn qua gương thôi là chưa đủ.",
@@ -483,6 +607,10 @@
   },
   {
    "no": 1,
+   "at": [
+    5.03,
+    2.93
+   ],
    "rule": "tt108-2026",
    "scene": "Có hiệu lệnh xuất phát; xi nhan trái vẫn đang bật từ lúc chờ ở vạch.",
    "why": "Mỗi lần không bật, không tắt xi nhan tại các vị trí quy định bị trừ 5 điểm (Thông tư 108/2026, áp dụng từ 01/03/2027). Có hiệu lệnh thì tắt xi nhan trái rồi mới tiến vào hình số 8.",
@@ -499,6 +627,10 @@
   },
   {
    "no": 1,
+   "at": {
+    "segment": 0,
+    "frac": 0.1104
+   },
    "scene": "Bạn đang vào vòng thứ nhất của hình số 8 hơi nhanh, bánh trước đã sát vạch ngoài.",
    "why": "Bánh xe đè vạch giới hạn bị trừ 5 điểm mỗi lần, chạm chân xuống đất cũng vậy. Bóp phanh trước khi xe đang nghiêng dễ làm xe mất thăng bằng, phải chống chân. Bớt ga và nghiêng theo cua để giữ xe trong làn.",
    "options": [
@@ -518,6 +650,10 @@
   },
   {
    "no": 1,
+   "at": {
+    "segment": 0,
+    "frac": 0.5142
+   },
    "scene": "Bạn đã đi hết một vòng hình số 8 và tới chỗ nối giữa hai vòng.",
    "why": "Đi không đúng trình tự bài sát hạch là đình chỉ. Sau một vòng hình số 8 phải đi tiếp qua nửa hình số 3 (nửa sau của hình số 8) rồi mới tới lối ra.",
    "options": [
@@ -533,6 +669,10 @@
   },
   {
    "no": 2,
+   "at": [
+    34.7,
+    8
+   ],
    "scene": "Giữa đoạn vạch đường thẳng, xe hơi lệch về phía vạch bên trái.",
    "why": "Chạm chân xuống đất bị trừ 5 điểm mỗi lần, bánh xe đè vạch giới hạn cũng vậy. Nhìn về cuối đường và chỉnh lái nhẹ là đủ để xe trở về giữa; đánh lái mạnh làm xe lắc sang đè vạch bên kia.",
    "options": [
@@ -552,6 +692,10 @@
   },
   {
    "no": 2,
+   "at": [
+    43.16,
+    8
+   ],
    "rule": "tt108-2026",
    "scene": "Bạn vừa đi hết vạch đường thẳng, đang tới bài 3.",
    "why": "Mỗi lần không bật, không tắt xi nhan tại các vị trí quy định bị trừ 5 điểm (Thông tư 108/2026, áp dụng từ 01/03/2027). Qua hết vạch đường thẳng thì bật xi nhan phải; vào hình số 3 thì tắt.",
@@ -568,6 +712,10 @@
   },
   {
    "no": 3,
+   "at": [
+    5,
+    19
+   ],
    "scene": "Bạn vào làn có vạch cản; vạch cản đầu tiên chắn nửa làn phía trước.",
    "why": "Bánh xe đè vạch cản bị trừ 5 điểm mỗi lần; hai bánh xe ra ngoài hình sát hạch là đình chỉ. Lượn qua đầu từng vạch cản theo hình chữ S, trong làn.",
    "options": [
@@ -587,6 +735,10 @@
   },
   {
    "no": 3,
+   "at": [
+    12.75,
+    19
+   ],
    "rule": "tt108-2026",
    "scene": "Đang lượn qua các vạch cản, bạn muốn bỏ một tay khỏi tay lái cho dễ nghiêng người.",
    "why": "Không để chân đúng vị trí, lái xe bằng một tay bị trừ 5 điểm (Thông tư 108/2026, áp dụng từ 01/03/2027). Lái bằng hai tay, chân để trên gác chân hoặc sàn để chân.",
@@ -603,6 +755,10 @@
   },
   {
    "no": 4,
+   "at": [
+    32.4,
+    19
+   ],
    "scene": "Bánh trước sắp lên dải gồ ghề đầu tiên.",
    "why": "Chạm chân xuống đất bị trừ 5 điểm mỗi lần. Phanh khi bánh đang trên dải làm xe chao, dễ phải chống chân; giữ ga nhỏ và đều thì xe đi thẳng qua các dải.",
    "options": [
