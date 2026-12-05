@@ -59,10 +59,8 @@
         {"label": "Nếu đạt", "text": "Kết quả được giữ 1 năm."}
       ] },
       { "title": "Thi thực hành", "exam": "sim", "summary": "Phần 2/2, lái trên sân", "source": "Thông tư 12/2025/TT-BCA, Phụ lục II; Thông tư 108/2026/TT-BCA, Phụ lục I, Điều 42", "items": [
-        {"label": "Làm gì", "text": "Lái 4 bài trong 10 phút: hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề.", "until": "2027-02-28"},
-        {"label": "Làm gì", "text": "Lái 4 bài trong 3 phút: hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề. Phải bật, tắt xi nhan đúng chỗ.", "from": "2027-03-01"},
+        {"label": "Bốn hình", "text": "Hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề."},
         {"label": "Bài thêm", "text": "Bài thực hành số 2: 11 tình huống giả định trên sân trong 5 phút, đạt từ 80/100.", "from": "2028-01-01"},
-        {"label": "Đạt khi", "text": "Còn từ 80/100 điểm."},
         {"label": "Trừ 5 điểm mỗi lần", "text": "Chạm chân xuống đất, đè vạch, chết máy.", "until": "2027-02-28"},
         {"label": "Trừ 5 điểm", "text": "Không chỉnh gương trước khi xuất phát; mỗi lần không bật, không tắt xi nhan đúng chỗ, bánh xe đè vạch giới hạn, đè vạch cản, chạm chân xuống đất, chết máy; không để chân đúng vị trí hay lái một tay; quá 3 phút thì cứ 15 giây trừ 5 điểm.", "from": "2027-03-01"},
         {"label": "Trượt ngay khi", "text": "Đi sai trình tự, cả hai bánh ra ngoài hình, đổ xe hoặc không hoàn thành bài."},
