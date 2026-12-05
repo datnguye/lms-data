@@ -1,0 +1,149 @@
+{
+  "order": 16,
+  "name": "Thi sát hạch bằng lái xe hạng D2E",
+  "short": "Hạng D2E",
+  "summary": "Bộ 600 câu hỏi lý thuyết chính thức (dùng chung với hạng B) và đề thi thử theo cấu trúc sát hạch hạng D2E.",
+  "source": "600 câu hỏi dùng cho sát hạch lái xe cơ giới đường bộ, Cục Cảnh sát giao thông (2025), ban hành kèm Công văn 2262/CSGT-P5",
+  "bank": "b",
+  "chapters": [
+    {
+      "id": 1,
+      "short": "Quy tắc giao thông",
+      "name": "Quy định chung và quy tắc giao thông đường bộ"
+    },
+    {
+      "id": 2,
+      "short": "Văn hóa, đạo đức",
+      "name": "Văn hóa giao thông, đạo đức người lái xe, kỹ năng phòng cháy, chữa cháy và cứu hộ, cứu nạn"
+    },
+    {
+      "id": 3,
+      "short": "Kỹ thuật lái",
+      "name": "Kỹ thuật lái xe"
+    },
+    {
+      "id": 4,
+      "short": "Cấu tạo, sửa chữa",
+      "name": "Cấu tạo và sửa chữa"
+    },
+    {
+      "id": 5,
+      "short": "Biển báo",
+      "name": "Báo hiệu đường bộ",
+      "groups": [
+        {
+          "id": "prohibitory",
+          "short": "Cấm",
+          "name": "Biển báo cấm"
+        },
+        {
+          "id": "warning",
+          "short": "Nguy hiểm",
+          "name": "Biển báo nguy hiểm và cảnh báo"
+        },
+        {
+          "id": "mandatory",
+          "short": "Hiệu lệnh",
+          "name": "Biển hiệu lệnh"
+        },
+        {
+          "id": "guide",
+          "short": "Chỉ dẫn",
+          "name": "Biển chỉ dẫn"
+        },
+        {
+          "id": "marking",
+          "short": "Vạch kẻ đường",
+          "name": "Vạch kẻ đường"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "short": "Thế sa hình",
+      "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông"
+    }
+  ],
+  "rules": [
+    {
+      "id": "tt12-2025",
+      "name": "Thông tư 12/2025/TT-BCA",
+      "effective": "2025-06-01",
+      "source": "Thông tư 12/2025/TT-BCA Phụ lục V mục A.II.2.1, A.II.2.2, A.III (giữ hiệu lực tới 28/02/2027 theo Thông tư 108/2026/TT-BCA Điều 41 khoản 6); cấu trúc đề theo Công văn 2262/CSGT-P5 (07/05/2025) mục II.4",
+      "questions": 45,
+      "minutes": 26,
+      "passMark": 41,
+      "criticalFails": true,
+      "draw": [
+        {
+          "from": "critical",
+          "count": 1
+        },
+        {
+          "chapter": 1,
+          "count": 10
+        },
+        {
+          "chapter": 2,
+          "count": 1
+        },
+        {
+          "chapter": 3,
+          "count": 2
+        },
+        {
+          "chapter": 4,
+          "count": 1
+        },
+        {
+          "chapter": 5,
+          "count": 16
+        },
+        {
+          "chapter": 6,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "id": "tt108-2026",
+      "name": "Thông tư 108/2026/TT-BCA",
+      "effective": "2027-03-01",
+      "source": "Thông tư 108/2026/TT-BCA Phụ lục IV mục A.II.3.1, A.II.3.2, A.III.1; áp dụng từ 01/03/2027 theo Điều 41 khoản 2. Không có điều khoản điểm liệt; chưa công bố cấu trúc đề theo chương (tra 05/12/2026)",
+      "questions": 90,
+      "minutes": 60,
+      "passMark": 81,
+      "criticalFails": false,
+      "draw": [
+        {
+          "chapter": 1,
+          "count": 22
+        },
+        {
+          "chapter": 2,
+          "count": 2
+        },
+        {
+          "chapter": 3,
+          "count": 4
+        },
+        {
+          "chapter": 4,
+          "count": 2
+        },
+        {
+          "chapter": 5,
+          "count": 32
+        },
+        {
+          "chapter": 6,
+          "count": 28
+        }
+      ],
+      "provisional": true
+    }
+  ],
+  "simulator": null,
+  "day": null,
+  "journey": null
+}
