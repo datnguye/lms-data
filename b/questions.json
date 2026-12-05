@@ -6871,7 +6871,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "487.webp"
+  "image": "487.webp",
+  "explain": {
+   "why": "Xe tải và xe mô tô đi trên đường ưu tiên, xe con và xe khách có biển nhường đường. Xe tải đi thẳng trước, xe mô tô rẽ trái nhường xe tải; rồi đến xe khách đi thẳng, xe con rẽ trái đi sau cùng.",
+   "tip": "Đường chính đi trước, bất kể từ hướng nào.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1 và Điều 15 khoản 3"
+  }
  },
  {
   "id": 488,
@@ -6885,7 +6890,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "488.webp"
+  "image": "488.webp",
+  "explain": {
+   "why": "Xe công an đi làm nhiệm vụ khẩn cấp là xe ưu tiên nên đi trước. Xe con đi trên đường ưu tiên đi tiếp; xe tải và xe khách có biển nhường đường, xe tải đi thẳng trước, xe khách rẽ trái đi sau.",
+   "tip": "Xe ưu tiên, rồi đường ưu tiên, rồi mới đến đường nhánh.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2 và Điều 22 khoản 1"
+  }
  },
  {
   "id": 489,
@@ -6899,7 +6909,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "489.webp"
+  "image": "489.webp",
+  "explain": {
+   "why": "Xe công an đi làm nhiệm vụ khẩn cấp đi trước. Xe tải ở trên đường ưu tiên (biển phụ chỉ đường ưu tiên rẽ hướng) đi tiếp; xe khách và xe con cùng ở đường không ưu tiên, xe khách đến từ bên phải xe con nên đi trước.",
+   "tip": "Xe ưu tiên, rồi đường ưu tiên, rồi mới đến đường nhánh.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2, Điều 22 khoản 1 và khoản 2"
+  }
  },
  {
   "id": 490,
@@ -6913,7 +6928,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "490.webp"
+  "image": "490.webp",
+  "explain": {
+   "why": "Nơi giao nhau không có biển, các đường ngang nhau nên xe nào cũng phải nhường xe đến từ bên phải. Xe mô tô không có xe nào bên phải nên đi trước, xe con nhường xe mô tô, xe tải nhường xe con.",
+   "tip": "Đường ngang nhau thì nhường xe đến từ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 491,
@@ -6925,7 +6945,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "491.webp"
+  "image": "491.webp",
+  "explain": {
+   "why": "Có biển vòng xuyến nên phải nhường xe đến từ bên trái. Xe tải đang đi trong vòng xuyến ở bên trái xe con, nên xe con phải nhường.",
+   "tip": "Có biển vòng xuyến nhường bên trái. Không có thì nhường bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 3"
+  }
  },
  {
   "id": 492,
@@ -6937,7 +6962,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "492.webp"
+  "image": "492.webp",
+  "explain": {
+   "why": "Phía xe mô tô có biển STOP (dừng lại), nên xe mô tô phải dừng và nhường đường. Xe con được đi trước.",
+   "tip": "Gặp biển STOP thì dừng hẳn rồi mới đi.",
+   "source": null
+  }
  },
  {
   "id": 493,
@@ -6963,7 +6993,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "494.webp"
+  "image": "494.webp",
+  "explain": {
+   "why": "Xe ưu tiên đi theo thứ tự: xe chữa cháy đi làm nhiệm vụ chữa cháy trước, rồi xe cứu thương đi làm nhiệm vụ cấp cứu, xe con đi sau cùng.",
+   "tip": "Xe chữa cháy, rồi xe quân sự, công an, rồi xe cứu thương.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2"
+  }
  },
  {
   "id": 495,
@@ -6975,7 +7010,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "495.webp"
+  "image": "495.webp",
+  "explain": {
+   "why": "Xe cứu thương đi làm nhiệm vụ cấp cứu là xe ưu tiên, được đi trước từ bất kỳ hướng nào, kể cả khi xe mô tô đi trên đường ưu tiên.",
+   "tip": "Xe ưu tiên thắng cả đường ưu tiên.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2"
+  }
  },
  {
   "id": 496,
@@ -6988,7 +7028,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "496.webp"
+  "image": "496.webp",
+  "explain": {
+   "why": "Xe con có biển báo giao nhau với đường không ưu tiên nên đi trên đường ưu tiên. Xe khách và xe tải cùng gặp biển nhường đường. Xe khách phải nhường xe con, lại rẽ trái nên còn phải nhường xe tải đi ngược chiều, vì vậy đi cuối cùng.",
+   "tip": "Đường chính đi trước, bất kể từ hướng nào.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1 và Điều 15 khoản 3"
+  }
  },
  {
   "id": 497,
@@ -7000,7 +7045,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "497.webp"
+  "image": "497.webp",
+  "explain": {
+   "why": "Xe con và xe tải đều có biển nhường đường, tức là cùng ở đường không ưu tiên nên ngang nhau. Xe tải đến từ bên phải xe con nên xe con phải nhường.",
+   "tip": "Đường ngang nhau thì nhường xe đến từ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 498,
@@ -7012,7 +7062,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "498.webp"
+  "image": "498.webp",
+  "explain": {
+   "why": "Cả hai đều là xe ưu tiên, nhưng xe chữa cháy đi làm nhiệm vụ chữa cháy đứng đầu thứ tự ưu tiên nên đi trước xe công an, dù xe công an ở trên đường ưu tiên.",
+   "tip": "Xe chữa cháy, rồi xe quân sự, công an, rồi xe cứu thương.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2 điểm a"
+  }
  },
  {
   "id": 499,
@@ -7024,7 +7079,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "499.webp"
+  "image": "499.webp",
+  "explain": {
+   "why": "Đèn phía xe con và xe khách màu xanh nên hai xe được đi; đèn phía xe mô tô màu đỏ nên xe mô tô phải dừng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm a và điểm c"
+  }
  },
  {
   "id": 500,
@@ -7037,7 +7097,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "500.webp"
+  "image": "500.webp",
+  "explain": {
+   "why": "Mũi tên rẽ trái phía xe khách đang đỏ mà xe khách ở làn rẽ trái nên không được đi. Phía đối diện, xe mô tô ở làn sát dải phân cách để rẽ trái, hướng này cũng đang đỏ. Xe con và xe tải đi theo hướng có mũi tên xanh nên đúng.",
+   "tip": "Đèn mũi tên nào đỏ thì cấm đi hướng đó.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm a và điểm c"
+  }
  },
  {
   "id": 501,
@@ -7049,7 +7114,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "501.webp"
+  "image": "501.webp",
+  "explain": {
+   "why": "Xe quân sự và xe công an cùng đi làm nhiệm vụ khẩn cấp nên cùng một nhóm ưu tiên. Xe quân sự đến từ bên phải xe công an nên được đi trước.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2 điểm b và Điều 22 khoản 2"
+  }
  },
  {
   "id": 502,
@@ -7063,7 +7133,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "502.webp"
+  "image": "502.webp",
+  "explain": {
+   "why": "Đèn tròn đang đỏ nên cấm đi thẳng, rẽ trái và quay đầu; chỉ có mũi tên xanh rẽ phải bật nên xe tải chỉ được đi hướng 1.",
+   "tip": "Đèn đỏ kèm mũi tên xanh thì chỉ đi theo mũi tên.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm a và điểm c"
+  }
  },
  {
   "id": 503,
@@ -7090,7 +7165,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "504.webp"
+  "image": "504.webp",
+  "explain": {
+   "why": "Nơi giao nhau này không có biển vòng xuyến nên nhường xe đến từ bên phải. Xe mô tô không có xe nào bên phải nên đi trước, rồi lần lượt xe tải, xe khách, xe con.",
+   "tip": "Có biển vòng xuyến nhường bên trái. Không có thì nhường bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 505,
@@ -7104,7 +7184,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "505.webp"
+  "image": "505.webp",
+  "explain": {
+   "why": "Biển cấm dừng xe và đỗ xe có biển phụ hình xe tải, nên chỉ cấm xe tải. Xe tải đỗ ở đây là vi phạm, xe con và xe mô tô thì không.",
+   "tip": "Biển phụ ghi loại xe nào thì biển chính chỉ áp dụng cho loại xe đó.",
+   "source": null
+  }
  },
  {
   "id": 506,
@@ -7117,7 +7202,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "506.webp"
+  "image": "506.webp",
+  "explain": {
+   "why": "Xe con (B) có biển báo giao nhau với đường không ưu tiên, tức là B đi trên đường ưu tiên nên đi trước. Xe con (A) và xe tải có biển nhường đường nên phải chờ.",
+   "tip": "Đường chính đi trước, bất kể từ hướng nào.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 507,
@@ -7130,7 +7220,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "507.webp"
+  "image": "507.webp",
+  "explain": {
+   "why": "Biển ở hướng 3 cấm xe ô tô, biển ở hướng 2 cấm xe mô tô. Cả hai biển đều không cấm xe gắn máy, nên xe gắn máy được đi cả ba hướng.",
+   "tip": "Đọc kỹ biển cấm loại xe nào, xe khác không bị cấm.",
+   "source": null
+  }
  },
  {
   "id": 508,
@@ -7144,7 +7239,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "508.webp"
+  "image": "508.webp",
+  "explain": {
+   "why": "Biển cấm dừng xe và đỗ xe có biển phụ mũi tên hai đầu dọc theo đường, nghĩa là lệnh cấm có hiệu lực cả phía trước và phía sau chỗ đặt biển. Xe tải đỗ trước biển, xe mô tô đỗ sau biển, nên cả hai xe đều vi phạm.",
+   "tip": "Biển phụ mũi tên hai đầu dưới biển cấm đỗ: cấm cả hai phía của biển.",
+   "source": null
+  }
  },
  {
   "id": 509,
@@ -7170,7 +7270,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "510.webp"
+  "image": "510.webp",
+  "explain": {
+   "why": "Xe ô tô chỉ được kéo theo một xe ô tô hoặc xe máy chuyên dùng khi xe được kéo không tự chạy được. Xe mô tô ba bánh không phải xe ô tô hay xe máy chuyên dùng, nên xe tải kéo nó là không đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 29 khoản 1"
+  }
  },
  {
   "id": 511,
@@ -7182,7 +7287,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "511.webp"
+  "image": "511.webp",
+  "explain": {
+   "why": "Lối vào hướng 1 có biển cấm xe ô tô nên xe con không được đi hướng 1. Các hướng còn lại không có biển cấm.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 512,
@@ -7196,7 +7306,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "512.webp"
+  "image": "512.webp",
+  "explain": {
+   "why": "Biển cấm rẽ trái nên xe ô tô không được đi hướng 3. Biển này không cấm quay đầu, nên hướng 2 (quay đầu), hướng 1 và hướng 4 vẫn được đi.",
+   "tip": "Biển cấm rẽ trái không cấm quay đầu.",
+   "source": null
+  }
  },
  {
   "id": 513,
@@ -7209,7 +7324,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "513.webp"
+  "image": "513.webp",
+  "explain": {
+   "why": "Biển cấm xe ô tô tải vượt, chỉ cấm xe tải vượt. Xe con và xe khách không phải xe tải nên vượt là đúng.",
+   "tip": "Biển có hình xe tải màu đỏ chỉ cấm xe tải vượt.",
+   "source": null
+  }
  },
  {
   "id": 514,
@@ -7222,7 +7342,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "514.webp"
+  "image": "514.webp",
+  "explain": {
+   "why": "Biển hướng đi phải theo chỉ cho đi thẳng và rẽ trái, nên xe được đi hướng 2 và hướng 3; không được rẽ phải ở hướng 1.",
+   "tip": "Biển hướng đi phải theo: không được rẽ sang hướng biển không chỉ.",
+   "source": null
+  }
  },
  {
   "id": 515,
@@ -7234,7 +7359,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "515.webp"
+  "image": "515.webp",
+  "explain": {
+   "why": "Xe đầu kéo đã kéo sơ mi rơ moóc thì không được kéo thêm rơ moóc hay xe khác. Xe trong hình còn kéo thêm cả một xe tải nên vi phạm.",
+   "tip": "Đầu kéo chỉ kéo một sơ mi rơ moóc, không kéo thêm gì.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 29 khoản 3"
+  }
  },
  {
   "id": 516,
@@ -7246,7 +7376,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "516.webp"
+  "image": "516.webp",
+  "explain": {
+   "why": "Phía xe khách có biển nhường đường cho xe đi ngược chiều qua đường hẹp, phía xe tải có biển được ưu tiên qua đường hẹp. Vì vậy xe khách phải nhường xe tải.",
+   "tip": "Biển tròn viền đỏ: mình phải nhường. Biển vuông xanh: mình được đi trước.",
+   "source": null
+  }
  },
  {
   "id": 517,
@@ -7258,7 +7393,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "517.webp"
+  "image": "517.webp",
+  "explain": {
+   "why": "Đèn phía xe mô tô và xe con đều xanh. Hai xe đi ngược chiều nhau và cùng vào một đường: xe mô tô rẽ phải, còn xe con rẽ trái cắt ngang hướng của xe mô tô. Khi chuyển hướng phải nhường xe đi ngược chiều, nên xe con nhường, xe mô tô đi trước.",
+   "tip": "Rẽ trái thì nhường xe đi ngược chiều.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 518,
@@ -7270,7 +7410,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "518.webp"
+  "image": "518.webp",
+  "explain": {
+   "why": "Xe đầu kéo đã kéo sơ mi rơ moóc thì không được kéo thêm xe khác. Xe trong hình kéo thêm một xe tải nên không đúng.",
+   "tip": "Đầu kéo chỉ kéo một sơ mi rơ moóc, không kéo thêm gì.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 29 khoản 3"
+  }
  },
  {
   "id": 519,
@@ -7284,7 +7429,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "519.webp"
+  "image": "519.webp",
+  "explain": {
+   "why": "Biển chỉ được rẽ phải có biển phụ hình xe tải nên chỉ áp dụng cho xe tải. Biển cấm xe ô tô đặt ở hướng 2 nên xe con không vào được hướng 2, còn được đi hướng 1, 3 và 4.",
+   "tip": "Biển phụ ghi loại xe nào thì biển chính chỉ áp dụng cho loại xe đó.",
+   "source": null
+  }
  },
  {
   "id": 520,
@@ -7298,7 +7448,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "520.webp"
+  "image": "520.webp",
+  "explain": {
+   "why": "Không có biển, các đường ngang nhau nên nhường xe đến từ bên phải. Xe mô tô và xe đạp không có xe nào bên phải nên đi trước, rồi xe con (A); xe con (B) rẽ trái và có xe A bên phải nên đi sau cùng.",
+   "tip": "Đường ngang nhau thì nhường xe đến từ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 521,
@@ -7312,7 +7467,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "521.webp"
+  "image": "521.webp",
+  "explain": {
+   "why": "Biển chỉ được rẽ phải có biển phụ hình xe tải, nên xe tải chỉ được đi hướng 1. Hướng 2 còn có biển cấm xe tải.",
+   "tip": "Biển phụ ghi loại xe nào thì biển chính chỉ áp dụng cho loại xe đó.",
+   "source": null
+  }
  },
  {
   "id": 522,
@@ -7324,7 +7484,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "522.webp"
+  "image": "522.webp",
+  "explain": {
+   "why": "Biển cấm xe tải có biển phụ mũi tên chỉ sang phải, nghĩa là cấm xe tải rẽ vào đường bên phải (hướng 1). Xe tải vẫn được đi hướng 2 và hướng 3.",
+   "tip": "Biển phụ mũi tên chỉ hướng mà biển cấm có hiệu lực.",
+   "source": null
+  }
  },
  {
   "id": 523,
@@ -7338,7 +7503,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "523.webp"
+  "image": "523.webp",
+  "explain": {
+   "why": "Biển cấm xe ô tô đặt ở đoạn đường phía trước, nên xe ô tô tải không được đi vào đó để tới hướng 2, 3 và 4. Xe chỉ được rẽ phải (hướng 1) hoặc quay đầu (hướng 5) trước khi tới biển.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 524,
@@ -7352,7 +7522,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "524.webp"
+  "image": "524.webp",
+  "explain": {
+   "why": "Biển cấm xe tải đặt ở đường hướng 2, nên xe ô tô tải được đi mọi hướng trừ hướng 2.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 525,
@@ -7364,7 +7539,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "525.webp"
+  "image": "525.webp",
+  "explain": {
+   "why": "Xe mô tô có biển đường ưu tiên, xe con đi từ đường không ưu tiên có biển nhường đường. Vì vậy xe mô tô được đi trước.",
+   "tip": "Đường chính đi trước, bất kể từ hướng nào.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 526,
@@ -7376,7 +7556,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "526.webp"
+  "image": "526.webp",
+  "explain": {
+   "why": "Biển hiệu lệnh chỉ cho đi thẳng, nên xe con quay đầu như hình là vi phạm.",
+   "tip": "Biển chỉ đi thẳng đặt trước nơi giao nhau: không rẽ trái, rẽ phải, không quay đầu.",
+   "source": null
+  }
  },
  {
   "id": 527,
@@ -7390,7 +7575,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "527.webp"
+  "image": "527.webp",
+  "explain": {
+   "why": "Xe con quay đầu cắt qua vạch vàng liền giữa đường nên vi phạm. Xe mô tô chỉ lách qua chướng ngại vật đặt trên vạch, xe khách đi đúng phần đường của mình.",
+   "tip": "Vạch liền giữa đường thì không được đè, không được cắt qua để quay đầu.",
+   "source": null
+  }
  },
  {
   "id": 528,
@@ -7403,7 +7593,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "528.webp"
+  "image": "528.webp",
+  "explain": {
+   "why": "Người điều khiển giao thông giơ tay phải thẳng đứng là báo hiệu mọi hướng phải dừng lại. Xe đã ở trong ngã tư thì được đi tiếp cho hết nơi giao nhau.",
+   "tip": "Tay giơ thẳng đứng: tất cả dừng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 3 điểm a"
+  }
  },
  {
   "id": 529,
@@ -7417,7 +7612,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "529.webp"
+  "image": "529.webp",
+  "explain": {
+   "why": "Người điều khiển giao thông dang ngang hai tay: xe ở phía trước và phía sau phải dừng, xe ở bên trái và bên phải được đi. Xe mô tô và xe tải ở hai bên tay nên được đi, xe con phải dừng.",
+   "tip": "Dang ngang tay: hai bên tay đi, trước mặt và sau lưng dừng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 3 điểm b"
+  }
  },
  {
   "id": 530,
@@ -7429,7 +7629,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "530.webp"
+  "image": "530.webp",
+  "explain": {
+   "why": "Xe tải phía trước đang rẽ trái nên xe con được vượt bên phải.",
+   "tip": "Xe trước đang rẽ trái thì được vượt bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 2"
+  }
  },
  {
   "id": 531,
@@ -7442,7 +7647,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "531.webp"
+  "image": "531.webp",
+  "explain": {
+   "why": "Giữa đường là vạch đôi, một vạch liền và một vạch đứt. Xe con ở phía vạch đứt nên được vượt; xe tải ở phía vạch liền mà vẫn vượt là sai.",
+   "tip": "Vạch đôi: bên nào là vạch đứt thì bên đó được vượt.",
+   "source": null
+  }
  },
  {
   "id": 532,
@@ -7455,7 +7665,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "532.webp"
+  "image": "532.webp",
+  "explain": {
+   "why": "Xe chữa cháy đi làm nhiệm vụ chữa cháy được đi vào đường ngược chiều, nên không vi phạm. Xe tải quay đầu ở nơi có biển cấm quay đầu nên vi phạm.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 4"
+  }
  },
  {
   "id": 533,
@@ -7468,7 +7683,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "533.webp"
+  "image": "533.webp",
+  "explain": {
+   "why": "Ngã ba có các đường ngang nhau. Xe tải rẽ phải, không cắt hướng xe nào, lại ở bên phải xe khách nên đi trước. Xe khách đi thẳng đi tiếp theo. Xe con rẽ trái phải nhường xe khách đi ngược chiều nên đi sau cùng.",
+   "tip": "Đường ngang nhau thì nhường xe đến từ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2 và Điều 15 khoản 3"
+  }
  },
  {
   "id": 534,
@@ -7481,7 +7701,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "534.webp"
+  "image": "534.webp",
+  "explain": {
+   "why": "Xe khách và xe tải đều rẽ phải, không cắt hướng nhau nên đi cùng lúc. Xe con rẽ trái phải nhường xe khách đi ngược chiều nên đi sau cùng.",
+   "tip": "Rẽ trái thì nhường xe đi ngược chiều.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 535,
@@ -7494,7 +7719,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "535.webp"
+  "image": "535.webp",
+  "explain": {
+   "why": "Đường hướng 4 có biển cấm đi ngược chiều, nên xe ô tô tải được đi mọi hướng trừ hướng 4.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 536,
@@ -7508,7 +7738,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "536.webp"
+  "image": "536.webp",
+  "explain": {
+   "why": "Xe công an đi làm nhiệm vụ khẩn cấp đi trước. Xe con và xe tải cùng trên đường ưu tiên; xe tải rẽ trái nên nhường xe con đi thẳng ngược chiều. Xe khách có biển nhường đường nên đi cuối cùng.",
+   "tip": "Xe ưu tiên, rồi đường ưu tiên, rồi mới đến đường nhánh.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2, Điều 22 khoản 1 và Điều 15 khoản 3"
+  }
  },
  {
   "id": 537,
@@ -7522,7 +7757,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "537.webp"
+  "image": "537.webp",
+  "explain": {
+   "why": "Biển cấm rẽ trái nên xe tải không được đi hướng 2; biển này không cấm quay đầu. Biển ở hướng 4 cấm máy kéo, không cấm ô tô tải. Vì vậy xe được đi hướng 1, 3 và 4.",
+   "tip": "Biển cấm rẽ trái không cấm quay đầu.",
+   "source": null
+  }
  },
  {
   "id": 538,
@@ -7535,7 +7775,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "538.webp"
+  "image": "538.webp",
+  "explain": {
+   "why": "Phía gần: mũi tên rẽ trái đỏ nên xe khách ở làn rẽ trái đứng chờ; xe tải đi thẳng, xe con rẽ phải theo mũi tên xanh. Phía bên kia: xe tải rẽ phải, xe con đi thẳng theo hướng đèn cho phép, xe mô tô đứng chờ. Không xe nào đi vào hướng đèn đỏ nên tất cả đều đúng.",
+   "tip": "Đèn mũi tên nào đỏ thì cấm đi hướng đó.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm a"
+  }
  },
  {
   "id": 539,
@@ -7549,7 +7794,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "539.webp"
+  "image": "539.webp",
+  "explain": {
+   "why": "Biển ở hướng 2 cấm xe mô tô, biển ở hướng 3 chỉ cấm xe ô tô. Vì vậy xe mô tô được đi hướng 1 và hướng 3.",
+   "tip": "Đọc kỹ biển cấm loại xe nào, xe khác không bị cấm.",
+   "source": null
+  }
  },
  {
   "id": 540,
@@ -7562,7 +7812,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "540.webp"
+  "image": "540.webp",
+  "explain": {
+   "why": "Xe quân sự và xe công an đi làm nhiệm vụ khẩn cấp cùng một nhóm ưu tiên nên đi trước xe con và xe mô tô. Giữa hai xe cùng nhóm, xe quân sự đến từ bên phải xe công an nên đi trước.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2 điểm b và Điều 22 khoản 2"
+  }
  },
  {
   "id": 541,
@@ -7574,7 +7829,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "541.webp"
+  "image": "541.webp",
+  "explain": {
+   "why": "Biển báo dốc cho thấy xe A đang xuống dốc, xe B đang lên dốc. Xe xuống dốc phải nhường xe lên dốc, nên xe A phải nhường.",
+   "tip": "Xuống dốc nhường lên dốc.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 17 khoản 2 điểm b"
+  }
  },
  {
   "id": 542,
@@ -7586,7 +7846,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "542.webp"
+  "image": "542.webp",
+  "explain": {
+   "why": "Dù đèn xanh, xe con quay đầu ngay trên vạch đi bộ qua đường phía bên kia, nên vi phạm.",
+   "tip": "Không quay đầu trên vạch đi bộ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 4"
+  }
  },
  {
   "id": 543,
@@ -7600,7 +7865,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "543.webp"
+  "image": "543.webp",
+  "explain": {
+   "why": "Biển trên giá chia làn: hai làn bên trái cho ô tô, hai làn bên phải cho xe mô tô. Xe mô tô (C) đi vào làn ô tô và xe con (E) đi vào làn xe mô tô nên vi phạm.",
+   "tip": "Đi đúng làn có hình xe của mình.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 4"
+  }
  },
  {
   "id": 544,
@@ -7626,7 +7896,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "545.webp"
+  "image": "545.webp",
+  "explain": {
+   "why": "Hướng 4 bị biển cấm rẽ phải chặn, hướng 3 đi vào đoạn có biển cấm đi ngược chiều. Hướng 1 (rẽ trái) và hướng 2 (đi thẳng) không bị biển nào cấm.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 546,
@@ -7638,7 +7913,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "546.webp"
+  "image": "546.webp",
+  "explain": {
+   "why": "Xe con (B) chuyển làn, cắt chéo sang bên phải đi ngang qua làn của xe con (A). Xe chuyển làn chỉ được chuyển khi giữ được khoảng cách an toàn với xe hai bên, nên (B) phải nhường (A).",
+   "tip": "Ai cắt ngang làn người khác thì người đó nhường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 2"
+  }
  },
  {
   "id": 547,
@@ -7651,7 +7931,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "547.webp"
+  "image": "547.webp",
+  "explain": {
+   "why": "Đèn xanh cho phép đi, nhưng xe bạn rẽ trái nên phải nhường xe buýt đi ngược chiều và xe tải đang đi trong ngã tư. Chỉ rẽ khi không cản đường các xe đó.",
+   "tip": "Đèn xanh là được đi, không phải được đi trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 548,
@@ -7665,7 +7950,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "548.webp"
+  "image": "548.webp",
+  "explain": {
+   "why": "Biển trên giá long môn chia làn riêng cho từng loại xe. Xe con (E) và xe mô tô (D) đi vào làn không dành cho loại xe của mình.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 4"
+  }
  },
  {
   "id": 549,
@@ -7677,7 +7967,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "549.webp"
+  "image": "549.webp",
+  "explain": {
+   "why": "Biển tam giác ngược báo xe bạn sắp vào đường ưu tiên. Xe bạn từ đường nhánh rẽ phải nên phải nhường xe tải đang đi trên đường chính.",
+   "tip": "Gặp biển tam giác ngược: mình là đường nhánh, phải nhường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 550,
@@ -7690,7 +7985,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "550.webp"
+  "image": "550.webp",
+  "explain": {
+   "why": "Biển phía trước là biển cấm rẽ trái, biển này không cấm quay đầu. Hướng B quay đầu ngay trên vạch người đi bộ qua đường nên bị cấm, còn hướng A quay đầu trong ngã tư nên được phép.",
+   "tip": "Không bao giờ quay đầu trên vạch người đi bộ qua đường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 4"
+  }
  },
  {
   "id": 551,
@@ -7704,7 +8004,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "551.webp"
+  "image": "551.webp",
+  "explain": {
+   "why": "Biển báo xe bạn đang trên đường ưu tiên, xe con và xe tải đi từ đường không ưu tiên. Xe bạn đi thẳng và xe con rẽ phải không cắt nhau nên đi trước, xe tải rẽ trái cắt qua hướng đi của cả hai nên đi sau cùng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 552,
@@ -7717,7 +8022,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "552.webp"
+  "image": "552.webp",
+  "explain": {
+   "why": "Muốn vượt xe tải, xe bạn phải báo hiệu bằng đèn hoặc còi cho xe tải biết. Chỉ khi đủ điều kiện an toàn mới tăng tốc vượt.",
+   "tip": "Vượt xe: báo hiệu trước, an toàn rồi mới vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 5"
+  }
  },
  {
   "id": 553,
@@ -7730,7 +8040,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "553.webp"
+  "image": "553.webp",
+  "explain": {
+   "why": "Hướng của xe con và xe tải đang đèn đỏ cho đi thẳng và rẽ phải, chỉ có đèn rẽ trái xanh cho xe khách. Xe mô tô phía đối diện rẽ phải theo đèn xanh của hướng mình.",
+   "tip": "Đèn mũi tên nào thì chỉ cho hướng đó.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 554,
@@ -7743,7 +8058,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "554.webp"
+  "image": "554.webp",
+  "explain": {
+   "why": "Xe con (A), xe con (C), xe con (E) đi đúng làn bên phải vạch vàng, xe buýt (G) đi trong làn dành riêng cho xe buýt. Xe con (B) lấn sang phần đường ngược chiều, xe tải (D) đi vào làn xe buýt nên vi phạm.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 4"
+  }
  },
  {
   "id": 555,
@@ -7755,7 +8075,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "555.webp"
+  "image": "555.webp",
+  "explain": {
+   "why": "Xe tải đang đi tới ngã tư ngay phía trước. Luật cấm vượt xe ở nơi đường giao nhau.",
+   "tip": "Gần ngã ba, ngã tư thì không vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 6 điểm đ"
+  }
  },
  {
   "id": 556,
@@ -7767,7 +8092,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "556.webp"
+  "image": "556.webp",
+  "explain": {
+   "why": "Xe mô tô đang ở ngay chỗ đường giao nhau có biển nhường đường. Luật cấm vượt xe ở nơi đường giao nhau.",
+   "tip": "Gần ngã ba, ngã tư thì không vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 6 điểm đ"
+  }
  },
  {
   "id": 557,
@@ -7781,7 +8111,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "557.webp"
+  "image": "557.webp",
+  "explain": {
+   "why": "Biển phía trước là cấm đỗ xe, vẫn cho dừng xe. Vị trí B và C ở sát lề bên phải nên được dừng, vị trí A ở bên trái đường nên không được dừng.",
+   "tip": "Một gạch chéo là cấm đỗ, hai gạch chéo là cấm cả dừng lẫn đỗ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 6"
+  }
  },
  {
   "id": 558,
@@ -7795,7 +8130,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "558.webp"
+  "image": "558.webp",
+  "explain": {
+   "why": "Biển có hai gạch chéo là biển cấm dừng xe và đỗ xe. Vì vậy cả vị trí A và B đều không được dừng.",
+   "tip": "Một gạch chéo là cấm đỗ, hai gạch chéo là cấm cả dừng lẫn đỗ.",
+   "source": null
+  }
  },
  {
   "id": 559,
@@ -7809,7 +8149,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "559.webp"
+  "image": "559.webp",
+  "explain": {
+   "why": "Biển tròn xanh mũi tên thẳng chỉ cho đi thẳng. Xe ô tô con bật đèn xin rẽ trái, xe mô tô bật đèn xin rẽ, nên cả hai xe đều đi sai hướng biển cho phép.",
+   "tip": "Biển tròn xanh là bắt buộc làm theo.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 560,
@@ -7822,7 +8167,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "560.webp"
+  "image": "560.webp",
+  "explain": {
+   "why": "Đèn rẽ trái đang đỏ nhưng xe tải vẫn rẽ trái. Xe con rẽ phải theo đèn rẽ phải đang xanh nên đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 561,
@@ -7835,7 +8185,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "561.webp"
+  "image": "561.webp",
+  "explain": {
+   "why": "Đèn đi thẳng đang đỏ nhưng xe khách vẫn đi thẳng. Xe tải ở làn giữa rẽ trái, cắt ngang đường xe khách, trong khi trước khi rẽ phải chuyển dần sang làn gần nhất với hướng rẽ (Điều 15 khoản 2).",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 562,
@@ -7849,7 +8204,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "562.webp"
+  "image": "562.webp",
+  "explain": {
+   "why": "Đèn đi thẳng của cả hai hướng đang đỏ, nhưng xe tải, xe khách và xe mô tô vẫn đi thẳng. Xe con rẽ phải theo đèn rẽ phải đang xanh nên đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 563,
@@ -7863,7 +8223,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "563.webp"
+  "image": "563.webp",
+  "explain": {
+   "why": "Hai hướng chỉ có đèn đi thẳng màu xanh, đèn rẽ trái đang đỏ. Xe khách và xe tải rẽ trái nên vi phạm, xe con đi thẳng nên đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 564,
@@ -7876,7 +8241,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "564.webp"
+  "image": "564.webp",
+  "explain": {
+   "why": "Xe phía trước bị hỏng nằm trên đường, xe bạn phải vượt qua. Trước khi vượt phải quan sát trước sau, báo hiệu bằng đèn hoặc còi và chỉ vượt khi an toàn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 5"
+  }
  },
  {
   "id": 565,
@@ -7890,7 +8260,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "565.webp"
+  "image": "565.webp",
+  "explain": {
+   "why": "Xe khách rẽ trái theo đèn rẽ trái đang xanh, xe mô tô rẽ phải theo đèn rẽ phải đang xanh của hướng mình. Xe tải và xe con đi theo hướng đang đèn đỏ.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 566,
@@ -7904,7 +8279,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "566.webp"
+  "image": "566.webp",
+  "explain": {
+   "why": "Xe tải (D) đi vào làn dành riêng cho xe buýt. Xe con (B) đè qua vạch vàng, lấn sang phần đường ngược chiều.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 4"
+  }
  },
  {
   "id": 567,
@@ -7917,7 +8297,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "567.webp"
+  "image": "567.webp",
+  "explain": {
+   "why": "Biển nhường đường và biển phụ cho thấy đường ưu tiên nối từ bên trái lên phía trước, nên xe mô tô trên đường ưu tiên đi trước. Xe con và xe bạn cùng ở đường không ưu tiên, xe con đến từ bên phải nên đi trước xe bạn.",
+   "tip": "Biển phụ dưới biển nhường đường vẽ nét đậm là đường ưu tiên.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 568,
@@ -7930,7 +8315,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "568.webp"
+  "image": "568.webp",
+  "explain": {
+   "why": "Ngã ba không có biển ưu tiên, xe con đến từ bên phải nên xe bạn phải nhường xe con. Xe mô tô đi ngược chiều và rẽ trái nên phải nhường xe bạn đi thẳng.",
+   "tip": "Nơi giao nhau ngang hàng: nhường xe bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 569,
@@ -7943,7 +8333,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "569.webp"
+  "image": "569.webp",
+  "explain": {
+   "why": "Đèn đỏ đặt phía trước, sau chỗ rẽ phải, nên xe con đi thẳng tới đèn phải dừng. Xe bạn rẽ phải vào đường ngay trước chỗ đặt đèn, không đi qua đèn đó nên không phải dừng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 570,
@@ -7957,7 +8352,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "570.webp"
+  "image": "570.webp",
+  "explain": {
+   "why": "Xe bạn ở làn có mũi tên đi thẳng và rẽ trái, đèn đang xanh. Vì vậy xe bạn được đi thẳng hoặc rẽ trái, còn rẽ phải là việc của làn bên phải.",
+   "tip": "Đi theo mũi tên vẽ trên làn mình đang đứng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 6"
+  }
  },
  {
   "id": 571,
@@ -7970,7 +8370,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "571.webp"
+  "image": "571.webp",
+  "explain": {
+   "why": "Đèn chính đang đỏ, chỉ có mũi tên rẽ phải xanh cho làn bên phải. Xe bạn ở làn đi thẳng và rẽ trái nên phải dừng trước vạch, đợi đèn xanh rồi đi thẳng hoặc rẽ trái.",
+   "tip": "Đèn mũi tên nào thì chỉ cho hướng đó.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm c"
+  }
  },
  {
   "id": 572,
@@ -7983,7 +8388,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "572.webp"
+  "image": "572.webp",
+  "explain": {
+   "why": "Xe bạn rẽ phải phải nhường xe đạp đang đi thẳng bên phải và xe tải đang đi trên đường sắp rẽ vào. Giảm tốc độ, để hai xe đi qua rồi mới rẽ.",
+   "tip": "Rẽ phải: coi chừng xe đạp, xe máy đi thẳng bên phải mình.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 573,
@@ -7996,7 +8406,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "573.webp"
+  "image": "573.webp",
+  "explain": {
+   "why": "Người đi bộ đang qua đường ở chỗ xe bạn rẽ vào, xe con màu xanh đang rẽ phía trước. Giảm tốc độ, nhường người đi bộ rồi rẽ theo sau xe con màu xanh.",
+   "tip": "Chuyển hướng luôn nhường người đi bộ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 574,
@@ -8009,7 +8424,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "574.webp"
+  "image": "574.webp",
+  "explain": {
+   "why": "Biển STOP buộc xe bạn dừng lại. Xe bạn rẽ trái nên phải nhường xe đạp đang qua đường và xe khách đi ngược chiều.",
+   "tip": "Gặp biển STOP: dừng hẳn, nhường hết rồi mới đi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 575,
@@ -8022,7 +8442,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "575.webp"
+  "image": "575.webp",
+  "explain": {
+   "why": "Biển tam giác báo xe bạn đang trên đường ưu tiên, còn xe tải ở đường nhánh bên trái có biển nhường đường. Vì vậy xe tải phải nhường.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 576,
@@ -8034,7 +8459,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "576.webp"
+  "image": "576.webp",
+  "explain": {
+   "why": "Xe tải nhỏ đỗ chắn trên làn của xe bạn, xe đi ngược chiều không bị vật cản. Xe có chướng ngại vật phía trước phải nhường đường.",
+   "tip": "Bên nào có vật cản thì bên đó nhường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 17 khoản 2 điểm c"
+  }
  },
  {
   "id": 577,
@@ -8046,7 +8476,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "577.webp"
+  "image": "577.webp",
+  "explain": {
+   "why": "Phía trước có xe con đi ngược chiều, không đủ điều kiện an toàn để vượt đoàn xe đạp. Xe bạn phải đi chậm theo sau.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 3"
+  }
  },
  {
   "id": 578,
@@ -8060,7 +8495,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "578.webp"
+  "image": "578.webp",
+  "explain": {
+   "why": "Phía trước có xe đang lùi và xe con đang chuyển làn. Không có xe sau xin vượt thì chuyển sang làn trái, có xe xin vượt thì giảm tốc độ, ở lại làn và dừng nếu cần.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 2"
+  }
  },
  {
   "id": 579,
@@ -8073,7 +8513,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "579.webp"
+  "image": "579.webp",
+  "explain": {
+   "why": "Xe phía trước đang lùi ra khỏi chỗ đỗ, người lái khó nhìn thấy xe bạn. Giảm tốc độ và dừng lại để xe đó lùi ra an toàn.",
+   "tip": "Thấy xe đang lùi thì dừng, đừng chen.",
+   "source": null
+  }
  },
  {
   "id": 580,
@@ -8086,7 +8531,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "580.webp"
+  "image": "580.webp",
+  "explain": {
+   "why": "Xe màu xanh đang vượt và lấn sang làn của xe bạn. Xe bạn phải giảm tốc độ và đi sát về bên phải để tránh.",
+   "tip": "Gặp xe lấn làn: giảm tốc độ, nép phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 17 khoản 1"
+  }
  },
  {
   "id": 581,
@@ -8099,7 +8549,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "581.webp"
+  "image": "581.webp",
+  "explain": {
+   "why": "Xe tải phía trước đã bật tín hiệu xin chuyển làn. Xe bạn phải giảm tốc độ, chờ xe tải chuyển làn xong.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm h"
+  }
  },
  {
   "id": 582,
@@ -8112,7 +8567,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "582.webp"
+  "image": "582.webp",
+  "explain": {
+   "why": "Biển nhường đường báo phía trước là đường ưu tiên, nhưng lúc này không có xe nào trên đường đó. Xe bạn chỉ cần giảm tốc độ, quan sát rồi đi thẳng.",
+   "tip": "Biển nhường đường không bắt dừng hẳn khi đường trống.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm d"
+  }
  },
  {
   "id": 583,
@@ -8125,7 +8585,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "583.webp"
+  "image": "583.webp",
+  "explain": {
+   "why": "Ngã tư không có biển ưu tiên, xe bạn rẽ trái. Xe mô tô đến từ bên phải phải nhường xe đạp đến từ bên phải nó, còn xe bạn rẽ trái phải nhường cả hai.",
+   "tip": "Nơi giao nhau ngang hàng: nhường xe bên phải; rẽ trái thường đi sau cùng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 584,
@@ -8139,7 +8604,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "584.webp"
+  "image": "584.webp",
+  "explain": {
+   "why": "Biển và biển phụ cho thấy xe bạn rẽ trái trên đường ưu tiên nên đi trước. Xe con và xe tải cùng ở đường không ưu tiên, xe tải có xe con ở bên phải nên nhường xe con.",
+   "tip": "Biển phụ vẽ nét đậm là đường ưu tiên.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 585,
@@ -8151,7 +8621,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "585.webp"
+  "image": "585.webp",
+  "explain": {
+   "why": "Biển nhường đường và biển phụ cho thấy đường ưu tiên nối từ bên trái lên phía trước, xe con đang đi trên đường đó. Xe bạn ở đường không ưu tiên nên phải nhường.",
+   "tip": "Gặp biển tam giác ngược: mình là đường nhánh, phải nhường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 586,
@@ -8163,7 +8638,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "586.webp"
+  "image": "586.webp",
+  "explain": {
+   "why": "Biển tròn viền đỏ có mũi tên đỏ chỉ chiều đi của xe bạn là biển nhường đường cho xe đi ngược chiều qua đoạn đường hẹp. Xe bạn phải để xe ngược chiều qua gầm cầu trước.",
+   "tip": "Mũi tên đỏ trên biển là chiều phải nhường.",
+   "source": null
+  }
  },
  {
   "id": 587,
@@ -8176,7 +8656,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "587.webp"
+  "image": "587.webp",
+  "explain": {
+   "why": "Biển báo có vạch người đi bộ qua đường và người đi bộ đang chờ sang đường. Xe bạn giảm tốc độ, để người đi bộ sang trước rồi mới đi.",
+   "tip": "Vạch người đi bộ: người đi bộ đi trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm a"
+  }
  },
  {
   "id": 588,
@@ -8188,7 +8673,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "588.webp"
+  "image": "588.webp",
+  "explain": {
+   "why": "Biển phía trước là biển giao nhau với đường không ưu tiên (nét dọc đậm, nét ngang mảnh): xe bạn đang đi trên đường ưu tiên. Xe con màu cam ở đường bên phải là đường không ưu tiên nên phải nhường, xe bạn rẽ trái đi trước.",
+   "tip": "Biển tam giác có nét dọc đậm, nét ngang mảnh: mình đang đi trên đường ưu tiên.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 589,
@@ -8201,7 +8691,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "589.webp"
+  "image": "589.webp",
+  "explain": {
+   "why": "Ngã tư không có biển ưu tiên, xe bạn rẽ trái nên đi sau cùng. Xe tải rẽ phải đi trước, xe con có xe tải ở bên phải nên đi sau xe tải, rồi mới đến xe bạn.",
+   "tip": "Nơi giao nhau ngang hàng: nhường xe bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 590,
@@ -8214,7 +8709,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "590.webp"
+  "image": "590.webp",
+  "explain": {
+   "why": "Đường vòng và có vạch vàng liền giữa đường. Xe bạn phải giảm tốc độ và đi sát phần đường bên phải, không lấn sang trái.",
+   "tip": "Vào cua: giảm tốc độ, giữ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm d"
+  }
  },
  {
   "id": 591,
@@ -8226,7 +8726,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "591.webp"
+  "image": "591.webp",
+  "explain": {
+   "why": "Đèn xanh cho cả hai hướng, xe bạn rẽ trái còn xe tải đi thẳng ngược chiều. Xe rẽ trái phải nhường xe đi ngược chiều nên xe tải đi trước.",
+   "tip": "Rẽ trái nhường xe đi thẳng ngược chiều.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 592,
@@ -8239,7 +8744,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "592.webp"
+  "image": "592.webp",
+  "explain": {
+   "why": "Đèn đỏ ở đường ngang đang nhấp nháy. Xe con dừng trước vạch dừng nên đúng, xe mô tô dừng quá vạch, sát đường ray nên sai.",
+   "tip": "Gặp đường sắt: dừng trước vạch, không dừng sát ray.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 1"
+  }
  },
  {
   "id": 593,
@@ -8252,7 +8762,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "593.webp"
+  "image": "593.webp",
+  "explain": {
+   "why": "Ngã tư không có biển ưu tiên, xe bạn đi thẳng và không có xe nào bên phải nên đi trước. Xe tải đến từ bên trái xe bạn nên đi sau, xe đạp rẽ trái có xe tải ở bên phải nên đi sau cùng.",
+   "tip": "Nơi giao nhau ngang hàng: nhường xe bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 594,
@@ -8265,7 +8780,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "594.webp"
+  "image": "594.webp",
+  "explain": {
+   "why": "Hướng 1 đi đúng phần đường bên phải tới nơi giao nhau rồi mới rẽ trái. Hướng 2 cắt chéo sang phần đường của xe ngược chiều trước khi tới chỗ rẽ.",
+   "tip": "Rẽ trái không cắt góc.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 595,
@@ -8278,7 +8798,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "595.webp"
+  "image": "595.webp",
+  "explain": {
+   "why": "Xe ngược chiều bật đèn pha làm xe bạn bị chói, khó nhìn thấy đường. Giữ đèn chiếu gần, giảm tốc độ và đi sau xe phía trước, không vượt lúc này.",
+   "tip": "Bị chói đèn: giảm tốc độ, nhìn sang mép phải đường, không vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 20 khoản 2 điểm c"
+  }
  },
  {
   "id": 596,
@@ -8291,7 +8816,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "596.webp"
+  "image": "596.webp",
+  "explain": {
+   "why": "Rào chắn đang dịch chuyển và đèn đỏ đang sáng, nhân viên gác chắn đang đóng đường. Xe bạn phải dừng trước rào chắn, không được cố vượt qua.",
+   "tip": "Rào chắn đang hạ là phải dừng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 1"
+  }
  },
  {
   "id": 597,
@@ -8303,7 +8833,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "597.webp"
+  "image": "597.webp",
+  "explain": {
+   "why": "Xe con màu đỏ cắt thẳng vào làn cao tốc ngay trước xe màu xanh đang chạy tới. Khi nhập làn cao tốc phải nhường xe đang chạy và giữ khoảng cách an toàn.",
+   "tip": "Nhập cao tốc: xe trên đường đi trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 1 điểm a"
+  }
  },
  {
   "id": 598,
@@ -8315,7 +8850,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "598.webp"
+  "image": "598.webp",
+  "explain": {
+   "why": "Xe con màu xanh phía trước đang vượt xe tải. Luật chỉ cho vượt khi xe chạy trước không có tín hiệu vượt xe khác.",
+   "tip": "Xe trước đang vượt thì mình chờ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 3"
+  }
  },
  {
   "id": 599,
@@ -8327,7 +8867,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "599.webp"
+  "image": "599.webp",
+  "explain": {
+   "why": "Giữa đường là vạch kép một nét liền, một nét đứt; nét đứt nằm về phía xe con màu vàng nên xe vàng được cắt qua để vượt bên trái rồi trở về làn mình. Vượt như vậy là đúng.",
+   "tip": "Vạch kép một liền một đứt: chỉ được cắt qua khi nét đứt nằm ở phía làn mình.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 2"
+  }
  },
  {
   "id": 600,
@@ -8340,6 +8885,11 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "600.webp"
+  "image": "600.webp",
+  "explain": {
+   "why": "Xe container dài, khi rẽ phải thân xe quét vào phía bên phải và người lái khó thấy xe phía sau. Xe con màu xanh và xe máy phải giảm tốc độ, chờ xe container rẽ xong.",
+   "tip": "Xe dài rẽ phải: đừng chen vào bên phải.",
+   "source": null
+  }
  }
 ]
