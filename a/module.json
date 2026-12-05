@@ -130,7 +130,273 @@
       "provisional": true
     }
   ],
-  "simulator": null,
+  "simulator": {
+    "name": "Sân sát hạch xe mô tô hạng A",
+    "beta": true,
+    "course": "course.json",
+    "voice": null,
+    "rules": [
+      {
+        "id": "tt12-2025",
+        "name": "Thông tư 12/2025/TT-BCA",
+        "effective": "2025-06-01",
+        "source": "Thông tư 12/2025/TT-BCA Phụ lục II mục B (Công báo Số 471+472 ngày 15/3/2025), giữ hiệu lực tới 28/02/2027 theo Thông tư 108/2026/TT-BCA Điều 41 khoản 6",
+        "minutes": 10,
+        "start": 100,
+        "passMark": 80,
+        "general": [
+          {
+            "id": "line",
+            "text": "Bánh xe đè vào vạch giới hạn hình sát hạch",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "bar",
+            "text": "Bánh xe đè vào vạch cản của hình sát hạch",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "foot",
+            "text": "Chạm chân xuống đất",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "stall",
+            "text": "Xe bị chết máy",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "time",
+            "text": "Thời gian thực hiện các bài sát hạch quá 10 phút",
+            "points": 5,
+            "every": "60s",
+            "exempt": [],
+            "limit": {
+              "seconds": 600
+            }
+          },
+          {
+            "id": "order",
+            "text": "Đi không đúng trình tự bài sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "out",
+            "text": "Hai bánh xe ra ngoài hình sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "fall",
+            "text": "Xe bị đổ trong quá trình sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "unfinished",
+            "text": "Không hoàn thành bài sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          }
+        ],
+        "extra": [],
+        "exercises": [
+          {
+            "id": "figure8",
+            "no": 1,
+            "name": "Đi qua hình số 8",
+            "short": "Hình số 8",
+            "limitSeconds": null,
+            "faults": []
+          },
+          {
+            "id": "straight",
+            "no": 2,
+            "name": "Đi qua vạch đường thẳng",
+            "short": "Đường thẳng",
+            "limitSeconds": null,
+            "faults": []
+          },
+          {
+            "id": "bars",
+            "no": 3,
+            "name": "Đi qua đường có vạch cản",
+            "short": "Vạch cản",
+            "limitSeconds": null,
+            "faults": []
+          },
+          {
+            "id": "bumps",
+            "no": 4,
+            "name": "Đi qua đường gồ ghề",
+            "short": "Gồ ghề",
+            "limitSeconds": null,
+            "faults": []
+          }
+        ]
+      },
+      {
+        "id": "tt108-2026",
+        "name": "Thông tư 108/2026/TT-BCA",
+        "effective": "2027-03-01",
+        "source": "Thông tư 108/2026/TT-BCA Phụ lục I mục B, bài sát hạch số 1; áp dụng từ 01/03/2027 theo Điều 41 khoản 2",
+        "minutes": 3,
+        "start": 100,
+        "passMark": 80,
+        "general": [
+          {
+            "id": "mirror",
+            "text": "Không chỉnh gương chiếu hậu trước khi xuất phát",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "signal",
+            "text": "Không bật, không tắt xi nhan tại các vị trí quy định",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "line",
+            "text": "Bánh xe đè vào vạch giới hạn hình sát hạch",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "bar",
+            "text": "Bánh xe đè vào vạch cản của hình sát hạch",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "foot",
+            "text": "Chạm chân xuống đất",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "stall",
+            "text": "Xe bị chết máy",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "posture",
+            "text": "Không để chân đúng vị trí, lái xe bằng một tay",
+            "points": 5,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "time",
+            "text": "Thời gian thực hiện các bài sát hạch quá 03 phút",
+            "points": 5,
+            "every": "15s",
+            "exempt": [],
+            "limit": {
+              "seconds": 180
+            }
+          },
+          {
+            "id": "headCheck",
+            "text": "Không ngoái đầu qua vai quan sát phía sau bên trái, phía sau bên phải trước khi xuất phát",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "helmet",
+            "text": "Không đội mũ bảo hiểm hoặc đội mũ bảo hiểm nhưng không cài quai đúng quy cách",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "order",
+            "text": "Đi không đúng trình tự bài sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "out",
+            "text": "Hai bánh xe ra ngoài hình sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "fall",
+            "text": "Xe bị đổ trong quá trình sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          },
+          {
+            "id": "unfinished",
+            "text": "Không hoàn thành bài sát hạch",
+            "points": null,
+            "every": "once",
+            "exempt": []
+          }
+        ],
+        "extra": [],
+        "exercises": [
+          {
+            "id": "figure8",
+            "no": 1,
+            "name": "Xuất phát, đi qua hình số 8",
+            "short": "Hình số 8",
+            "limitSeconds": null,
+            "faults": []
+          },
+          {
+            "id": "straight",
+            "no": 2,
+            "name": "Đi qua vạch đường thẳng",
+            "short": "Đường thẳng",
+            "limitSeconds": null,
+            "faults": []
+          },
+          {
+            "id": "bars",
+            "no": 3,
+            "name": "Đi qua đường có vạch cản",
+            "short": "Vạch cản",
+            "limitSeconds": null,
+            "faults": []
+          },
+          {
+            "id": "bumps",
+            "no": 4,
+            "name": "Đi qua đường gồ ghề",
+            "short": "Gồ ghề",
+            "limitSeconds": null,
+            "faults": []
+          }
+        ]
+      }
+    ]
+  },
   "day": null,
   "journey": null
 }

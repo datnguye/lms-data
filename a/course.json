@@ -1,0 +1,396 @@
+{
+ "kind": "motorbike",
+ "name": "Sân sát hạch xe mô tô hạng A",
+ "note": "Sơ đồ vẽ theo kích thước QCVN 15:2026/BCA cho hạng A, không phải sân của một trung tâm cụ thể. Từ 01/01/2028 có thêm bài sát hạch số 2 (11 tình huống trên sân, 5 phút); trang chưa có bài này.",
+ "size": [
+  54.0,
+  23.0
+ ],
+ "marks": [
+  {
+   "kind": "line",
+   "d": "M4.7 5.43 L4.56 5.63 L4.43 5.84 L4.32 6.06 L4.23 6.28 L4.15 6.51 L4.09 6.74 L4.04 6.98 L4.01 7.22 L4.0 7.47 L4.01 7.71 L4.03 7.95 L4.07 8.19 L4.13 8.43 L4.2 8.66 L4.29 8.88 L4.4 9.1 L4.52 9.31 L4.66 9.51 L4.81 9.7 L4.97 9.88 L5.15 10.05 L5.34 10.2 L5.54 10.34 L5.74 10.47 L5.96 10.58 L6.18 10.68 L6.41 10.75 L6.65 10.82 L6.89 10.86 L7.13 10.89 L7.37 10.9 L7.61 10.89 L7.86 10.87 L8.1 10.83 L8.33 10.77 L8.56 10.7 L8.79 10.6 L9.01 10.5 L9.22 10.37 L9.22 10.37 L9.37 10.29 L9.53 10.21 L9.69 10.14 L9.86 10.09 L10.03 10.04 L10.2 10.01 L10.37 9.99 L10.55 9.99 L10.73 9.99 L10.9 10.01 L11.07 10.04 L11.24 10.09 L11.41 10.14 L11.57 10.21 L11.73 10.29 L11.88 10.37 L11.88 10.37 L12.09 10.5 L12.31 10.6 L12.53 10.69 L12.76 10.77 L13.0 10.83 L13.23 10.87 L13.47 10.89 L13.71 10.9 L13.95 10.89 L14.19 10.86 L14.43 10.82"
+  },
+  {
+   "kind": "line",
+   "d": "M15.27 10.51 L15.48 10.4 L15.68 10.26 L15.87 10.12 L16.05 9.96 L16.21 9.79 L16.37 9.61 L16.51 9.42 L16.64 9.22 L16.75 9.01 L16.85 8.79 L16.93 8.56 L17.0 8.34 L17.05 8.1 L17.08 7.87 L17.1 7.63 L17.1 7.39 L17.08 7.15 L17.05 6.92 L17.0 6.69 L16.94 6.46 L16.85 6.23 L16.76 6.01 L16.65 5.8 L16.52 5.6 L16.38 5.41 L16.23 5.23 L16.06 5.05 L15.89 4.9 L15.7 4.75 L15.5 4.62 L15.29 4.5 L15.08 4.39 L14.86 4.3 L14.63 4.23 L14.4 4.17 L14.17 4.13 L13.93 4.11 L13.69 4.1 L13.45 4.11 L13.22 4.13 L12.98 4.18 L12.75 4.24 L12.52 4.31 L12.3 4.4 L12.09 4.51 L11.88 4.63 L11.88 4.63 L11.73 4.71 L11.57 4.79 L11.41 4.86 L11.24 4.91 L11.07 4.96 L10.9 4.99 L10.73 5.01 L10.55 5.01 L10.37 5.01 L10.2 4.99 L10.03 4.96 L9.86 4.91 L9.69 4.86 L9.53 4.79 L9.37 4.71 L9.22 4.63 L9.22 4.63 L9.01 4.5 L8.79 4.4 L8.56 4.3 L8.33 4.23 L8.09 4.17 L7.85 4.13 L7.61 4.11 L7.37 4.1 L7.13 4.11 L6.88 4.14 L6.65 4.18 L6.41 4.25 L6.18 4.33 L5.96 4.42 L5.74 4.53 L5.53 4.66 L5.33 4.8"
+  },
+  {
+   "kind": "line",
+   "d": "M9.9 7.5 L9.89 7.67 L9.88 7.85 L9.85 8.02 L9.8 8.19 L9.75 8.36 L9.68 8.52 L9.61 8.67 L9.52 8.82 L9.42 8.97 L9.32 9.11 L9.2 9.24 L9.07 9.36 L8.94 9.47 L8.8 9.57 L8.65 9.67 L8.5 9.75 L8.34 9.82 L8.17 9.88 L8.0 9.93 L7.83 9.96 L7.66 9.99 L7.49 10.0 L7.31 10.0 L7.14 9.99 L6.97 9.96 L6.8 9.93 L6.63 9.88 L6.46 9.82 L6.3 9.75 L6.15 9.67 L6.0 9.57 L5.86 9.47 L5.73 9.36 L5.6 9.24 L5.48 9.11 L5.38 8.97 L5.28 8.82 L5.19 8.67 L5.12 8.52 L5.05 8.36 L5.0 8.19 L4.95 8.02 L4.92 7.85 L4.91 7.67 L4.9 7.5 L4.91 7.33 L4.92 7.15 L4.95 6.98 L5.0 6.81 L5.05 6.64 L5.12 6.48 L5.19 6.33 L5.28 6.18 L5.38 6.03 L5.48 5.89 L5.6 5.76 L5.73 5.64 L5.86 5.53 L6.0 5.43 L6.15 5.33 L6.3 5.25 L6.46 5.18 L6.63 5.12 L6.8 5.07 L6.97 5.04 L7.14 5.01 L7.31 5.0 L7.49 5.0 L7.66 5.01 L7.83 5.04 L8.0 5.07 L8.17 5.12 L8.34 5.18 L8.5 5.25 L8.65 5.33 L8.8 5.43 L8.94 5.53 L9.07 5.64 L9.2 5.76 L9.32 5.89 L9.42 6.03 L9.52 6.18 L9.61 6.33 L9.68 6.48 L9.75 6.64 L9.8 6.81 L9.85 6.98 L9.88 7.15 L9.89 7.33 L9.9 7.5 Z"
+  },
+  {
+   "kind": "line",
+   "d": "M16.2 7.5 L16.19 7.67 L16.18 7.85 L16.15 8.02 L16.1 8.19 L16.05 8.36 L15.98 8.52 L15.91 8.67 L15.82 8.82 L15.72 8.97 L15.62 9.11 L15.5 9.24 L15.37 9.36 L15.24 9.47 L15.1 9.57 L14.95 9.67 L14.8 9.75 L14.64 9.82 L14.47 9.88 L14.3 9.93 L14.13 9.96 L13.96 9.99 L13.79 10.0 L13.61 10.0 L13.44 9.99 L13.27 9.96 L13.1 9.93 L12.93 9.88 L12.76 9.82 L12.6 9.75 L12.45 9.67 L12.3 9.57 L12.16 9.47 L12.03 9.36 L11.9 9.24 L11.78 9.11 L11.68 8.97 L11.58 8.82 L11.49 8.67 L11.42 8.52 L11.35 8.36 L11.3 8.19 L11.25 8.02 L11.22 7.85 L11.21 7.67 L11.2 7.5 L11.21 7.33 L11.22 7.15 L11.25 6.98 L11.3 6.81 L11.35 6.64 L11.42 6.48 L11.49 6.33 L11.58 6.18 L11.68 6.03 L11.78 5.89 L11.9 5.76 L12.03 5.64 L12.16 5.53 L12.3 5.43 L12.45 5.33 L12.6 5.25 L12.76 5.18 L12.93 5.12 L13.1 5.07 L13.27 5.04 L13.44 5.01 L13.61 5.0 L13.79 5.0 L13.96 5.01 L14.13 5.04 L14.3 5.07 L14.47 5.12 L14.64 5.18 L14.8 5.25 L14.95 5.33 L15.1 5.43 L15.24 5.53 L15.37 5.64 L15.5 5.76 L15.62 5.89 L15.72 6.03 L15.82 6.18 L15.91 6.33 L15.98 6.48 L16.05 6.64 L16.1 6.81 L16.15 6.98 L16.18 7.15 L16.19 7.33 L16.2 7.5 Z"
+  },
+  {
+   "kind": "line",
+   "d": "M2.17 3.68 L3.58 2.27"
+  },
+  {
+   "kind": "line",
+   "d": "M21.1 7.2 L48.1 7.2"
+  },
+  {
+   "kind": "line",
+   "d": "M21.1 7.8 L48.1 7.8"
+  },
+  {
+   "kind": "line",
+   "d": "M4.0 16.0 L31.0 16.0"
+  },
+  {
+   "kind": "line",
+   "d": "M4.0 19.0 L31.0 19.0"
+  },
+  {
+   "kind": "line",
+   "d": "M36.0 17.05 L51.0 17.05"
+  },
+  {
+   "kind": "line",
+   "d": "M36.0 17.95 L51.0 17.95"
+  },
+  {
+   "kind": "bar",
+   "d": "M4.0 19.0 L4.0 17.5"
+  },
+  {
+   "kind": "bar",
+   "d": "M8.5 16.0 L8.5 17.5"
+  },
+  {
+   "kind": "bar",
+   "d": "M13.0 19.0 L13.0 17.5"
+  },
+  {
+   "kind": "bar",
+   "d": "M17.5 16.0 L17.5 17.5"
+  },
+  {
+   "kind": "bar",
+   "d": "M22.0 19.0 L22.0 17.5"
+  },
+  {
+   "kind": "bar",
+   "d": "M26.5 16.0 L26.5 17.5"
+  },
+  {
+   "kind": "bar",
+   "d": "M31.0 19.0 L31.0 17.5"
+  },
+  {
+   "kind": "bump",
+   "d": "M36.6 17.05 L36.8 17.05 L36.8 17.95 L36.6 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M38.3 17.05 L38.5 17.05 L38.5 17.95 L38.3 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M40.0 17.05 L40.2 17.05 L40.2 17.95 L40.0 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M41.7 17.05 L41.9 17.05 L41.9 17.95 L41.7 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M43.4 17.05 L43.6 17.05 L43.6 17.95 L43.4 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M45.1 17.05 L45.3 17.05 L45.3 17.95 L45.1 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M46.8 17.05 L47.0 17.05 L47.0 17.95 L46.8 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M48.5 17.05 L48.7 17.05 L48.7 17.95 L48.5 17.95 Z"
+  },
+  {
+   "kind": "bump",
+   "d": "M50.2 17.05 L50.4 17.05 L50.4 17.95 L50.2 17.95 Z"
+  }
+ ],
+ "exercises": [
+  {
+   "no": 1,
+   "at": [
+    2.47,
+    2.57
+   ],
+   "view": [
+    0,
+    0,
+    19.6,
+    13.4
+   ],
+   "lesson": {
+    "goal": "Đi một vòng hình số 8 trong làn rộng 0,9 m, bánh xe không đè vạch giới hạn, chân không chạm đất.",
+    "steps": [
+     {
+      "text": "Dừng xe trước vạch xuất phát, chờ hiệu lệnh của sát hạch viên."
+     },
+     {
+      "text": "Từ 01/03/2027: trước khi xuất phát chỉnh gương, bật xi nhan trái, ngoái đầu nhìn phía sau bên trái và bên phải; có hiệu lệnh thì tắt xi nhan trái."
+     },
+     {
+      "text": "Có hiệu lệnh: đi tới cửa vào hình số 8, rẽ phải đi một vòng hình số 8."
+     },
+     {
+      "text": "Đi tiếp qua nửa hình số 3 tới cửa ra hình số 8."
+     },
+     {
+      "text": "Ra khỏi hình, đi tới bài 2."
+     }
+    ],
+    "look": [
+     "Nhìn theo làn phía trước, chỗ xe sắp tới, không nhìn xuống bánh trước.",
+     "Giữ ga nhỏ và đều suốt hình; nếu cần chậm lại thì rà phanh sau thật nhẹ.",
+     "Nghiêng người theo xe ở mỗi vòng, đầu gối ôm sát yên."
+    ],
+    "traps": [
+     [
+      "Vào hình nhanh, xe văng ra đè vạch ngoài",
+      "Giảm tốc trước cửa vào, giữ ga đều trong cả vòng."
+     ],
+     [
+      "Xe chậm quá, mất thăng bằng phải chống chân",
+      "Giữ ga nhỏ cho xe đủ trớn; không bóp phanh trước khi đang nghiêng."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "at": [
+    34.6,
+    5.6
+   ],
+   "view": [
+    19.1,
+    5.2,
+    31.0,
+    4.6
+   ],
+   "lesson": {
+    "goal": "Đi thẳng hết 27 m giữa hai vạch cách nhau 0,6 m, bánh xe không đè vạch.",
+    "steps": [
+     {
+      "text": "Đi vào giữa hai vạch đường thẳng."
+     },
+     {
+      "text": "Giữ xe đi giữa hai vạch tới hết đoạn đường thẳng."
+     },
+     {
+      "text": "Từ 01/03/2027: qua hết vạch đường thẳng thì bật xi nhan phải, rồi đi tới bài 3."
+     }
+    ],
+    "look": [
+     "Nhìn về cuối đoạn đường thẳng, không nhìn xuống bánh trước.",
+     "Hai tay cầm lái nhẹ, giữ ga đều; xe đủ trớn thì tự đi thẳng."
+    ],
+    "traps": [
+     [
+      "Nhìn bánh trước nên tay lái lắc, xe lệch ra vạch",
+      "Nhìn xa về cuối đường, chỉnh tay lái thật nhẹ."
+     ],
+     [
+      "Đi quá chậm nên xe chao",
+      "Giữ ga đều từ lúc vào tới lúc ra."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 3,
+   "at": [
+    17.5,
+    14.4
+   ],
+   "view": [
+    2.0,
+    14.0,
+    31.0,
+    7.0
+   ],
+   "lesson": {
+    "goal": "Lượn qua các vạch cản đặt so le hai bên làn rộng 3,0 m, bánh xe không đè vạch cản và vạch giới hạn.",
+    "steps": [
+     {
+      "text": "Từ 01/03/2027: vào hình thì tắt xi nhan phải."
+     },
+     {
+      "text": "Đi vào làn có vạch cản, lượn qua từng vạch cản theo thứ tự."
+     },
+     {
+      "text": "Từ 01/03/2027: qua hết đường có vạch cản thì bật xi nhan trái, rồi đi tới bài 4."
+     }
+    ],
+    "look": [
+     "Vạch cản dài 1,5 m, so le hai bên, cách nhau 4,5 m: lượn đều theo hình chữ S, không đánh lái gắt.",
+     "Nhìn trước tới vạch cản kế tiếp, không nhìn vạch đang qua."
+    ],
+    "traps": [
+     [
+      "Đi thẳng cho nhanh, bánh xe đè vạch cản",
+      "Lượn sớm, tránh mỗi vạch cản một khoảng vừa đủ."
+     ],
+     [
+      "Lượn rộng quá, hai bánh ra ngoài làn",
+      "Giữ xe trong làn 3,0 m; lượn vừa đủ qua đầu vạch cản."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "at": [
+    43.5,
+    15.45
+   ],
+   "view": [
+    34.0,
+    15.05,
+    19.0,
+    4.9
+   ],
+   "lesson": {
+    "goal": "Đi thẳng qua 9 dải gồ ghề cách nhau 1,7 m trong làn rộng 0,9 m, rồi tới vị trí kết thúc.",
+    "steps": [
+     {
+      "text": "Từ 01/03/2027: vào hình thì tắt xi nhan trái."
+     },
+     {
+      "text": "Đi thẳng qua các dải gồ ghề, giữ xe giữa hai vạch."
+     },
+     {
+      "text": "Qua hết đường gồ ghề, đi tới vị trí kết thúc."
+     }
+    ],
+    "look": [
+     "Giữ ga nhỏ và đều từ trước khi bánh trước lên dải đầu tiên.",
+     "Hai tay giữ chắc tay lái, người thả lỏng theo xe."
+    ],
+    "traps": [
+     [
+      "Phanh hay buông ga khi bánh đang trên dải, xe chao rồi chống chân",
+      "Giữ tốc độ chậm đều từ trước khi vào hình, không phanh trên dải."
+     ],
+     [
+      "Dừng ngay sau dải cuối",
+      "Đi tiếp tới vị trí kết thúc mới xong bài."
+     ]
+    ]
+   }
+  }
+ ],
+ "rehearsal": [
+  {
+   "no": 1,
+   "scene": "Bạn đang vào vòng thứ nhất của hình số 8 hơi nhanh, bánh trước đã sát vạch ngoài.",
+   "why": "Bánh xe đè vạch giới hạn bị trừ 5 điểm mỗi lần; bóp phanh trước khi xe đang nghiêng dễ làm xe mất thăng bằng, phải chống chân. Bớt ga và nghiêng theo cua để giữ xe trong làn.",
+   "options": [
+    {
+     "text": "Bớt ga, nghiêng người theo cua, đưa xe về giữa làn.",
+     "fault": null
+    },
+    {
+     "text": "Bóp mạnh phanh trước cho xe chậm hẳn.",
+     "fault": "foot"
+    },
+    {
+     "text": "Giữ nguyên ga, để bánh lướt qua vạch rồi trở vào.",
+     "fault": "line"
+    }
+   ]
+  },
+  {
+   "no": 1,
+   "scene": "Bạn đã đi hết một vòng hình số 8 và tới chỗ nối giữa hai vòng.",
+   "why": "Bài này phải đi tiếp qua nửa hình số 3 rồi mới tới cửa ra. Ra sớm là không hoàn thành bài sát hạch: đình chỉ.",
+   "options": [
+    {
+     "text": "Đi tiếp qua nửa hình số 3 tới cửa ra.",
+     "fault": null
+    },
+    {
+     "text": "Rẽ ra luôn cửa ra cho nhanh.",
+     "fault": "unfinished"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "scene": "Giữa đoạn vạch đường thẳng, xe hơi lệch về phía vạch bên trái.",
+   "why": "Nhìn về cuối đường và chỉnh lái nhẹ là đủ để xe trở về giữa. Chống chân bị trừ 5 điểm mỗi lần; đánh lái mạnh làm xe lắc sang đè vạch bên kia.",
+   "options": [
+    {
+     "text": "Nhìn về cuối đường, chỉnh tay lái thật nhẹ về giữa.",
+     "fault": null
+    },
+    {
+     "text": "Chống chân trái đẩy xe về giữa.",
+     "fault": "foot"
+    },
+    {
+     "text": "Đánh lái mạnh sang phải.",
+     "fault": "line"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "scene": "Bạn vào làn có vạch cản; vạch cản đầu tiên chắn nửa làn bên phải phía trước.",
+   "why": "Lượn qua đầu từng vạch cản theo hình chữ S. Đi thẳng là bánh đè vạch cản, trừ 5 điểm; lượn ra ngoài làn để hai bánh ra ngoài hình là đình chỉ.",
+   "options": [
+    {
+     "text": "Lượn nhẹ sang trái qua đầu vạch cản, rồi lượn sang phải qua vạch kế tiếp.",
+     "fault": null
+    },
+    {
+     "text": "Đi thẳng qua cho nhanh.",
+     "fault": "bar"
+    },
+    {
+     "text": "Vòng ra ngoài làn cho dễ tránh.",
+     "fault": "out"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "scene": "Bánh trước sắp lên dải gồ ghề đầu tiên.",
+   "why": "Giữ ga nhỏ và đều thì xe đi thẳng qua các dải. Phanh khi bánh đang trên dải làm xe chao, dễ phải chống chân, trừ 5 điểm mỗi lần.",
+   "options": [
+    {
+     "text": "Giữ ga nhỏ đều, đi thẳng qua các dải.",
+     "fault": null
+    },
+    {
+     "text": "Bóp phanh mỗi khi bánh lên dải.",
+     "fault": "foot"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "scene": "Bánh sau vừa qua dải gồ ghề cuối cùng.",
+   "why": "Bài kết thúc ở vị trí kết thúc, không phải ở dải cuối. Dừng sớm là không hoàn thành bài sát hạch: đình chỉ.",
+   "options": [
+    {
+     "text": "Đi tiếp tới vị trí kết thúc.",
+     "fault": null
+    },
+    {
+     "text": "Dừng xe ngay sau dải cuối.",
+     "fault": "unfinished"
+    }
+   ]
+  }
+ ]
+}
