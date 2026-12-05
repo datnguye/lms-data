@@ -1692,7 +1692,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe ưu tiên là các xe đi làm nhiệm vụ như chữa cháy, quân sự, công an, kiểm sát khẩn cấp, cứu thương cấp cứu, hộ đê, cứu nạn và đoàn xe tang. Khi gặp xe ưu tiên phải giảm tốc độ, đi sát lề phải hoặc dừng lại để nhường đường.",
+   "tip": "Xe ưu tiên phải đang đi làm nhiệm vụ và có tín hiệu ưu tiên; riêng đoàn xe tang không cần tín hiệu.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 1 và khoản 5"
+  }
  },
  {
   "id": 95,
@@ -1706,7 +1711,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe ưu tiên đi làm nhiệm vụ (trừ đoàn xe tang) có cả ba quyền: không bị hạn chế tốc độ, không phụ thuộc đèn tín hiệu, được đi vào đường ngược chiều. Riêng trên cao tốc chỉ được đi ngược chiều trên làn dừng xe khẩn cấp.",
+   "tip": "Xe ưu tiên vẫn phải theo hiệu lệnh của người điều khiển giao thông.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 4"
+  }
  },
  {
   "id": 96,
@@ -1719,7 +1729,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi có tín hiệu xe ưu tiên, phải giảm tốc độ, đi sát lề đường bên phải hoặc dừng lại để nhường đường. Không tăng tốc và không tránh sang trái.",
+   "tip": "Nghe còi ưu tiên: chậm lại, nép phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 5"
+  }
  },
  {
   "id": 97,
@@ -1769,7 +1784,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường ngang không có người gác, chắn, chuông hay đèn thì không ai báo tàu cho mình. Phải dừng bên phải trước vạch dừng, nhìn hai phía, không có tàu mới đi qua.",
+   "tip": "Không có gác chắn: dừng, nhìn, rồi mới qua.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 2"
+  }
  },
  {
   "id": 100,
@@ -1782,7 +1802,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi có hiệu lệnh gác chắn, đèn đỏ nhấp nháy, chuông kêu hoặc chắn đang đóng, phải dừng lại về bên phải đường của mình, trước vạch dừng xe.",
+   "tip": "Có tín hiệu tàu, hoặc đường ngang không có gác chắn: dừng bên phải, trước vạch dừng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 1"
+  }
  },
  {
   "id": 101,
@@ -1795,7 +1820,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe kẹt trên đường ngang mà không đưa ra ngay được thì tàu có thể đâm vào. Người lái và người có mặt phải báo hiệu dừng tàu ngay và làm các việc bảo đảm an toàn.",
+   "tip": "Kẹt trên đường ray: báo dừng tàu trước tiên.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 3"
+  }
  },
  {
   "id": 102,
@@ -1827,7 +1857,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong hầm, xe cơ giới bật đèn chiếu gần, xe thô sơ bật đèn hoặc có vật phát sáng. Không dừng, đỗ trong hầm; gặp sự cố thì đưa xe vào chỗ dừng khẩn cấp, không được thì bật đèn khẩn cấp và đặt biển cảnh báo phía sau.",
+   "tip": "Trong hầm: đèn gần, không dừng, không đỗ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 26 khoản 1 và khoản 2"
+  }
  },
  {
   "id": 104,
@@ -1840,7 +1875,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe được kéo mất phanh thì không tự hãm được, dây cáp mềm sẽ để nó lao vào xe kéo. Khi đó phải nối bằng thanh nối cứng.",
+   "tip": "Mất phanh thì nối cứng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 29 khoản 1 điểm b"
+  }
  },
  {
   "id": 105,
@@ -1853,7 +1893,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe kéo rơ moóc, xe đầu kéo chỉ được kéo rơ moóc, sơ mi rơ moóc phù hợp với thiết kế của xe, và chỗ nối phải chắc chắn, an toàn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 29 khoản 2"
+  }
  },
  {
   "id": 106,
@@ -1866,7 +1911,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Một ô tô chỉ được kéo theo một xe, không phải nhiều xe. Xe được kéo phải có người lái, tay lái còn tốt, nối chắc chắn (mất phanh thì thanh nối cứng), có biển báo và đèn vàng nhấp nháy.",
+   "tip": "Một xe chỉ kéo một xe.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 29 khoản 1"
+  }
  },
  {
   "id": 107,
@@ -1880,7 +1930,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cả ba tình huống đều nằm trong danh sách luật bắt buộc quan sát, giảm tốc độ hoặc dừng lại: có báo hiệu nguy hiểm, chuyển hướng, cầu hẹp, hầm, vật nuôi trên đường, điểm có khách lên xuống.",
+   "tip": "Chỗ nào có thể bất ngờ thì chậm lại.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3"
+  }
  },
  {
   "id": 108,
@@ -1893,7 +1948,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Chỉ được vượt khi phía trước không có chướng ngại vật và xe trước không đang vượt xe khác. Còn xe trước đã báo rẽ phải và tránh sang phải là dấu hiệu cho phép vượt.",
+   "tip": "Xe trước nép phải là đang nhường cho mình vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 3"
+  }
  },
  {
   "id": 109,
@@ -1906,7 +1966,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Bình thường phải vượt bên trái. Chỉ được vượt bên phải khi xe trước báo rẽ trái hoặc đang rẽ trái, hoặc xe chuyên dùng đang làm việc mà không vượt trái được.",
+   "tip": "Vượt trái là mặc định; vượt phải chỉ khi xe trước rẽ trái hoặc xe chuyên dùng đang làm việc chắn bên trái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 2"
+  }
  },
  {
   "id": 110,
@@ -1919,7 +1984,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi có xe xin vượt và đủ an toàn, xe trước phải giảm tốc độ, bật xi nhan phải và đi sát bên phải cho đến khi xe sau vượt qua, không được cản trở.",
+   "tip": "Cho vượt: chậm lại, xi nhan phải, nép phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 4"
+  }
  },
  {
   "id": 111,
@@ -1932,7 +2002,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường cao tốc dành cho xe chạy nhanh. Xe máy chuyên dùng chạy chậm hơn tốc độ tối thiểu, xe bốn bánh có gắn động cơ, mô tô, xe gắn máy, xe thô sơ và người đi bộ đều không được vào.",
+   "tip": "Cao tốc không có xe hai bánh và người đi bộ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 3"
+  }
  },
  {
   "id": 112,
@@ -1945,7 +2020,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe ưu tiên được đi ngược chiều, nhưng trên cao tốc thì chỉ được đi ngược chiều trên làn dừng xe khẩn cấp.",
+   "tip": "Cao tốc: xe ưu tiên ngược chiều chỉ trên làn khẩn cấp.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 4"
+  }
  },
  {
   "id": 113,
@@ -1958,7 +2038,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên cao tốc chỉ được dừng, đỗ ở nơi quy định, và cấm lùi xe, cấm quay đầu xe. Cả hai hành vi đều bị cấm.",
+   "tip": "Cao tốc: không dừng bừa, không lùi, không quay đầu.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 2, Điều 15 khoản 4 và Điều 16 khoản 2"
+  }
  },
  {
   "id": 114,
@@ -1971,7 +2056,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Gặp sự cố trên cao tốc, đưa xe vào làn dừng khẩn cấp và bật đèn khẩn cấp. Không vào được thì bật đèn khẩn cấp, đặt biển cảnh báo phía sau ít nhất 150 m và báo ngay cho Cảnh sát giao thông hoặc đơn vị quản lý cao tốc.",
+   "tip": "Cao tốc: biển cảnh báo đặt cách xe ít nhất 150 m.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 2"
+  }
  },
  {
   "id": 115,
@@ -1984,7 +2074,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên cao tốc cấm quay đầu và cấm lùi xe, nên lỡ lối ra thì đi tiếp đến lối ra sau.",
+   "tip": "Lỡ lối ra thì đi tiếp, không bao giờ lùi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 4 và Điều 16 khoản 2"
+  }
  },
  {
   "id": 116,
@@ -1996,7 +2091,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên cao tốc không được cho xe chạy ở làn dừng xe khẩn cấp và phần lề đường, kể cả khi đang ùn tắc. Làn này để cho xe gặp sự cố và xe ưu tiên.",
+   "tip": "Làn khẩn cấp không phải làn chạy.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 1 điểm c"
+  }
  },
  {
   "id": 117,
@@ -2028,7 +2128,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe tải từ trên 3.500 kg đến 7.500 kg là hạng C1. Người đủ 18 tuổi được cấp các hạng A1, A, B1, B, C1.",
+   "tip": "18 tuổi: A1, A, B1, B, C1.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 59 khoản 1 điểm b"
+  }
  },
  {
   "id": 119,
@@ -2041,7 +2146,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Mô tô đến 125 cm3 là hạng A1, xe con đến 8 chỗ và tải đến 3.500 kg là hạng B. Cả hai hạng đều cấp cho người đủ 18 tuổi.",
+   "tip": "18 tuổi: A1, A, B1, B, C1.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 59 khoản 1 điểm b"
+  }
  },
  {
   "id": 120,
@@ -2055,7 +2165,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe khách trên 29 chỗ và xe giường nằm là hạng D. Hạng D cấp cho người đủ 27 tuổi trở lên.",
+   "tip": "Tuổi tối thiểu: 18 (B, C1), 21 (C, BE), 24 (D1, D2, CE), 27 (D, DE).",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 59 khoản 1 điểm đ"
+  }
  },
  {
   "id": 121,
@@ -2068,7 +2183,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe khách trên 29 chỗ và xe giường nằm chở nhiều người nên có tuổi tối đa: nam đủ 57 tuổi, nữ đủ 55 tuổi.",
+   "tip": "Xe khách lớn: nam 57, nữ 55.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 59 khoản 1 điểm e"
+  }
  },
  {
   "id": 122,
@@ -2081,7 +2201,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe khách trên 16 đến 29 chỗ là hạng D2. Hạng D2 cấp cho người đủ 24 tuổi trở lên.",
+   "tip": "Tuổi tối thiểu: 18 (B, C1), 21 (C, BE), 24 (D1, D2, CE), 27 (D, DE).",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 59 khoản 1 điểm d"
+  }
  },
  {
   "id": 123,
@@ -2095,7 +2220,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đủ 16 tuổi chỉ được lái xe gắn máy. Mô tô và ô tô cần giấy phép lái xe, mà giấy phép chỉ cấp từ đủ 18 tuổi.",
+   "tip": "16 tuổi: xe gắn máy. 18 tuổi: mới có bằng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 59 khoản 1 điểm a và điểm b"
+  }
  },
  {
   "id": 124,
@@ -2108,7 +2238,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng A1 chỉ cho mô tô hai bánh đến 125 cm3 hoặc động cơ điện đến 11 kW. Mô tô ba bánh cần hạng B1.",
+   "tip": "Mô tô ba bánh là hạng B1, không phải A1.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm a và điểm c"
+  }
  },
  {
   "id": 125,
@@ -2121,7 +2256,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng A1 cấp cho mô tô hai bánh đến 125 cm3 hoặc động cơ điện đến 11 kW. Mô tô ba bánh thuộc hạng B1.",
+   "tip": "A1: hai bánh, đến 125 cm3.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm a và điểm c"
+  }
  },
  {
   "id": 126,
@@ -2134,7 +2274,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng A cho mô tô hai bánh trên 125 cm3 hoặc trên 11 kW, và được lái luôn các xe của hạng A1. Nên cả hai loại đều được.",
+   "tip": "Hạng cao lái được xe của hạng thấp cùng nhóm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm b"
+  }
  },
  {
   "id": 127,
@@ -2147,7 +2292,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng B cho xe chở người đến 8 chỗ (không kể lái xe) và xe tải, xe chuyên dùng đến 3.500 kg. Cả hai loại đều được.",
+   "tip": "Hạng B: đến 8 chỗ, đến 3,5 tấn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm d"
+  }
  },
  {
   "id": 128,
@@ -2160,7 +2310,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng C1 cho xe tải, xe chuyên dùng trên 3.500 kg đến 7.500 kg. Xe trên 7.500 kg là hạng C.",
+   "tip": "C1: 3,5 đến 7,5 tấn. C: trên 7,5 tấn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm đ"
+  }
  },
  {
   "id": 129,
@@ -2173,7 +2328,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng C cho xe tải trên 7.500 kg và được lái cả các xe của hạng B và C1. Nên cả hai loại đều được.",
+   "tip": "Hạng cao lái được xe của hạng thấp cùng nhóm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm e"
+  }
  },
  {
   "id": 130,
@@ -2186,7 +2346,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng D1 cho xe chở người trên 8 đến 16 chỗ. Xe trên 16 đến 29 chỗ là hạng D2, cao hơn D1 nên D1 không lái được.",
+   "tip": "Xe khách: D1 đến 16 chỗ, D2 đến 29 chỗ, D trên 29 chỗ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm g"
+  }
  },
  {
   "id": 131,
@@ -2199,7 +2364,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng D2 cho xe chở người trên 16 đến 29 chỗ và được lái cả các xe của hạng D1. Nên cả hai loại đều được.",
+   "tip": "Xe khách: D1 đến 16 chỗ, D2 đến 29 chỗ, D trên 29 chỗ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm h"
+  }
  },
  {
   "id": 132,
@@ -2213,7 +2383,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng D cho xe chở người trên 29 chỗ, xe giường nằm, và được lái cả xe của hạng D2. Xe đầu kéo kéo sơ mi rơ moóc là hạng CE, không thuộc D.",
+   "tip": "Xe kéo rơ moóc trên 750 kg phải có hạng có chữ E.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm i"
+  }
  },
  {
   "id": 133,
@@ -2226,7 +2401,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng BE cho các xe của hạng B kéo rơ moóc trên 750 kg.",
+   "tip": "Chữ E là kéo rơ moóc trên 750 kg.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm k"
+  }
  },
  {
   "id": 134,
@@ -2239,7 +2419,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng CE cho các xe của hạng C kéo rơ moóc trên 750 kg và xe đầu kéo kéo sơ mi rơ moóc. Xe hạng D1 kéo rơ moóc trên 750 kg là hạng D1E.",
+   "tip": "Chữ E là kéo rơ moóc trên 750 kg.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm m"
+  }
  },
  {
   "id": 135,
@@ -2252,7 +2437,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hạng DE cho các xe của hạng D kéo rơ moóc trên 750 kg và xe chở khách nối toa. Xe đầu kéo kéo sơ mi rơ moóc thuộc hạng CE.",
+   "tip": "Chữ E là kéo rơ moóc trên 750 kg.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57 khoản 1 điểm p"
+  }
  },
  {
   "id": 136,
@@ -2265,7 +2455,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người tập lái ô tô phải tập trên xe tập lái, trên tuyến đường tập lái và có giáo viên bảo trợ tay lái. Luật không đòi người tập lái mang theo giấy phép xe tập lái.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 56 khoản 5"
+  }
  },
  {
   "id": 137,
@@ -2278,7 +2473,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe phải đủ tuổi, đủ sức khỏe và có giấy phép lái xe còn điểm, còn hiệu lực, đúng loại xe. Không bắt buộc phải là người đứng tên đăng ký xe.",
+   "tip": "Lái xe của người khác vẫn được, miễn đủ điều kiện và mang đủ giấy tờ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 56 khoản 1"
+  }
  },
  {
   "id": 138,
@@ -2292,7 +2492,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải mang đăng ký xe (hoặc bản sao có chứng thực khi xe thế chấp ngân hàng), giấy phép lái xe, chứng nhận kiểm định và bảo hiểm bắt buộc. Nếu các giấy tờ đã tích hợp vào tài khoản định danh điện tử thì xuất trình qua đó cũng được.",
+   "tip": "Bốn giấy tờ: đăng ký, bằng lái, đăng kiểm, bảo hiểm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 56 khoản 1 và khoản 3"
+  }
  },
  {
   "id": 139,
@@ -2306,7 +2511,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Giấy phép lái xe bị thu hồi khi người lái không đủ sức khỏe, khi giấy phép cấp sai quy định, hoặc khi bị tạm giữ quá hạn mà không đến nhận không có lý do chính đáng. Cả ba trường hợp đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 62 khoản 5"
+  }
  },
  {
   "id": 140,
@@ -2318,7 +2528,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Giấy phép lái xe có 12 điểm. Chưa bị trừ hết điểm mà 12 tháng kể từ lần trừ gần nhất không bị trừ thêm thì được phục hồi đủ 12 điểm.",
+   "tip": "12 tháng không vi phạm thì về lại 12 điểm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 58 khoản 2"
+  }
  },
  {
   "id": 141,
@@ -2331,7 +2546,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Bị trừ hết điểm thì không tự phục hồi theo thời gian. Phải chờ ít nhất 6 tháng, rồi thi kiểm tra kiến thức pháp luật do Cảnh sát giao thông tổ chức, đạt mới được phục hồi đủ 12 điểm.",
+   "tip": "Chưa hết điểm: chờ 12 tháng. Hết điểm: chờ 6 tháng rồi thi lại.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 58 khoản 3"
+  }
  },
  {
   "id": 142,
@@ -2343,7 +2563,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đã bán, cho, tặng xe mà chưa làm thủ tục thu hồi đăng ký và biển số thì người đứng tên vẫn phải chịu trách nhiệm của chủ xe.",
+   "tip": "Bán xe xong nhớ làm thủ tục thu hồi đăng ký.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 43 khoản 2 điểm c"
+  }
  },
  {
   "id": 143,
@@ -2356,7 +2581,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Mọi xe ô tô kinh doanh vận tải (chở hàng và chở khách), xe đầu kéo và xe cứu thương đều phải lắp thiết bị giám sát hành trình. Nên cả hai ý đều đúng.",
+   "tip": "Xe kinh doanh vận tải, đầu kéo, cứu thương: đều phải có hộp đen.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 35 khoản 2"
+  }
  },
  {
   "id": 144,
@@ -2369,7 +2599,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe máy chuyên dùng, xe gắn máy và các xe tương tự chạy tối đa 40 km/h trên mọi đường bộ (trừ cao tốc, nơi các xe này không được vào).",
+   "tip": "Xe gắn máy, xe máy chuyên dùng: tối đa 40 km/h.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 7"
+  }
  },
  {
   "id": 145,
@@ -2382,7 +2617,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong khu đông dân cư, đường đôi hoặc đường một chiều có từ hai làn xe cơ giới trở lên, xe cơ giới (trừ xe gắn máy, xe máy chuyên dùng và xe bốn bánh có gắn động cơ) chạy tối đa 60 km/h. Mô tô hai bánh và ô tô đến 28 chỗ thuộc nhóm này.",
+   "tip": "Trong khu đông dân cư: đường đôi 60, đường hai chiều 50.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 1"
+  }
  },
  {
   "id": 146,
@@ -2395,7 +2635,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong khu đông dân cư, đường hai chiều hoặc đường một chiều chỉ có một làn xe cơ giới, xe cơ giới (trừ xe gắn máy, xe máy chuyên dùng và xe bốn bánh có gắn động cơ) chạy tối đa 50 km/h. Mô tô hai bánh và ô tô đến 28 chỗ thuộc nhóm này.",
+   "tip": "Trong khu đông dân cư: đường đôi 60, đường hai chiều 50.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 1"
+  }
  },
  {
   "id": 147,
@@ -2408,7 +2653,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong khu đông dân cư, đường hai chiều, mọi xe cơ giới (trừ xe gắn máy, xe máy chuyên dùng và xe bốn bánh có gắn động cơ), kể cả ô tô tải và ô tô trên 28 chỗ, chạy tối đa 50 km/h. Xe gắn máy, xe máy chuyên dùng chỉ được tối đa 40 km/h.",
+   "tip": "Xe gắn máy, xe máy chuyên dùng: tối đa 40 km/h.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 1 và Điều 7"
+  }
  },
  {
   "id": 148,
@@ -2421,7 +2671,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong khu đông dân cư, đường đôi hoặc đường một chiều từ hai làn trở lên, mọi xe cơ giới (trừ xe gắn máy, xe máy chuyên dùng và xe bốn bánh có gắn động cơ), kể cả ô tô tải và ô tô trên 28 chỗ, chạy tối đa 60 km/h. Xe gắn máy, xe máy chuyên dùng chỉ được tối đa 40 km/h.",
+   "tip": "Xe gắn máy, xe máy chuyên dùng: tối đa 40 km/h.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 1 và Điều 7"
+  }
  },
  {
   "id": 149,
@@ -2434,7 +2689,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường đôi: xe chở người đến 28 chỗ (trừ xe buýt) và ô tô tải đến 3,5 tấn được chạy nhanh nhất, tối đa 90 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 150,
@@ -2448,7 +2708,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường đôi: ô tô trên 28 chỗ (trừ xe buýt) và ô tô tải trên 3,5 tấn (trừ xe xi téc) chạy tối đa 80 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 151,
@@ -2462,7 +2727,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường đôi: xe buýt, ô tô đầu kéo kéo sơ mi rơ moóc (trừ xi téc), mô tô và ô tô chuyên dùng (trừ xe trộn) chạy tối đa 70 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 152,
@@ -2476,7 +2746,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường đôi: ô tô kéo rơ moóc, ô tô kéo xe khác, xe trộn vữa, trộn bê tông và xe xi téc là nhóm chậm nhất, tối đa 60 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 153,
@@ -2489,7 +2764,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường hai chiều: xe chở người đến 28 chỗ (trừ xe buýt) và ô tô tải đến 3,5 tấn chạy tối đa 80 km/h, thấp hơn đường đôi 10 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 154,
@@ -2503,7 +2783,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường hai chiều: ô tô trên 28 chỗ (trừ xe buýt) và ô tô tải trên 3,5 tấn (trừ xi téc) chạy tối đa 70 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 155,
@@ -2517,7 +2802,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường hai chiều: xe buýt, ô tô đầu kéo kéo sơ mi rơ moóc (trừ xi téc), mô tô và ô tô chuyên dùng (trừ xe trộn) chạy tối đa 60 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 156,
@@ -2531,7 +2821,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ngoài khu đông dân cư, đường hai chiều: ô tô kéo rơ moóc, ô tô kéo xe khác, xe trộn và xe xi téc là nhóm chậm nhất, tối đa 50 km/h.",
+   "tip": "Ngoài khu đông dân cư, đường đôi: xe con và tải nhỏ 90, xe khách lớn và tải lớn 80, xe buýt, đầu kéo, mô tô 70, xe kéo và xe bồn 60. Đường hai chiều: trừ đi 10.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 6 khoản 2"
+  }
  },
  {
   "id": 157,
@@ -2544,7 +2839,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe chở hàng bốn bánh có gắn động cơ chạy tối đa 50 km/h trong phạm vi và thời gian được phép. Xe máy chuyên dùng, xe gắn máy chỉ 40 km/h; xe chở người bốn bánh có gắn động cơ còn thấp hơn, 30 km/h.",
+   "tip": null,
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 8 khoản 2"
+  }
  },
  {
   "id": 158,
@@ -2557,7 +2857,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường khô, thẳng, tầm nhìn tốt, chạy trên 80 đến 100 km/h thì giữ cách xe trước tối thiểu 70 m.",
+   "tip": "Khoảng cách tối thiểu: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 11 khoản 2 điểm a"
+  }
  },
  {
   "id": 159,
@@ -2570,7 +2875,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường khô, thẳng, tầm nhìn tốt, chạy trên 100 đến 120 km/h thì giữ cách xe trước tối thiểu 100 m.",
+   "tip": "Khoảng cách tối thiểu: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 11 khoản 2 điểm a"
+  }
  },
  {
   "id": 160,
@@ -2583,7 +2893,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường khô, thẳng, tầm nhìn tốt, chạy trên 60 đến 80 km/h thì giữ cách xe trước tối thiểu 55 m.",
+   "tip": "Khoảng cách tối thiểu: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 11 khoản 2 điểm a"
+  }
  },
  {
   "id": 161,
@@ -2596,7 +2911,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường khô, thẳng, tầm nhìn tốt, chạy đúng 60 km/h thì giữ cách xe trước tối thiểu 35 m.",
+   "tip": "Khoảng cách tối thiểu: 60 km/h là 35 m, đến 80 là 55 m, đến 100 là 70 m, đến 120 là 100 m.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 11 khoản 2 điểm a"
+  }
  },
  {
   "id": 162,
@@ -2609,7 +2929,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dưới 60 km/h không có con số cố định. Người lái tự giữ khoảng cách an toàn với xe trước, tùy mật độ xe và tình hình giao thông thực tế.",
+   "tip": "Trời mưa, đường trơn, tầm nhìn kém thì phải để khoảng cách lớn hơn.",
+   "source": "Thông tư 38/2024/TT-BGTVT, Điều 11 khoản 2 điểm a"
+  }
  },
  {
   "id": 163,
@@ -2641,7 +2966,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe đưa đón trẻ em mầm non, học sinh được ưu tiên trong phân luồng, điều tiết giao thông và bố trí nơi dừng, đỗ ở trường và trên lộ trình. Luật không quy định bố trí xe dẫn đường cho các xe này.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 46 khoản 6"
+  }
  },
  {
   "id": 165,
@@ -2673,7 +3003,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không có biển báo vẫn phải theo quy định chung về tốc độ và khoảng cách an toàn tối thiểu. Không có đoạn đường nào được chạy không giới hạn.",
+   "tip": "Không có biển vẫn có luật.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 1"
+  }
  },
  {
   "id": 167,
@@ -2702,7 +3037,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe khách phải đón, trả khách đúng nơi quy định, không theo ý muốn của khách. Cùng với đó là hướng dẫn trang thiết bị an toàn, giữ vệ sinh, đúng lịch trình và không chở khách trên nóc xe, khoang hành lý.",
+   "tip": "Đón trả khách đúng nơi quy định, không phải theo yêu cầu.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 45 khoản 1"
+  }
  },
  {
   "id": 169,
@@ -2716,7 +3056,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Luật cấm vận chuyển hàng cấm lưu hành, và cấm vận chuyển trái phép hoặc không làm đủ quy định khi chở hàng nguy hiểm, động vật hoang dã. Cả ba đều bị nghiêm cấm.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 14"
+  }
  },
  {
   "id": 170,
@@ -2730,7 +3075,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cạnh tranh và giảm giá là việc kinh doanh bình thường. Bị cấm là đe dọa, xúc phạm, tranh giành, lôi kéo, ép khách, và chuyển tải, xuống khách để trốn kiểm tra chở quá tải.",
+   "tip": "Cạnh tranh không bị cấm; ép khách mới bị cấm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 15"
+  }
  },
  {
   "id": 171,
@@ -2744,7 +3094,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Lái xe lâu sẽ mệt và mất tập trung. Người lái xe ô tô kinh doanh vận tải không được lái liên tục quá 4 giờ, trừ khi bất khả kháng.",
+   "tip": "Lái liên tục tối đa 4 giờ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 64 khoản 1"
+  }
  },
  {
   "id": 172,
@@ -2772,7 +3127,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trước khi xe chạy, người lái và nhân viên phục vụ phải kiểm tra an toàn của xe và hướng dẫn khách về an toàn, thoát hiểm. Kiểm tra nhân thân khách không phải trách nhiệm của họ.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 45 khoản 2 điểm b"
+  }
  },
  {
   "id": 174,
@@ -2786,7 +3146,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe chở trẻ em, học sinh phải có thiết bị ghi hình trẻ và chống bỏ quên trẻ, niên hạn không quá 20 năm, màu sơn theo quy định; xe chở trẻ mầm non hoặc học sinh tiểu học phải có dây đai hoặc ghế hợp lứa tuổi; và xe phải đủ điều kiện đăng ký, kỹ thuật, thiết bị giám sát như xe kinh doanh vận tải. Cả ba ý đều đúng.",
+   "tip": "Xe đưa đón trẻ: chống bỏ quên trẻ, tối đa 20 năm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 46 khoản 1 và Điều 35 khoản 2"
+  }
  },
  {
   "id": 175,
@@ -2800,7 +3165,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Vận chuyển động vật sống phải mang đủ giấy tờ, xe có kết cấu hợp với loại động vật, và tuân thủ luật giao thông, vệ sinh dịch tễ, phòng dịch, môi trường. Cả ba ý đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 50 khoản 1"
+  }
  },
  {
   "id": 176,
@@ -2812,7 +3182,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hàng nguy hiểm phải có giấy phép vận chuyển, và khi cần thiết đơn vị vận chuyển phải bố trí người áp tải.",
+   "tip": "Hàng nguy hiểm: có giấy phép, cần thì có người áp tải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 51 khoản 2"
+  }
  },
  {
   "id": 177,
@@ -2826,7 +3201,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe nước ngoài vào Việt Nam phải theo luật giao thông Việt Nam (trừ khi điều ước quốc tế quy định khác), đi đúng phạm vi, tuyến và thời gian được cấp phép, và xe tay lái bên phải phải đi theo đoàn có người hướng dẫn. Cả ba ý đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 55 khoản 3"
+  }
  },
  {
   "id": 178,
@@ -2839,7 +3219,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dùng mô tô, xe gắn máy, xe thô sơ chở khách, chở hàng phải kiểm tra xe trước khi đi, mang đủ giấy tờ, xếp hàng an toàn và không chở quá người, quá tải, quá khổ. Cả hai ý đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 47 khoản 1"
+  }
  },
  {
   "id": 179,
@@ -2851,7 +3236,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe chở hàng siêu trường, siêu trọng phải chạy đúng tốc độ trong giấy phép và có báo hiệu kích thước hàng. Người, phương tiện hỗ trợ chỉ cần khi cần thiết, không phải lúc nào cũng bắt buộc.",
+   "tip": "Hỗ trợ dẫn đường là khi cần thiết, không bắt buộc mọi lúc.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 53 khoản 4"
+  }
  },
  {
   "id": 180,
@@ -2864,7 +3254,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe cứu hộ phải có dấu hiệu nhận diện, niêm yết thông tin, gắn thiết bị giám sát hành trình và ghi hình người lái, và phải theo đúng khối lượng chở ghi trên chứng nhận kiểm định. Cả hai ý đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 54 khoản 2 và khoản 3"
+  }
  },
  {
   "id": 181,
@@ -4516,7 +4911,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "301.webp"
+  "image": "301.webp",
+  "explain": {
+   "why": "Biển 1 là biển cấm xe ô tô: cấm mọi xe cơ giới, kể cả xe máy ba bánh có thùng, nhưng chừa xe máy hai bánh, xe gắn máy và xe ưu tiên. Biển 2 cấm xe khách và xe tải, biển 3 cấm xe kéo rơ moóc.",
+   "tip": "Hình chiếc xe con trong vòng đỏ là cấm mọi loại ô tô.",
+   "source": "QCVN 41:2024/BGTVT, biển P.103a"
+  }
  },
  {
   "id": 302,
@@ -4531,7 +4931,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "302.webp"
+  "image": "302.webp",
+  "explain": {
+   "why": "Biển 1 cấm mọi loại ô tô nên cấm cả ô tô tải. Biển 2 cấm xe ô tô khách và xe ô tô tải. Biển 3 chỉ cấm xe kéo theo rơ moóc.",
+   "tip": "Biển cấm ô tô đã bao trùm cả ô tô tải.",
+   "source": "QCVN 41:2024/BGTVT, biển P.107"
+  }
  },
  {
   "id": 303,
@@ -4546,7 +4951,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "303.webp"
+  "image": "303.webp",
+  "explain": {
+   "why": "Biển 3 là biển cấm máy kéo (P.109). Biển 2 là biển cấm xe ô tô tải (P.106a), và quy chuẩn ghi rõ biển này cấm cả máy kéo và xe máy chuyên dùng. Biển 1 là biển cấm xe máy, không cấm máy kéo.",
+   "tip": "Biển cấm ô tô tải cũng cấm máy kéo.",
+   "source": "QCVN 41:2024/BGTVT, Phụ lục B, biển P.106a và P.109"
+  }
  },
  {
   "id": 304,
@@ -4560,7 +4970,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "304.webp"
+  "image": "304.webp",
+  "explain": {
+   "why": "Xe mô tô ba bánh chở hàng vừa thuộc loại xe máy bị biển 1 cấm, vừa là xe máy ba bánh có thùng mà biển 2 (cấm ô tô) cũng cấm. Biển 3 chỉ cấm ô tô tải.",
+   "tip": "Biển cấm ô tô chừa xe máy hai bánh nhưng vẫn cấm xe máy ba bánh có thùng.",
+   "source": "QCVN 41:2024/BGTVT, biển P.103a"
+  }
  },
  {
   "id": 305,
@@ -4574,7 +4989,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "305.webp"
+  "image": "305.webp",
+  "explain": {
+   "why": "Biển 1 là biển cấm xe máy (P.104), vẽ xe mô tô. Quy chuẩn có biển riêng để cấm xe gắn máy (P.111a), nên theo bộ đề biển 1 không cấm xe gắn máy. Biển 2 là biển cấm xe ô tô (P.103a), ghi rõ chừa xe gắn máy. Vì vậy xe gắn máy được đi vào cả hai đường.",
+   "tip": "Biển chỉ vẽ xe mô tô không cấm xe gắn máy; muốn cấm xe gắn máy phải dùng biển P.111a.",
+   "source": "QCVN 41:2024/BGTVT, Phụ lục B, biển P.104, P.103a và P.111a"
+  }
  },
  {
   "id": 306,
@@ -4588,7 +5008,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "306.webp"
+  "image": "306.webp",
+  "explain": {
+   "why": "Biển 1 có hình xe mô tô gạch chéo, là biển cấm xe máy. Biển 2 cấm ô tô và chừa xe máy hai bánh, biển 3 chỉ cấm ô tô tải.",
+   "tip": "Hình xe nào bị gạch thì xe đó bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.104"
+  }
  },
  {
   "id": 307,
@@ -4603,7 +5028,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "307.webp"
+  "image": "307.webp",
+  "explain": {
+   "why": "Biển 2 cấm ô tô nhưng chừa xe máy hai bánh, biển 3 chỉ cấm ô tô tải, nên mô tô hai bánh vào được. Biển 1 cấm chính xe mô tô.",
+   "tip": "Biển cấm ô tô vẫn cho xe máy hai bánh đi.",
+   "source": "QCVN 41:2024/BGTVT, biển P.103a"
+  }
  },
  {
   "id": 308,
@@ -4618,7 +5048,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "308.webp"
+  "image": "308.webp",
+  "explain": {
+   "why": "Biển 1 là hết cấm vượt nên xe được vượt. Biển 3 chỉ cấm ô tô tải vượt, xe con vẫn được vượt. Biển 2 cấm mọi xe cơ giới vượt nhau.",
+   "tip": "Xe màu đỏ trên biển là xe bị cấm vượt.",
+   "source": "QCVN 41:2024/BGTVT, biển P.126"
+  }
  },
  {
   "id": 309,
@@ -4632,7 +5067,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "309.webp"
+  "image": "309.webp",
+  "explain": {
+   "why": "Biển 2 là biển cấm vượt, cấm mọi xe cơ giới vượt nhau, kể cả xe con. Biển 1 là hết cấm vượt, biển 3 chỉ cấm ô tô tải vượt.",
+   "tip": "Hai xe con, xe đỏ bên trái: cấm mọi xe vượt.",
+   "source": "QCVN 41:2024/BGTVT, biển P.125"
+  }
  },
  {
   "id": 310,
@@ -4647,7 +5087,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "310.webp"
+  "image": "310.webp",
+  "explain": {
+   "why": "Biển 2 cấm mọi xe cơ giới vượt nên cấm cả ô tô tải. Biển 3 cấm riêng ô tô tải vượt. Biển 1 là hết cấm vượt.",
+   "tip": "Cấm vượt chung thì xe tải cũng không được vượt.",
+   "source": "QCVN 41:2024/BGTVT, biển P.125"
+  }
  },
  {
   "id": 311,
@@ -4661,7 +5106,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "311.webp"
+  "image": "311.webp",
+  "explain": {
+   "why": "Biển 1 cấm mọi xe cơ giới vượt, trong đó có xe tải. Biển 2 cấm riêng ô tô tải vượt. Nên cả hai biển đều cấm xe tải vượt.",
+   "tip": "Cấm vượt chung bao gồm cả xe tải.",
+   "source": "QCVN 41:2024/BGTVT, biển P.126"
+  }
  },
  {
   "id": 312,
@@ -4674,7 +5124,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "312.webp"
+  "image": "312.webp",
+  "explain": {
+   "why": "Biển 2 chỉ cấm ô tô tải vượt, nên xe con vẫn được vượt. Biển 1 cấm mọi xe cơ giới vượt nhau.",
+   "tip": "Xe đỏ là xe tải thì chỉ xe tải bị cấm vượt.",
+   "source": "QCVN 41:2024/BGTVT, biển P.126"
+  }
  },
  {
   "id": 313,
@@ -4689,7 +5144,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "313.webp"
+  "image": "313.webp",
+  "explain": {
+   "why": "Biển 2 có mũi tên hình chữ U gạch chéo, là biển cấm quay đầu. Biển 1 chỉ cấm rẽ trái và không cấm quay đầu.",
+   "tip": "Mũi tên chữ U bị gạch: cấm quay đầu.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124a"
+  }
  },
  {
   "id": 314,
@@ -4703,7 +5163,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "314.webp"
+  "image": "314.webp",
+  "explain": {
+   "why": "Biển 1 là biển cấm rẽ trái. Biển 2 cấm quay đầu nhưng không cấm rẽ trái.",
+   "tip": "Cấm rẽ trái không cấm quay đầu, cấm quay đầu không cấm rẽ trái.",
+   "source": "QCVN 41:2024/BGTVT, biển P.123a"
+  }
  },
  {
   "id": 315,
@@ -4717,7 +5182,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "315.webp"
+  "image": "315.webp",
+  "explain": {
+   "why": "Biển 2 chỉ cấm quay đầu, không cấm rẽ trái, nên xe được rẽ trái. Biển 1 cấm rẽ trái.",
+   "tip": "Biển cấm quay đầu không cấm rẽ trái.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124a"
+  }
  },
  {
   "id": 316,
@@ -4731,7 +5201,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "316.webp"
+  "image": "316.webp",
+  "explain": {
+   "why": "Biển 1 cấm mọi xe rẽ trái, trong đó có ô tô. Biển 2 cấm ô tô rẽ trái và quay đầu. Nên cả hai biển đều cấm ô tô rẽ trái.",
+   "tip": "Biển cấm rẽ hoặc cấm quay đầu có thêm hình xe con thì chỉ cấm ô tô; không có hình xe là cấm mọi xe.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124e"
+  }
  },
  {
   "id": 317,
@@ -4746,7 +5221,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "317.webp"
+  "image": "317.webp",
+  "explain": {
+   "why": "Biển 1 cấm rẽ phải và biển 2 cấm rẽ phải và quay đầu, cả hai áp dụng cho mọi xe. Biển 3 có hình xe con nên chỉ cấm ô tô.",
+   "tip": "Biển cấm rẽ có thêm hình xe con thì chỉ cấm ô tô.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124d"
+  }
  },
  {
   "id": 318,
@@ -4761,7 +5241,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "318.webp"
+  "image": "318.webp",
+  "explain": {
+   "why": "Biển 1 cấm rẽ trái và biển 2 cấm rẽ trái và quay đầu, cả hai áp dụng cho mọi xe. Biển 3 có hình xe con nên chỉ cấm ô tô.",
+   "tip": "Biển cấm rẽ có thêm hình xe con thì chỉ cấm ô tô.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124c"
+  }
  },
  {
   "id": 319,
@@ -4776,7 +5261,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "319.webp"
+  "image": "319.webp",
+  "explain": {
+   "why": "Biển 1 chỉ có mũi tên quay đầu kèm hình xe con: chỉ cấm ô tô quay đầu. Biển 2 cấm thêm rẽ trái, biển 3 cấm thêm rẽ phải.",
+   "tip": "Đếm mũi tên trên biển: mỗi mũi tên là một hướng bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124b"
+  }
  },
  {
   "id": 320,
@@ -4791,7 +5281,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "320.webp"
+  "image": "320.webp",
+  "explain": {
+   "why": "Biển 2 có mũi tên rẽ trái, mũi tên quay đầu và hình xe con: cấm ô tô rẽ trái và quay đầu. Biển 1 chỉ cấm ô tô quay đầu, biển 3 cấm ô tô rẽ phải và quay đầu.",
+   "tip": "Đếm mũi tên trên biển: mỗi mũi tên là một hướng bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.124e"
+  }
  },
  {
   "id": 321,
@@ -4805,7 +5300,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "321.webp"
+  "image": "321.webp",
+  "explain": {
+   "why": "Biển 2 có chữ TAXI là biển cấm xe taxi, các xe khác vẫn được đi. Biển 1 cấm mọi loại ô tô.",
+   "tip": "Có chữ TAXI thì chỉ cấm taxi.",
+   "source": "QCVN 41:2024/BGTVT, biển P.107b"
+  }
  },
  {
   "id": 322,
@@ -4819,7 +5319,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "322.webp"
+  "image": "322.webp",
+  "explain": {
+   "why": "Biển 2 là biển chỉ dẫn khu vực được quay đầu xe, không cấm hướng nào nên xe vẫn được rẽ trái. Biển 1 cấm rẽ trái.",
+   "tip": "Biển vuông xanh có hai mũi tên quay đầu chỉ khu vực được quay xe, không cấm rẽ hướng nào.",
+   "source": "QCVN 41:2024/BGTVT, biển I.410"
+  }
  },
  {
   "id": 323,
@@ -4833,7 +5338,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "323.webp"
+  "image": "323.webp",
+  "explain": {
+   "why": "Biển 1 chỉ cấm rẽ trái, không cấm quay đầu. Biển 2 là biển chỉ dẫn khu vực được quay đầu xe. Nên cả hai biển đều không cấm quay đầu.",
+   "tip": "Biển cấm rẽ trái không cấm quay đầu.",
+   "source": "QCVN 41:2024/BGTVT, biển P.123a"
+  }
  },
  {
   "id": 324,
@@ -4847,7 +5357,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "324.webp"
+  "image": "324.webp",
+  "explain": {
+   "why": "Biển 1 cấm rẽ trái nhưng không cấm quay đầu, nên xe vẫn được quay đầu. Biển 2 là biển hiệu lệnh bắt buộc rẽ trái.",
+   "tip": "Biển cấm rẽ trái không cấm quay đầu.",
+   "source": "QCVN 41:2024/BGTVT, biển P.123a"
+  }
  },
  {
   "id": 325,
@@ -4861,7 +5376,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "325.webp"
+  "image": "325.webp",
+  "explain": {
+   "why": "Biển 2 nền đỏ có vạch trắng nằm ngang là biển cấm đi ngược chiều. Biển 1 là đường cấm, biển 3 là cấm đỗ xe.",
+   "tip": "Nền đỏ vạch trắng ngang: cấm đi vào theo chiều đặt biển.",
+   "source": "QCVN 41:2024/BGTVT, biển P.102"
+  }
  },
  {
   "id": 326,
@@ -4875,7 +5395,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "326.webp"
+  "image": "326.webp",
+  "explain": {
+   "why": "Biển 1 là đường cấm, cấm mọi xe đi cả hai chiều. Biển 2 cấm đi ngược chiều, cấm xe đi vào theo chiều đặt biển. Cả hai đều không cho xe đi vào.",
+   "tip": "Vòng đỏ trống ruột là cấm hết, đỏ có vạch trắng là cấm đi vào.",
+   "source": "QCVN 41:2024/BGTVT, biển P.101"
+  }
  },
  {
   "id": 327,
@@ -4890,7 +5415,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "327.webp"
+  "image": "327.webp",
+  "explain": {
+   "why": "Biển 1 cấm đỗ xe mọi ngày nên cấm cả ngày chẵn. Biển 3 có hai vạch trắng là cấm đỗ ngày chẵn. Biển 2 có một vạch là cấm đỗ ngày lẻ.",
+   "tip": "Một vạch là ngày lẻ, hai vạch là ngày chẵn.",
+   "source": "QCVN 41:2024/BGTVT, biển P.131c"
+  }
  },
  {
   "id": 328,
@@ -4905,7 +5435,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "328.webp"
+  "image": "328.webp",
+  "explain": {
+   "why": "Biển 1 cấm đỗ xe mọi ngày nên cấm cả ngày lẻ. Biển 2 có một vạch trắng là cấm đỗ ngày lẻ. Biển 3 có hai vạch là cấm đỗ ngày chẵn.",
+   "tip": "Một vạch là ngày lẻ, hai vạch là ngày chẵn.",
+   "source": "QCVN 41:2024/BGTVT, biển P.131b"
+  }
  },
  {
   "id": 329,
@@ -4919,7 +5454,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "329.webp"
+  "image": "329.webp",
+  "explain": {
+   "why": "Biển 2 là biển dừng lại (STOP), buộc mọi xe, kể cả xe ưu tiên, dừng trước biển. Biển 1 và biển 3 có chừa xe ưu tiên.",
+   "tip": "Thấy STOP thì xe nào cũng phải dừng.",
+   "source": "QCVN 41:2024/BGTVT, biển R.122"
+  }
  },
  {
   "id": 330,
@@ -4933,7 +5473,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "330.webp"
+  "image": "330.webp",
+  "explain": {
+   "why": "Biển 1 là đường cấm: cấm mọi phương tiện đi cả hai chiều, trừ xe ưu tiên. Biển 2 là biển dừng lại, không phải biển cấm đi.",
+   "tip": "Vòng đỏ trống ruột là đường cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.101"
+  }
  },
  {
   "id": 331,
@@ -4947,7 +5492,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "331.webp"
+  "image": "331.webp",
+  "explain": {
+   "why": "Biển 3 có hình thùng hàng màu cam là biển cấm xe chở hàng nguy hiểm (P.106c). Biển 1 cấm xe ô tô tải. Biển 2 cấm xe ô tô tải có khối lượng chuyên chở ghi trong giấy kiểm định lớn hơn 2,5 tấn.",
+   "tip": "Thùng hàng màu cam là hàng nguy hiểm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.106c"
+  }
  },
  {
   "id": 332,
@@ -4962,7 +5512,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "332.webp"
+  "image": "332.webp",
+  "explain": {
+   "why": "Biển 1 và biển 2 cấm xe ba bánh có động cơ (xe lam, xích lô máy), nên xích lô đạp vẫn được đi. Biển 3 cấm chính xe xích lô.",
+   "tip": "Hình xích lô có bàn đạp là cấm xích lô; hình xe lam hoặc xích lô máy là cấm xe ba bánh có động cơ.",
+   "source": "QCVN 41:2024/BGTVT, biển P.111d"
+  }
  },
  {
   "id": 333,
@@ -4976,7 +5531,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "333.webp"
+  "image": "333.webp",
+  "explain": {
+   "why": "Biển 3 chỉ cấm xích lô không có động cơ, nên xe lam, xích lô máy được đi. Biển 1 và biển 2 cấm xe ba bánh có động cơ.",
+   "tip": "Hình xích lô có bàn đạp là cấm xích lô; hình xe lam hoặc xích lô máy là cấm xe ba bánh có động cơ.",
+   "source": "QCVN 41:2024/BGTVT, biển P.111b"
+  }
  },
  {
   "id": 334,
@@ -4990,7 +5550,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "334.webp"
+  "image": "334.webp",
+  "explain": {
+   "why": "Đây là biển cấm xe vật nuôi kéo: cấm súc vật chở hàng hoặc chở người, dù kéo xe hay chở trên lưng.",
+   "tip": "Hình ngựa kéo xe gạch chéo: cấm mọi súc vật chở hàng, chở người.",
+   "source": "QCVN 41:2024/BGTVT, biển P.114"
+  }
  },
  {
   "id": 335,
@@ -5003,7 +5568,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "335.webp"
+  "image": "335.webp",
+  "explain": {
+   "why": "Biển vòng đỏ có chữ ĐÊM là tốc độ tối đa cho phép về ban đêm: từ 22 giờ đến 5 giờ không được chạy quá 70 km/h.",
+   "tip": "Vòng đỏ là tốc độ tối đa; nền xanh mới là tốc độ tối thiểu.",
+   "source": "QCVN 41:2024/BGTVT, biển P.127a"
+  }
  },
  {
   "id": 336,
@@ -5016,7 +5586,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "336.webp"
+  "image": "336.webp",
+  "explain": {
+   "why": "Biển hạn chế chiều cao, tải trọng trục và trọng tải toàn bộ cấm cả xe ưu tiên vượt quá trị số ghi trên biển, vì cầu, đường không chịu được hoặc xe không qua lọt.",
+   "tip": "Biển hạn chế kích thước, tải trọng không chừa xe ưu tiên.",
+   "source": "QCVN 41:2024/BGTVT, biển P.117"
+  }
  },
  {
   "id": 337,
@@ -5030,7 +5605,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "337.webp"
+  "image": "337.webp",
+  "explain": {
+   "why": "Biển 1 có hai mũi tam giác trên dưới là hạn chế chiều cao của xe và hàng. Biển 2 hạn chế tải trọng trục, biển 3 hạn chế trọng tải toàn bộ.",
+   "tip": "Mũi tam giác trên dưới là chiều cao, hai bên là chiều ngang.",
+   "source": "QCVN 41:2024/BGTVT, biển P.117"
+  }
  },
  {
   "id": 338,
@@ -5043,7 +5623,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "338.webp"
+  "image": "338.webp",
+  "explain": {
+   "why": "Biển 2 có hình trục xe dưới số 7 tấn là hạn chế tải trọng trên trục: chỉ xe có tải trọng mỗi trục từ 7 tấn trở xuống được đi qua.",
+   "tip": "Có hình trục xe là hạn chế tải trọng trục.",
+   "source": "QCVN 41:2024/BGTVT, biển P.116"
+  }
  },
  {
   "id": 339,
@@ -5057,7 +5642,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "339.webp"
+  "image": "339.webp",
+  "explain": {
+   "why": "Biển 3 chỉ ghi số tấn là hạn chế trọng tải toàn bộ xe: cấm xe có tổng khối lượng cả xe và hàng trên 10 tấn đi qua.",
+   "tip": "Chỉ có số tấn là tính cả xe lẫn hàng.",
+   "source": "QCVN 41:2024/BGTVT, biển P.115"
+  }
  },
  {
   "id": 340,
@@ -5071,7 +5661,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "340.webp"
+  "image": "340.webp",
+  "explain": {
+   "why": "Biển 1 cấm mọi xe kéo rơ moóc, kể cả máy kéo. Biển 2 cấm mọi máy kéo. Nên cả hai biển đều cấm máy kéo kéo rơ moóc.",
+   "tip": "Cấm máy kéo thì máy kéo kéo moóc cũng bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.108"
+  }
  },
  {
   "id": 341,
@@ -5084,7 +5679,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "341.webp"
+  "image": "341.webp",
+  "explain": {
+   "why": "Biển 1 chỉ cấm xe kéo theo rơ moóc. Ô tô tải không kéo rơ moóc thì được đi vào.",
+   "tip": "Biển cấm xe kéo moóc chỉ cấm khi xe đang kéo moóc.",
+   "source": "QCVN 41:2024/BGTVT, biển P.108"
+  }
  },
  {
   "id": 342,
@@ -5099,7 +5699,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "342.webp"
+  "image": "342.webp",
+  "explain": {
+   "why": "Biển 1 chỉ cấm xe kéo rơ moóc, biển 2 chỉ cấm máy kéo, nên ô tô tải không kéo moóc vẫn đi được. Biển 3 cấm mọi ô tô, kể cả ô tô tải.",
+   "tip": "Biển cấm ô tô thì ô tô tải nào cũng bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.108"
+  }
  },
  {
   "id": 343,
@@ -5114,7 +5719,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "343.webp"
+  "image": "343.webp",
+  "explain": {
+   "why": "Biển 2 là biển cấm máy kéo (P.109). Biển 3 là biển cấm xe ô tô tải (P.106a), và quy chuẩn ghi rõ biển này cấm cả máy kéo và xe máy chuyên dùng. Biển 1 chỉ cấm máy kéo khi đang kéo rơ moóc.",
+   "tip": "Biển cấm ô tô tải cũng cấm máy kéo.",
+   "source": "QCVN 41:2024/BGTVT, Phụ lục B, biển P.106a và P.109"
+  }
  },
  {
   "id": 344,
@@ -5127,7 +5737,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "344.webp"
+  "image": "344.webp",
+  "explain": {
+   "why": "Biển cấm ô tô và xe máy, biển phụ mũi tên hai đầu cho biết lệnh cấm áp dụng cho đường bên trái và bên phải. Xe mô tô ba bánh chở hàng là xe máy nên không được rẽ vào.",
+   "tip": "Biển phụ có mũi tên ngang chỉ hướng mà lệnh cấm áp dụng.",
+   "source": "QCVN 41:2024/BGTVT, biển P.105"
+  }
  },
  {
   "id": 345,
@@ -5140,7 +5755,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "345.webp"
+  "image": "345.webp",
+  "explain": {
+   "why": "Biển cấm ô tô và xe máy, nên có hiệu lực với cả xe mô tô hai bánh và ba bánh chở hàng.",
+   "tip": "Biển có cả hình ô tô và hình mô tô là cấm cả hai loại.",
+   "source": "QCVN 41:2024/BGTVT, biển P.105"
+  }
  },
  {
   "id": 346,
@@ -5154,7 +5774,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "346.webp"
+  "image": "346.webp",
+  "explain": {
+   "why": "Biển chính cấm xe cơ giới và xe máy, biển phụ mũi tên hai đầu chỉ lệnh cấm áp dụng cho cả hướng trái và hướng phải. Đi thẳng thì không bị cấm.",
+   "tip": "Mũi tên hai đầu dưới biển cấm: cấm cả bên trái lẫn bên phải.",
+   "source": "QCVN 41:2024/BGTVT, biển S.503b"
+  }
  },
  {
   "id": 347,
@@ -5168,7 +5793,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "347.webp"
+  "image": "347.webp",
+  "explain": {
+   "why": "Biển phụ có hai mũi tên đi lên kèm số 500 m cho biết chiều dài đoạn đường cấm bóp còi tính từ nơi đặt biển.",
+   "tip": "Biển phụ có mũi tên dọc là chiều dài đoạn cấm; chỉ ghi số là khoảng cách đến chỗ cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển S.501"
+  }
  },
  {
   "id": 348,
@@ -5181,7 +5811,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "348.webp"
+  "image": "348.webp",
+  "explain": {
+   "why": "Biển cấm sử dụng còi kèm biển phụ 500 m: trong 500 m tính từ nơi đặt biển, người lái xe không được bấm còi.",
+   "tip": "Biển phụ có mũi tên dọc là chiều dài đoạn cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.128"
+  }
  },
  {
   "id": 349,
@@ -5195,7 +5830,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "349.webp"
+  "image": "349.webp",
+  "explain": {
+   "why": "Mỗi biển chỉ cấm loại xe vẽ ở biển phụ bên dưới. Biển 1 cấm ô tô con, biển 3 cấm ô tô tải, nên mô tô hai bánh vẫn vào được. Biển 2 cấm chính xe mô tô.",
+   "tip": "Biển phụ vẽ xe nào thì xe đó bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển S.505a"
+  }
  },
  {
   "id": 350,
@@ -5209,7 +5849,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "350.webp"
+  "image": "350.webp",
+  "explain": {
+   "why": "Biển 2 có biển phụ vẽ xe mô tô, nên cấm xe mô tô đi vào. Biển 1 và biển 3 cấm loại xe khác.",
+   "tip": "Biển phụ vẽ xe nào thì xe đó bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển S.505a"
+  }
  },
  {
   "id": 351,
@@ -5222,7 +5867,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "351.webp"
+  "image": "351.webp",
+  "explain": {
+   "why": "Biển phụ dưới biển cấm cho biết loại xe chịu lệnh cấm, nên ba biển này cấm chính loại xe vẽ ở biển phụ đi vào.",
+   "tip": "Biển phụ vẽ xe nào thì xe đó bị cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển S.505a"
+  }
  },
  {
   "id": 352,
@@ -5236,7 +5886,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "352.webp"
+  "image": "352.webp",
+  "explain": {
+   "why": "Biển 1 có biển phụ hai mũi tên đi lên kèm 800 m: phải giữ cự ly tối thiểu 8 m trên suốt 800 m. Biển 2 chỉ ghi 200 m là khoảng cách đến nơi bắt đầu.",
+   "tip": "Có mũi tên dọc là chiều dài đoạn; không có mũi tên là khoảng cách tới đó.",
+   "source": "QCVN 41:2024/BGTVT, biển P.121"
+  }
  },
  {
   "id": 353,
@@ -5250,7 +5905,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "353.webp"
+  "image": "353.webp",
+  "explain": {
+   "why": "Biển 2 có biển phụ chỉ ghi 200 m, cho biết khoảng cách từ nơi đặt biển đến chỗ phải giữ cự ly tối thiểu. Biển 1 có mũi tên là chiều dài đoạn phải giữ cự ly.",
+   "tip": "Có mũi tên dọc là chiều dài đoạn; không có mũi tên là khoảng cách tới đó.",
+   "source": "QCVN 41:2024/BGTVT, biển S.502"
+  }
  },
  {
   "id": 354,
@@ -5264,7 +5924,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "354.webp"
+  "image": "354.webp",
+  "explain": {
+   "why": "Biển nền xanh có hai vạch đỏ chéo là cấm dừng xe và đỗ xe. Biển phụ mũi tên chỉ sang phải cho biết lệnh cấm áp dụng theo hướng bên phải.",
+   "tip": "Một vạch chéo là cấm đỗ; hai vạch chéo là cấm cả dừng lẫn đỗ.",
+   "source": "QCVN 41:2024/BGTVT, biển P.130"
+  }
  },
  {
   "id": 355,
@@ -5277,7 +5942,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "355.webp"
+  "image": "355.webp",
+  "explain": {
+   "why": "Biển cấm dừng xe và đỗ xe kèm mũi tên chỉ sang phải, nên theo hướng bên phải không được dừng, cũng không được đỗ.",
+   "tip": "Hai vạch chéo là cấm cả dừng lẫn đỗ.",
+   "source": "QCVN 41:2024/BGTVT, biển P.130"
+  }
  },
  {
   "id": 356,
@@ -5290,7 +5960,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "356.webp"
+  "image": "356.webp",
+  "explain": {
+   "why": "Biển hạn chế chiều dài xe kéo rơ moóc hoặc sơ mi rơ moóc: tổng chiều dài cả xe, moóc và hàng lớn hơn 14 m thì không được đi vào.",
+   "tip": "Số mét trên biển tính cả xe, moóc lẫn hàng.",
+   "source": "QCVN 41:2024/BGTVT, biển P.120"
+  }
  },
  {
   "id": 357,
@@ -5303,7 +5978,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "357.webp"
+  "image": "357.webp",
+  "explain": {
+   "why": "Hàng nhô quá 10% ở cả phía trước lẫn phía sau thì chiều dài xe cùng hàng đã quá 1,1 lần chiều dài toàn bộ của xe, mức tối đa được xếp hàng. Xe đang chở hàng sai quy định nên không được đi vào, dù tổng chiều dài nhỏ hơn số ghi trên biển.",
+   "tip": "Biển hạn chế chiều dài chỉ là một điều kiện; hàng xếp quá giới hạn thì vẫn không được đi.",
+   "source": "Thông tư 12/2025/TT-BXD, Điều 17 khoản 2 (thay Thông tư 39/2024/TT-BGTVT, Điều 17 khoản 2 cùng nội dung); QCVN 41:2024/BGTVT, biển P.120"
+  }
  },
  {
   "id": 358,
@@ -5317,7 +5997,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "358.webp"
+  "image": "358.webp",
+  "explain": {
+   "why": "Biển có hình xe khách gạch chéo là biển cấm xe ô tô khách. Quy chuẩn ghi rõ biển này không cấm xe buýt.",
+   "tip": "Hình xe khách dài nhiều cửa sổ là ô tô khách.",
+   "source": "QCVN 41:2024/BGTVT, biển P.107a"
+  }
  },
  {
   "id": 359,
@@ -5331,7 +6016,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "359.webp"
+  "image": "359.webp",
+  "explain": {
+   "why": "Hai mũi tam giác hướng vào nhau từ hai bên là biển hạn chế chiều ngang: xe kể cả hàng rộng quá 3,2 m thì không được đi qua.",
+   "tip": "Mũi tam giác hai bên là chiều ngang, trên dưới là chiều cao.",
+   "source": "QCVN 41:2024/BGTVT, biển P.118"
+  }
  },
  {
   "id": 360,
@@ -5345,7 +6035,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "360.webp"
+  "image": "360.webp",
+  "explain": {
+   "why": "Biển 1 có chữ ĐÊM và khung giờ là tốc độ tối đa cho phép về ban đêm. Biển 2 là tốc độ tối đa cho phép bình thường.",
+   "tip": "Có chữ ĐÊM và giờ ghi bên dưới là biển ban đêm.",
+   "source": "QCVN 41:2024/BGTVT, biển P.127a"
+  }
  },
  {
   "id": 361,
@@ -5358,7 +6053,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "361.webp"
+  "image": "361.webp",
+  "explain": {
+   "why": "Biển 1 hình nhà cửa trên nền xanh là bắt đầu khu đông dân cư. Biển 2 có vạch đỏ chéo là hết khu đông dân cư.",
+   "tip": "Hình nhà bị gạch đỏ là đã ra khỏi khu dân cư.",
+   "source": "QCVN 41:2024/BGTVT, biển R.420"
+  }
  },
  {
   "id": 362,
@@ -5371,7 +6071,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "362.webp"
+  "image": "362.webp",
+  "explain": {
+   "why": "Biển 2 vòng đỏ ghi 50 là tốc độ tối đa cho phép: không được chạy quá số ghi trên biển. Biển 1 nền xanh là tốc độ tối thiểu.",
+   "tip": "Vòng đỏ là tối đa, nền xanh là tối thiểu.",
+   "source": "QCVN 41:2024/BGTVT, biển P.127"
+  }
  },
  {
   "id": 363,
@@ -5385,7 +6090,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "363.webp"
+  "image": "363.webp",
+  "explain": {
+   "why": "Biển 2 nền xanh lá có hình đường cao tốc bị gạch đỏ là hết đường cao tốc. Biển 1 là hết đường ưu tiên, biển 3 là hết đường dành cho ô tô.",
+   "tip": "Nền xanh lá là biển của đường cao tốc.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.453c"
+  }
  },
  {
   "id": 364,
@@ -5398,7 +6108,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "364.webp"
+  "image": "364.webp",
+  "explain": {
+   "why": "Số 50 trong vòng đỏ là tốc độ tối đa cho phép: xe cơ giới không được chạy quá 50 km/h.",
+   "tip": "Vòng đỏ là tối đa, nền xanh là tối thiểu.",
+   "source": "QCVN 41:2024/BGTVT, biển P.127"
+  }
  },
  {
   "id": 365,
@@ -5412,7 +6127,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "365.webp"
+  "image": "365.webp",
+  "explain": {
+   "why": "Biển 2 nền xanh lá ghi tốc độ cho từng làn là biển bắt đầu đường cao tốc có phân làn tốc độ khác nhau. Biển 1 là biển báo đường cao tốc phía trước.",
+   "tip": "Mũi tên chỉ xuống từng làn: mỗi làn một tốc độ.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.452"
+  }
  },
  {
   "id": 366,
@@ -5425,7 +6145,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "366.webp"
+  "image": "366.webp",
+  "explain": {
+   "why": "Biển tròn nền xanh ghi số là tốc độ tối thiểu cho phép: xe cơ giới không được chạy chậm hơn số ghi trên biển khi đường thuận lợi.",
+   "tip": "Nền xanh là tối thiểu, vòng đỏ là tối đa.",
+   "source": "QCVN 41:2024/BGTVT, biển R.306"
+  }
  },
  {
   "id": 367,
@@ -5439,7 +6164,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "367.webp"
+  "image": "367.webp",
+  "explain": {
+   "why": "Biển 1 là biển báo đường người đi bộ cắt ngang: gặp biển này xe phải giảm tốc độ và nhường cho người đi bộ. Biển 2 cấm người đi bộ, biển 3 là đường dành cho người đi bộ.",
+   "tip": "Tam giác vàng có người đi trên vạch là sắp đến chỗ người đi bộ qua đường.",
+   "source": "QCVN 41:2024/BGTVT, biển W.224"
+  }
  },
  {
   "id": 368,
@@ -5454,7 +6184,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "368.webp"
+  "image": "368.webp",
+  "explain": {
+   "why": "Biển 3 nền xanh hình người đi bộ là đường dành cho người đi bộ, các loại xe không được đi vào, trừ khi cắt ngang qua. Biển 1 báo có người đi bộ cắt ngang, biển 2 cấm người đi bộ.",
+   "tip": "Tròn xanh vẽ người đi bộ là đường dành cho người đi bộ; tam giác vàng vẽ người đi bộ chỉ báo chỗ qua đường phía trước.",
+   "source": "QCVN 41:2024/BGTVT, biển R.305"
+  }
  },
  {
   "id": 369,
@@ -5468,7 +6203,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "369.webp"
+  "image": "369.webp",
+  "explain": {
+   "why": "Biển 1 nền xanh vẽ xe đạp và xe vật nuôi kéo là đường dành cho xe thô sơ. Biển 2 cấm xe đạp, biển 3 báo có người đi xe đạp cắt ngang.",
+   "tip": "Tròn xanh vẽ xe đạp và xe vật nuôi kéo là đường dành cho xe thô sơ; tròn đỏ gạch chéo là cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển R.304"
+  }
  },
  {
   "id": 370,
@@ -5483,7 +6223,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "370.webp"
+  "image": "370.webp",
+  "explain": {
+   "why": "Cả ba biển đều báo trước nơi giao nhau nguy hiểm: giao nhau với đường sắt có rào chắn, giao nhau với đường ưu tiên và giao nhau có đèn tín hiệu.",
+   "tip": "Biển tam giác là biển báo nguy hiểm: thấy là giảm tốc độ, quan sát.",
+   "source": "QCVN 41:2024/BGTVT, biển W.209"
+  }
  },
  {
   "id": 371,
@@ -5497,7 +6242,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "371.webp"
+  "image": "371.webp",
+  "explain": {
+   "why": "Biển 1 có hình hàng rào là giao nhau với đường sắt có rào chắn. Biển 2 là giao nhau với đường ưu tiên, biển 3 là giao nhau có đèn tín hiệu.",
+   "tip": "Hình hàng rào là có rào chắn, hình đầu tàu là không có rào chắn.",
+   "source": "QCVN 41:2024/BGTVT, biển W.210"
+  }
  },
  {
   "id": 372,
@@ -5512,7 +6262,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "372.webp"
+  "image": "372.webp",
+  "explain": {
+   "why": "Biển 3 có hình đèn ba màu là giao nhau có tín hiệu đèn. Biển 1 là giao nhau với đường sắt có rào chắn, biển 2 là giao nhau với đường ưu tiên.",
+   "tip": "Hình cột đèn ba màu là phía trước có đèn tín hiệu.",
+   "source": "QCVN 41:2024/BGTVT, biển W.209"
+  }
  },
  {
   "id": 373,
@@ -5527,7 +6282,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "373.webp"
+  "image": "373.webp",
+  "explain": {
+   "why": "Biển 1 là giao nhau với đường sắt có rào chắn. Biển 3 hình chữ X là nơi đường sắt giao vuông góc với đường bộ. Biển 2 có hai mũi tên nằm ngang ngược chiều là giao nhau với đường hai chiều, không liên quan đến đường sắt.",
+   "tip": "Hình chữ X viền đỏ là đường ray ngay phía trước.",
+   "source": "QCVN 41:2024/BGTVT, biển W.242a"
+  }
  },
  {
   "id": 374,
@@ -5542,7 +6302,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "374.webp"
+  "image": "374.webp",
+  "explain": {
+   "why": "Biển 2 có hình đầu tàu là giao nhau với đường sắt không có rào chắn. Biển 3 hình chữ X đặt bổ sung cho chỗ giao này. Biển 1 là có rào chắn.",
+   "tip": "Hình hàng rào là có rào chắn, hình đầu tàu là không có rào chắn.",
+   "source": "QCVN 41:2024/BGTVT, biển W.211"
+  }
  },
  {
   "id": 375,
@@ -5557,7 +6322,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "375.webp"
+  "image": "375.webp",
+  "explain": {
+   "why": "Biển 1 có hình đầu tàu hỏa là báo sắp đến chỗ giao nhau với đường sắt. Biển 2 là giao nhau với đường ưu tiên, biển 3 có hình tàu điện chứ không phải tàu hỏa.",
+   "tip": "Hình đầu tàu hỏa là đường sắt phía trước.",
+   "source": "QCVN 41:2024/BGTVT, biển W.211"
+  }
  },
  {
   "id": 376,
@@ -5571,7 +6341,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "376.webp"
+  "image": "376.webp",
+  "explain": {
+   "why": "Biển 2 có hình cổng hẹp xuyên qua là biển cửa chui. Biển 1 là cầu vồng, biển 3 là đường hầm.",
+   "tip": "Cổng chắn ngang như cổng thành là cửa chui.",
+   "source": "QCVN 41:2024/BGTVT, biển W.218"
+  }
  },
  {
   "id": 377,
@@ -5585,7 +6360,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "377.webp"
+  "image": "377.webp",
+  "explain": {
+   "why": "Hai biển hình chữ X chỉ nơi đường sắt giao vuông góc với đường bộ, đặt bổ sung cho chỗ giao không có rào chắn. Một chữ X là một cặp ray, hai chữ X là từ hai cặp ray trở lên.",
+   "tip": "Chữ X là vuông góc; số chữ X là số cặp ray.",
+   "source": "QCVN 41:2024/BGTVT, biển W.242a"
+  }
  },
  {
   "id": 378,
@@ -5600,7 +6380,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "378.webp"
+  "image": "378.webp",
+  "explain": {
+   "why": "Biển 1 và biển 2 hình chữ X là nơi đường sắt giao vuông góc với đường bộ. Biển 3 có vạch đỏ chéo dùng cho chỗ đường sắt giao không vuông góc.",
+   "tip": "Chữ X là giao vuông góc, vạch đỏ chéo là giao không vuông góc.",
+   "source": "QCVN 41:2024/BGTVT, biển W.242a"
+  }
  },
  {
   "id": 379,
@@ -5614,7 +6399,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "379.webp"
+  "image": "379.webp",
+  "explain": {
+   "why": "Các biển vạch đỏ chéo báo sắp đến chỗ đường sắt giao không vuông góc với đường bộ, không có người gác, không có rào chắn. Số vạch cho biết còn xa hay gần đường ray.",
+   "tip": "Vạch đỏ chéo càng nhiều thì đường ray càng xa.",
+   "source": "QCVN 41:2024/BGTVT, biển W.243a"
+  }
  },
  {
   "id": 380,
@@ -5628,7 +6418,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "380.webp"
+  "image": "380.webp",
+  "explain": {
+   "why": "Biển 3 hình thoi vàng có vạch đen chéo là hết đoạn đường ưu tiên. Biển 1 báo giao nhau với đường không ưu tiên, biển 2 báo giao nhau với đường ưu tiên.",
+   "tip": "Hình thoi vàng là đường ưu tiên; có vạch đen chéo là hết ưu tiên.",
+   "source": "QCVN 41:2024/BGTVT, biển I.402"
+  }
  },
  {
   "id": 381,
@@ -5643,7 +6438,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "381.webp"
+  "image": "381.webp",
+  "explain": {
+   "why": "Biển 1 báo giao nhau với đường không ưu tiên và biển 3 là bắt đầu đường ưu tiên: xe trên đường này được đi trước qua nơi giao nhau. Biển 2 thì phải nhường đường.",
+   "tip": "Tam giác đỉnh hướng xuống là phải nhường; hình thoi vàng là được ưu tiên.",
+   "source": "QCVN 41:2024/BGTVT, biển I.401"
+  }
  },
  {
   "id": 382,
@@ -5658,7 +6458,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "382.webp"
+  "image": "382.webp",
+  "explain": {
+   "why": "Biển 1 có đường đậm thẳng đứng và nhánh nhỏ là giao nhau với đường không ưu tiên: mình đang đi trên đường chính. Biển 2 là giao nhau với đường ưu tiên, biển 3 là đường ưu tiên.",
+   "tip": "Nét đậm trên biển là đường của mình, nét mảnh là đường nhánh.",
+   "source": "QCVN 41:2024/BGTVT, biển W.207a"
+  }
  },
  {
   "id": 383,
@@ -5672,7 +6477,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "383.webp"
+  "image": "383.webp",
+  "explain": {
+   "why": "Biển 2 hình tam giác đỉnh hướng xuống là giao nhau với đường ưu tiên: xe phải nhường đường cho xe trên đường ưu tiên.",
+   "tip": "Tam giác lộn ngược là phải nhường đường.",
+   "source": "QCVN 41:2024/BGTVT, biển W.208"
+  }
  },
  {
   "id": 384,
@@ -5687,7 +6497,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "384.webp"
+  "image": "384.webp",
+  "explain": {
+   "why": "Biển 1 là đường bị thu hẹp cả hai bên, biển 2 là đường bị thu hẹp một bên. Biển 3 là chỗ ngoặt nguy hiểm.",
+   "tip": "Hai vạch đen chụm lại là đường hẹp dần.",
+   "source": "QCVN 41:2024/BGTVT, biển W.203a"
+  }
  },
  {
   "id": 385,
@@ -5702,7 +6517,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "385.webp"
+  "image": "385.webp",
+  "explain": {
+   "why": "Biển 2 và biển 3 báo đường bị thu hẹp về một phía. Gặp biển này phải giảm tốc độ, chú ý xe ngược chiều; xe đi ở phía đường bị hẹp phải nhường đường. Biển 1 là kết thúc đường đôi.",
+   "tip": "Bên nào bị hẹp thì bên đó nhường.",
+   "source": "QCVN 41:2024/BGTVT, biển W.203b"
+  }
  },
  {
   "id": 386,
@@ -5717,7 +6537,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "386.webp"
+  "image": "386.webp",
+  "explain": {
+   "why": "Biển 3 hình tam giác đỉnh hướng xuống là giao nhau với đường ưu tiên. Biển 1 là đường giao nhau cùng cấp, biển 2 là giao nhau với đường không ưu tiên.",
+   "tip": "Tam giác lộn ngược là phải nhường đường.",
+   "source": "QCVN 41:2024/BGTVT, biển W.208"
+  }
  },
  {
   "id": 387,
@@ -5731,7 +6556,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "387.webp"
+  "image": "387.webp",
+  "explain": {
+   "why": "Biển 1 có hình dấu cộng nét đều nhau là đường giao nhau của các tuyến cùng cấp, không đường nào ưu tiên.",
+   "tip": "Nét đều nhau là đường ngang cấp; nét đậm nét mảnh là có đường ưu tiên.",
+   "source": "QCVN 41:2024/BGTVT, biển W.205a"
+  }
  },
  {
   "id": 388,
@@ -5745,7 +6575,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "388.webp"
+  "image": "388.webp",
+  "explain": {
+   "why": "Biển 2 có đường đậm thẳng đứng và nhánh mảnh là giao nhau với đường không ưu tiên. Biển 1 là đường giao nhau cùng cấp, biển 3 là giao nhau với đường ưu tiên.",
+   "tip": "Nét đậm trên biển là đường của mình, nét mảnh là đường nhánh.",
+   "source": "QCVN 41:2024/BGTVT, biển W.207a"
+  }
  },
  {
   "id": 389,
@@ -5759,7 +6594,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "389.webp"
+  "image": "389.webp",
+  "explain": {
+   "why": "Biển 1 tam giác vàng có hai mũi tên ngược chiều là đường hai chiều. Biển 2 là nhường đường cho xe ngược chiều qua đường hẹp, biển 3 là được ưu tiên qua đường hẹp.",
+   "tip": "Tam giác là biển báo nguy hiểm: ở đây báo phía trước xe đi cả hai chiều.",
+   "source": "QCVN 41:2024/BGTVT, biển W.204"
+  }
  },
  {
   "id": 390,
@@ -5773,7 +6613,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "390.webp"
+  "image": "390.webp",
+  "explain": {
+   "why": "Biển 2 vòng đỏ có mũi tên đỏ là nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp: phải giảm tốc độ và dừng ở chỗ thích hợp để xe ngược chiều qua trước.",
+   "tip": "Mũi tên đỏ là hướng phải nhường; biển vòng đỏ thì mình là bên nhường.",
+   "source": "QCVN 41:2024/BGTVT, biển P.132"
+  }
  },
  {
   "id": 391,
@@ -5788,7 +6633,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "391.webp"
+  "image": "391.webp",
+  "explain": {
+   "why": "Biển 3 vuông nền xanh, mũi tên trắng đi lên là được ưu tiên qua đường hẹp: xe đi theo chiều này được đi trước. Biển 2 thì phải nhường.",
+   "tip": "Cặp biển qua đường hẹp: vuông xanh là mình được đi trước, tròn viền đỏ là mình phải nhường.",
+   "source": "QCVN 41:2024/BGTVT, biển I.406"
+  }
  },
  {
   "id": 392,
@@ -5802,7 +6652,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "392.webp"
+  "image": "392.webp",
+  "explain": {
+   "why": "Biển 2 có dải phân cách ở phía trên giữa hai làn ngược chiều là đường đôi: phía trước chiều đi và chiều về được tách bằng dải phân cách cứng. Biển 3 là kết thúc đường đôi, biển 1 là được ưu tiên qua đường hẹp.",
+   "tip": "Dải phân cách ở phía trên là sắp vào đường đôi, ở phía dưới là sắp hết đường đôi.",
+   "source": "QCVN 41:2024/BGTVT, biển W.235"
+  }
  },
  {
   "id": 393,
@@ -5816,7 +6671,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "393.webp"
+  "image": "393.webp",
+  "explain": {
+   "why": "Biển 3 vẽ hai luồng xe đi hai bên một dải phân cách ở phía trên, báo sắp vào đường đôi. Biển 1 là đường hai chiều, biển 2 là giao nhau với đường hai chiều.",
+   "tip": "Dải phân cách vẽ phía trên là bắt đầu đường đôi, vẽ phía dưới là kết thúc đường đôi.",
+   "source": "QCVN 41:2024/BGTVT, biển W.235"
+  }
  },
  {
   "id": 394,
@@ -5830,7 +6690,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "394.webp"
+  "image": "394.webp",
+  "explain": {
+   "why": "Biển 3 có dải phân cách nằm phía dưới hai mũi tên, báo hết đoạn đường đôi, phía trước xe hai chiều đi chung không còn dải phân cách. Biển 2 là biển đường đôi.",
+   "tip": "Dải phân cách vẽ phía trên là bắt đầu đường đôi, vẽ phía dưới là kết thúc đường đôi.",
+   "source": "QCVN 41:2024/BGTVT, biển W.236"
+  }
  },
  {
   "id": 395,
@@ -5844,7 +6709,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "395.webp"
+  "image": "395.webp",
+  "explain": {
+   "why": "Biển 1 có hai mũi tên nằm ngang ngược chiều, báo sắp tới chỗ giao với một đường có xe chạy hai chiều. Biển 2 là đường đôi, biển 3 là giao nhau thông thường.",
+   "tip": "Mũi tên nằm ngang: giao nhau với đường hai chiều. Mũi tên dựng đứng: đường hai chiều.",
+   "source": "QCVN 41:2024/BGTVT, biển W.234"
+  }
  },
  {
   "id": 396,
@@ -5858,7 +6728,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "396.webp"
+  "image": "396.webp",
+  "explain": {
+   "why": "Biển 2 có hai mũi tên dựng đứng ngược chiều, báo phía trước là đường xe chạy hai chiều. Biển 1 là giao nhau, biển 3 là kết thúc đường đôi.",
+   "tip": "Mũi tên nằm ngang: giao nhau với đường hai chiều. Mũi tên dựng đứng: đường hai chiều.",
+   "source": "QCVN 41:2024/BGTVT, biển W.204"
+  }
  },
  {
   "id": 397,
@@ -5872,7 +6747,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "397.webp"
+  "image": "397.webp",
+  "explain": {
+   "why": "Biển 2 có hai mũi tên nằm ngang ngược chiều, báo sắp tới chỗ giao với đường hai chiều. Biển 1 là đường hai chiều, biển 3 là giao nhau thông thường.",
+   "tip": "Mũi tên nằm ngang: giao nhau với đường hai chiều. Mũi tên dựng đứng: đường hai chiều.",
+   "source": "QCVN 41:2024/BGTVT, biển W.234"
+  }
  },
  {
   "id": 398,
@@ -5886,7 +6766,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "398.webp"
+  "image": "398.webp",
+  "explain": {
+   "why": "Biển 2 và biển 3 vẽ khối chướng ngại vật có mũi tên vòng qua: biển 2 tránh được cả hai bên, biển 3 tránh sang bên trái. Biển 1 là biển kết thúc đường đôi.",
+   "tip": "Mũi tên cùng chiều vòng qua một khối chắn là biển chướng ngại vật, đi theo phía mũi tên. Hai mũi tên ngược chiều hai bên khối là đường đôi hoặc kết thúc đường đôi.",
+   "source": "QCVN 41:2024/BGTVT, biển W.246"
+  }
  },
  {
   "id": 399,
@@ -5900,7 +6785,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "399.webp"
+  "image": "399.webp",
+  "explain": {
+   "why": "Biển 2 nền xanh vẽ làn rẽ ra kết thúc bằng ô đỏ trắng và ghi khoảng cách 2 km, đó là biển làn cứu nạn. Biển 1 nền vàng chỉ lối đi vòng tránh.",
+   "tip": "Làn rẽ ra có ô ca rô đỏ trắng ở cuối là làn cứu nạn, dùng khi xe mất phanh.",
+   "source": "QCVN 41:2024/BGTVT, biển I.448"
+  }
  },
  {
   "id": 400,
@@ -5914,7 +6804,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "400.webp"
+  "image": "400.webp",
+  "explain": {
+   "why": "Biển 2 vẽ cửa hầm có lòng đường đi vào bên trong, báo sắp vào đường hầm. Biển 1 là cửa chui, biển 3 là cầu vồng.",
+   "tip": "Cửa hầm nhìn thấy lòng đường bên trong là đường hầm.",
+   "source": "QCVN 41:2024/BGTVT, biển W.240"
+  }
  },
  {
   "id": 401,
@@ -5928,7 +6823,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "401.webp"
+  "image": "401.webp",
+  "explain": {
+   "why": "Biển 2 vẽ hai mép cầu thắt lại ở giữa, báo cầu hẹp phía trước. Biển 1 là cầu tạm, biển 3 là cầu quay, cầu cất.",
+   "tip": "Hai mép đường bóp lại ở giữa là cầu hẹp.",
+   "source": "QCVN 41:2024/BGTVT, biển W.212"
+  }
  },
  {
   "id": 402,
@@ -5942,7 +6842,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "402.webp"
+  "image": "402.webp",
+  "explain": {
+   "why": "Biển 3 vẽ nhịp cầu nâng lên trên mặt nước, báo cầu quay hoặc cầu cất. Biển 1 là cầu tạm, biển 2 là cầu hẹp.",
+   "tip": "Có nhịp cầu dựng lên là cầu quay, cầu cất.",
+   "source": "QCVN 41:2024/BGTVT, biển W.214"
+  }
  },
  {
   "id": 403,
@@ -5956,7 +6861,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "403.webp"
+  "image": "403.webp",
+  "explain": {
+   "why": "Biển 1 vẽ xe lao thẳng từ mép kè xuống nước, báo kè, vực sâu ngay phía trước. Biển 2 và biển 3 là vực sâu ở bên đường.",
+   "tip": "Xe lao về phía trước là vực phía trước; xe nghiêng sang bên là vực bên đường.",
+   "source": "QCVN 41:2024/BGTVT, biển W.215a"
+  }
  },
  {
   "id": 404,
@@ -5971,7 +6881,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "404.webp"
+  "image": "404.webp",
+  "explain": {
+   "why": "Biển 3 vẽ phần nước, vực sâu nằm bên trái xe, nên là vực sâu bên trái đường. Biển 2 ngược lại là bên phải, biển 1 là vực phía trước.",
+   "tip": "Nước vẽ ở phía nào thì vực sâu ở phía đó.",
+   "source": "QCVN 41:2024/BGTVT, biển W.215(b,c)"
+  }
  },
  {
   "id": 405,
@@ -5985,7 +6900,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "405.webp"
+  "image": "405.webp",
+  "explain": {
+   "why": "Biển 2 vẽ phần nước, vực sâu nằm bên phải xe, nên là vực sâu bên phải đường. Biển 3 là bên trái, biển 1 là vực phía trước.",
+   "tip": "Nước vẽ ở phía nào thì vực sâu ở phía đó.",
+   "source": "QCVN 41:2024/BGTVT, biển W.215(b,c)"
+  }
  },
  {
   "id": 406,
@@ -5999,7 +6919,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "406.webp"
+  "image": "406.webp",
+  "explain": {
+   "why": "Biển 2 vẽ xe để lại vệt bánh ngoằn ngoèo, báo đường trơn. Biển 1 là chỗ ngoặt có nguy cơ lật xe, biển 3 là bến phà.",
+   "tip": "Vệt bánh xe uốn lượn là đường trơn.",
+   "source": "QCVN 41:2024/BGTVT, biển W.222a"
+  }
  },
  {
   "id": 407,
@@ -6013,7 +6938,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "407.webp"
+  "image": "407.webp",
+  "explain": {
+   "why": "Biển 2 vẽ bánh xe trượt khỏi mép lề thấp, báo lề đường nguy hiểm. Biển 1 là kè, vực sâu bên đường, biển 3 là nguy cơ lật xe.",
+   "tip": "Bánh xe hụt xuống mép lề là lề đường nguy hiểm.",
+   "source": "QCVN 41:2024/BGTVT, biển W.222b"
+  }
  },
  {
   "id": 408,
@@ -6028,7 +6958,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "408.webp"
+  "image": "408.webp",
+  "explain": {
+   "why": "Biển 1 vẽ người đang đào đất, báo sắp tới đoạn đang thi công. Biển 2 là đá lở, biển 3 là sỏi đá bắn lên.",
+   "tip": "Hình người cầm xẻng là công trường.",
+   "source": "QCVN 41:2024/BGTVT, biển W.227"
+  }
  },
  {
   "id": 409,
@@ -6042,7 +6977,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "409.webp"
+  "image": "409.webp",
+  "explain": {
+   "why": "Biển 2 vẽ hai xe va nhau kèm dấu chấm than, báo đoạn đường hay xảy ra tai nạn. Biển 1 là ùn tắc giao thông, biển 3 là nguy cơ lật xe.",
+   "tip": "Hai xe đâm nhau là đoạn hay xảy ra tai nạn.",
+   "source": "QCVN 41:2024/BGTVT, biển W.244"
+  }
  },
  {
   "id": 410,
@@ -6057,7 +6997,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "410.webp"
+  "image": "410.webp",
+  "explain": {
+   "why": "Biển 2 vẽ hàng xe nối đuôi nhau, báo đoạn đường hay ùn tắc. Biển 1 là đường hầm, biển 3 là đoạn hay xảy ra tai nạn.",
+   "tip": "Ba xe xếp hàng nối đuôi là ùn tắc.",
+   "source": "QCVN 41:2024/BGTVT, biển W.241"
+  }
  },
  {
   "id": 411,
@@ -6070,7 +7015,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "411.webp"
+  "image": "411.webp",
+  "explain": {
+   "why": "Biển 2 vẽ hai trẻ em đang chạy, báo gần trường học hay nơi trẻ em hay qua đường nên phải đi chậm. Biển 1 là đường người đi bộ cắt ngang.",
+   "tip": "Hai đứa trẻ cầm tay chạy là biển trẻ em.",
+   "source": "QCVN 41:2024/BGTVT, biển W.225"
+  }
  },
  {
   "id": 412,
@@ -6084,7 +7034,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "412.webp"
+  "image": "412.webp",
+  "explain": {
+   "why": "Biển 2 là biển chỉ dẫn vuông nền xanh vẽ người đi bộ, báo bắt đầu đoạn đường đi bộ. Biển 1 và biển 3 là biển tam giác cảnh báo người đi bộ cắt ngang và trẻ em.",
+   "tip": "Tam giác viền đỏ là biển cảnh báo; biển vuông xanh vẽ người đi bộ là chỉ dẫn đường đi bộ.",
+   "source": "QCVN 41:2024/BGTVT, biển I.423c"
+  }
  },
  {
   "id": 413,
@@ -6099,7 +7054,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "413.webp"
+  "image": "413.webp",
+  "explain": {
+   "why": "Biển 2 vẽ hai trẻ em đang chạy, báo đoạn đường thường có trẻ em qua lại. Biển 1 là người đi bộ cắt ngang, biển 3 là người đi xe đạp cắt ngang.",
+   "tip": "Hai đứa trẻ cầm tay chạy là biển trẻ em.",
+   "source": "QCVN 41:2024/BGTVT, biển W.225"
+  }
  },
  {
   "id": 414,
@@ -6113,7 +7073,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "414.webp"
+  "image": "414.webp",
+  "explain": {
+   "why": "Biển 1 vẽ ống gió bị thổi căng, báo đoạn đường có gió ngang mạnh nên phải giảm tốc độ. Biển 2 là chỗ ngoặt có nguy cơ lật xe.",
+   "tip": "Ống gió sọc đỏ trắng bay ngang là gió ngang.",
+   "source": "QCVN 41:2024/BGTVT, biển W.232"
+  }
  },
  {
   "id": 415,
@@ -6126,7 +7091,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "415.webp"
+  "image": "415.webp",
+  "explain": {
+   "why": "Biển 1 có mặt dốc màu đen thấp dần từ trái sang phải, báo dốc xuống nguy hiểm. Biển 2 dốc cao dần là dốc lên.",
+   "tip": "Đọc từ trái sang phải: thấp dần là dốc xuống, cao dần là dốc lên.",
+   "source": "QCVN 41:2024/BGTVT, biển W.219"
+  }
  },
  {
   "id": 416,
@@ -6139,7 +7109,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "416.webp"
+  "image": "416.webp",
+  "explain": {
+   "why": "Biển 2 có mặt dốc màu đen cao dần từ trái sang phải, báo dốc lên nguy hiểm. Biển 1 thấp dần là dốc xuống.",
+   "tip": "Đọc từ trái sang phải: thấp dần là dốc xuống, cao dần là dốc lên.",
+   "source": "QCVN 41:2024/BGTVT, biển W.220"
+  }
  },
  {
   "id": 417,
@@ -6152,7 +7127,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "417.webp"
+  "image": "417.webp",
+  "explain": {
+   "why": "Mũi tên trên biển vòng sang trái còn xe tải nghiêng đổ về bên phải: đường cong sang trái thì xe dễ lật ra phía ngoài là bên phải.",
+   "tip": "Xe luôn có xu hướng lật ra phía ngoài khúc cua.",
+   "source": "QCVN 41:2024/BGTVT, biển W.201(c,d)"
+  }
  },
  {
   "id": 418,
@@ -6166,7 +7146,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "418.webp"
+  "image": "418.webp",
+  "explain": {
+   "why": "Biển vẽ chiếc xe đứng trên phà nổi trên mặt nước, báo sắp đến bến phà.",
+   "tip": "Xe nằm trên mặt nước là bến phà.",
+   "source": "QCVN 41:2024/BGTVT, biển W.217"
+  }
  },
  {
   "id": 419,
@@ -6179,7 +7164,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "419.webp"
+  "image": "419.webp",
+  "explain": {
+   "why": "Biển vẽ mặt đường có nhiều chỗ nhô lên liên tiếp, báo đường lồi lõm. Biển chỉ có một gờ nhô lên mới là gồ giảm tốc.",
+   "tip": "Nhiều gờ là đường lồi lõm, một gờ là gồ giảm tốc.",
+   "source": "QCVN 41:2024/BGTVT, biển W.221a"
+  }
  },
  {
   "id": 420,
@@ -6192,7 +7182,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "420.webp"
+  "image": "420.webp",
+  "explain": {
+   "why": "Biển vẽ một gờ nhô lên trên mặt đường, báo phía trước có gồ giảm tốc. Biển nhiều gờ liên tiếp mới là đường lồi lõm.",
+   "tip": "Nhiều gờ là đường lồi lõm, một gờ là gồ giảm tốc.",
+   "source": "QCVN 41:2024/BGTVT, biển W.221b"
+  }
  },
  {
   "id": 421,
@@ -6206,7 +7201,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "421.webp"
+  "image": "421.webp",
+  "explain": {
+   "why": "Biển vẽ mặt đường lượn sóng kèm dấu chấm than, là biển nền đường yếu: đoạn đường lún, chạy nhanh dễ nguy hiểm nên phải giảm tốc độ.",
+   "tip": "Mặt đường gợn sóng có dấu chấm than là nền đường yếu.",
+   "source": "QCVN 41:2024/BGTVT, biển W.228d"
+  }
  },
  {
   "id": 422,
@@ -6220,7 +7220,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "422.webp"
+  "image": "422.webp",
+  "explain": {
+   "why": "Hai biển vẽ đất đá rơi từ sườn núi xuống, là biển đá lở, báo đoạn đường đất đá trên taluy có thể sụt bất ngờ.",
+   "tip": "Đá rơi từ sườn núi là đá lở; đá văng ra từ bánh xe là sỏi đá bắn lên.",
+   "source": "QCVN 41:2024/BGTVT, biển W.228(a,b)"
+  }
  },
  {
   "id": 423,
@@ -6234,7 +7239,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "423.webp"
+  "image": "423.webp",
+  "explain": {
+   "why": "Biển vẽ đá sỏi văng ra từ bánh xe, báo mặt đường có sỏi đá rời, xe chạy qua làm đá bắn lên gây nguy hiểm.",
+   "tip": "Đá rơi từ sườn núi là đá lở; đá văng ra từ bánh xe là sỏi đá bắn lên.",
+   "source": "QCVN 41:2024/BGTVT, biển W.228c"
+  }
  },
  {
   "id": 424,
@@ -6247,7 +7257,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "424.webp"
+  "image": "424.webp",
+  "explain": {
+   "why": "Biển gia súc báo đoạn đường thường có trâu bò qua lại. Người lái phải đi chậm, quan sát và dừng lại nếu cần để gia súc qua đường an toàn; bấm còi to dễ làm gia súc hoảng.",
+   "tip": "Gặp gia súc: chậm lại, sẵn sàng dừng, không bấm còi dọa.",
+   "source": "QCVN 41:2024/BGTVT, biển W.230"
+  }
  },
  {
   "id": 425,
@@ -6260,7 +7275,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "425.webp"
+  "image": "425.webp",
+  "explain": {
+   "why": "Biển vẽ tia sét từ một sợi dây treo, báo có đường dây điện cắt ngang phía trên, xe cao phải chú ý chiều cao an toàn. Biển không báo khu vực có sét đánh.",
+   "tip": "Tia sét trên biển tam giác là dây điện phía trên, không phải sét.",
+   "source": "QCVN 41:2024/BGTVT, biển W.239a"
+  }
  },
  {
   "id": 426,
@@ -6274,7 +7294,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "426.webp"
+  "image": "426.webp",
+  "explain": {
+   "why": "Biển 2 ghi tốc độ tối đa kèm hình loại xe trên từng làn, nên xe phải đi đúng làn dành cho loại xe của mình và giữ tốc độ của làn đó. Biển 1 chỉ ghi tốc độ từng làn, không quy định loại xe.",
+   "tip": "Biển có hình loại xe trong từng làn: vừa phải đúng làn, vừa phải đúng tốc độ.",
+   "source": "QCVN 41:2024/BGTVT, biển P.127c"
+  }
  },
  {
   "id": 427,
@@ -6288,7 +7313,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "427.webp"
+  "image": "427.webp",
+  "explain": {
+   "why": "Cả hai biển đều ghi tốc độ tối đa riêng cho từng làn: biển 1 theo làn, biển 2 theo làn và loại xe. Xe chạy làn nào phải giữ tốc độ của làn đó.",
+   "tip": "Biển có nhiều vòng tròn đỏ xếp theo làn là tốc độ tối đa cho từng làn.",
+   "source": "QCVN 41:2024/BGTVT, biển P.127b"
+  }
  },
  {
   "id": 428,
@@ -6301,7 +7331,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "428.webp"
+  "image": "428.webp",
+  "explain": {
+   "why": "Biển 1 nền xanh vẽ xe ô tô, báo bắt đầu đường dành cho xe ô tô. Biển 2 có vạch đỏ chéo là hết đoạn đường đó.",
+   "tip": "Biển vuông xanh vẽ loại xe là đường dành riêng cho loại xe đó; thêm vạch chéo đỏ là hết đoạn đường đó.",
+   "source": "QCVN 41:2024/BGTVT, biển R.403a"
+  }
  },
  {
   "id": 429,
@@ -6314,7 +7349,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "429.webp"
+  "image": "429.webp",
+  "explain": {
+   "why": "Biển 2 có vạch đỏ chéo đè lên hình xe ô tô, báo hết đoạn đường dành cho xe ô tô. Biển 1 là bắt đầu đoạn đường đó.",
+   "tip": "Biển vuông xanh vẽ loại xe là đường dành riêng cho loại xe đó; thêm vạch chéo đỏ là hết đoạn đường đó.",
+   "source": "QCVN 41:2024/BGTVT, biển R.404a"
+  }
  },
  {
   "id": 430,
@@ -6327,7 +7367,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "430.webp"
+  "image": "430.webp",
+  "explain": {
+   "why": "Biển 1 là đường dành cho xe ô tô và xe máy, các loại xe khác không được đi vào. Biển 2 có vạch đỏ chéo là hết đoạn đường đó.",
+   "tip": "Đường dành cho loại xe nào thì chỉ loại xe vẽ trên biển được đi.",
+   "source": "QCVN 41:2024/BGTVT, biển R.403b"
+  }
  },
  {
   "id": 431,
@@ -6341,7 +7386,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "431.webp"
+  "image": "431.webp",
+  "explain": {
+   "why": "Biển chia thành từng làn, mỗi làn có mũi tên riêng, cho biết số làn đường và hướng đi bắt buộc trên mỗi làn. Muốn đi hướng nào phải vào đúng làn có mũi tên hướng đó.",
+   "tip": "Biển chia ô theo làn: chọn làn theo mũi tên trước khi tới ngã tư.",
+   "source": "QCVN 41:2024/BGTVT, biển R.411"
+  }
  },
  {
   "id": 432,
@@ -6355,7 +7405,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "432.webp"
+  "image": "432.webp",
+  "explain": {
+   "why": "Cả hai là biển hiệu lệnh \"Hướng đi phải theo\": xe chỉ được đi đúng hướng mũi tên. Biển 1 đặt trước ngã ba, ngã tư thì chỉ được đi thẳng, cấm rẽ. Biển 2 chỉ cho rẽ trái hoặc rẽ phải, đúng hai hướng đã vẽ. Không biển nào cho đi sang hướng không có mũi tên, nên đáp án là \"Không biển nào\".",
+   "tip": "Biển tròn xanh có mũi tên: chỉ được đi đúng các hướng mũi tên vẽ, hướng nào không vẽ là không được đi.",
+   "source": "QCVN 41:2024/BGTVT, biển R.301"
+  }
  },
  {
   "id": 433,
@@ -6368,7 +7423,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "433.webp"
+  "image": "433.webp",
+  "explain": {
+   "why": "Biển 1 tròn xanh có mũi tên thẳng là biển hiệu lệnh, xe chỉ được đi thẳng. Biển 2 vuông là biển chỉ dẫn đường một chiều.",
+   "tip": "Mũi tên trên biển tròn xanh là lệnh phải đi theo; mũi tên lớn trên biển vuông xanh là chỉ dẫn đường một chiều.",
+   "source": "QCVN 41:2024/BGTVT, biển R.301"
+  }
  },
  {
   "id": 434,
@@ -6382,7 +7442,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "434.webp"
+  "image": "434.webp",
+  "explain": {
+   "why": "Biển 2 vuông xanh có mũi tên lớn là biển chỉ dẫn đường một chiều. Biển 1 tròn là hiệu lệnh chỉ được đi thẳng.",
+   "tip": "Mũi tên trên biển tròn xanh là lệnh phải đi theo; mũi tên lớn trên biển vuông xanh là chỉ dẫn đường một chiều.",
+   "source": "QCVN 41:2024/BGTVT, biển I.407"
+  }
  },
  {
   "id": 435,
@@ -6397,7 +7462,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "435.webp"
+  "image": "435.webp",
+  "explain": {
+   "why": "Biển 1 có số 50 bị gạch chéo đen, báo hết đoạn hạn chế tốc độ tối đa. Biển 2 là hết mọi lệnh cấm, biển 3 nền xanh là hết tốc độ tối thiểu.",
+   "tip": "Nền trắng gạch đen là hết lệnh cấm; nền xanh gạch đỏ là hết hiệu lệnh.",
+   "source": "QCVN 41:2024/BGTVT, biển DP.134"
+  }
  },
  {
   "id": 436,
@@ -6412,7 +7482,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "436.webp"
+  "image": "436.webp",
+  "explain": {
+   "why": "Biển tốc độ tối đa hết hiệu lực khi gặp biển hết tốc độ tối đa (biển 1) hoặc biển hết mọi lệnh cấm (biển 2). Biển 3 là hết tốc độ tối thiểu, không liên quan.",
+   "tip": "Biển hết mọi lệnh cấm xóa luôn cả hạn chế tốc độ tối đa.",
+   "source": "QCVN 41:2024/BGTVT, biển DP.134, DP.135"
+  }
  },
  {
   "id": 437,
@@ -6427,7 +7502,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "437.webp"
+  "image": "437.webp",
+  "explain": {
+   "why": "Biển 3 nền xanh có số 60 bị gạch đỏ, báo hết đoạn quy định tốc độ tối thiểu. Biển 1 là hết tốc độ tối đa, biển 2 là hết mọi lệnh cấm.",
+   "tip": "Tốc độ tối thiểu dùng biển nền xanh; tốc độ tối đa dùng biển viền đỏ nền trắng.",
+   "source": "QCVN 41:2024/BGTVT, biển R.307"
+  }
  },
  {
   "id": 438,
@@ -6442,7 +7522,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "438.webp"
+  "image": "438.webp",
+  "explain": {
+   "why": "Biển 3 là hết cấm vượt, biển 2 là hết mọi lệnh cấm nên cũng hết cấm vượt. Biển 1 là hết tốc độ tối đa.",
+   "tip": "Biển hết mọi lệnh cấm xóa luôn cả lệnh cấm vượt.",
+   "source": "QCVN 41:2024/BGTVT, biển DP.133"
+  }
  },
  {
   "id": 439,
@@ -6457,7 +7542,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "439.webp"
+  "image": "439.webp",
+  "explain": {
+   "why": "Biển 2 chỉ có các vạch chéo đen, không kèm hình gì, là biển hết mọi lệnh cấm. Biển 1 là hết tốc độ tối đa, biển 3 là hết tốc độ tối thiểu.",
+   "tip": "Vạch chéo trơn không hình là hết tất cả lệnh cấm.",
+   "source": "QCVN 41:2024/BGTVT, biển DP.135"
+  }
  },
  {
   "id": 440,
@@ -6472,7 +7562,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "440.webp"
+  "image": "440.webp",
+  "explain": {
+   "why": "Biển 3 là hướng đi thẳng hoặc rẽ trái; đặt trước ngã ba, ngã tư thì xe được đi thẳng, rẽ trái và được quay đầu. Biển 1 chỉ cho rẽ trái, biển 2 chỉ cho rẽ trái hoặc phải.",
+   "tip": null,
+   "source": "QCVN 41:2024/BGTVT, biển R.301"
+  }
  },
  {
   "id": 441,
@@ -6487,7 +7582,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "441.webp"
+  "image": "441.webp",
+  "explain": {
+   "why": "Biển 1 chỉ có mũi tên rẽ trái nên xe chỉ được rẽ trái, không được rẽ phải. Biển 2 và biển 3 đều có nhánh rẽ phải.",
+   "tip": "Biển tròn xanh có mũi tên: chỉ được đi đúng các hướng mũi tên vẽ.",
+   "source": "QCVN 41:2024/BGTVT, biển R.301"
+  }
  },
  {
   "id": 442,
@@ -6502,7 +7602,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "442.webp"
+  "image": "442.webp",
+  "explain": {
+   "why": "Biển 1 chỉ cho rẽ trái, biển 2 chỉ cho rẽ trái hoặc rẽ phải, cả hai đều không có mũi tên đi thẳng. Biển 3 có mũi tên đi thẳng.",
+   "tip": "Biển tròn xanh có mũi tên: chỉ được đi đúng các hướng mũi tên vẽ.",
+   "source": "QCVN 41:2024/BGTVT, biển R.301"
+  }
  },
  {
   "id": 443,
@@ -6516,7 +7621,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "443.webp"
+  "image": "443.webp",
+  "explain": {
+   "why": "Biển 1 là chỗ quay xe, biển 2 là khu vực quay xe; cả hai đều chỉ dẫn nơi được quay đầu.",
+   "tip": "Mũi tên vòng ngược lại trên biển vuông xanh là chỗ được quay đầu.",
+   "source": "QCVN 41:2024/BGTVT, biển I.409"
+  }
  },
  {
   "id": 444,
@@ -6531,7 +7641,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "444.webp"
+  "image": "444.webp",
+  "explain": {
+   "why": "Biển 3 nền xanh đậm chữ trắng ghi số hiệu đường (AH112), là biển tên đường dùng cho tuyến đường đối ngoại. Biển 1 và biển 2 là biển cấm đỗ xe trong khu vực.",
+   "tip": null,
+   "source": "QCVN 41:2024/BGTVT, biển I.449"
+  }
  },
  {
   "id": 445,
@@ -6545,7 +7660,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "445.webp"
+  "image": "445.webp",
+  "explain": {
+   "why": "Biển 1 có chữ ZONE, hình cấm đỗ xe kèm khung giờ và bị gạch chéo, báo ra khỏi khu vực cấm đỗ xe theo giờ.",
+   "tip": "Biển ZONE bị gạch chéo là ra khỏi khu vực, hết lệnh trong khu vực đó.",
+   "source": "QCVN 41:2024/BGTVT, biển R.E,10b"
+  }
  },
  {
   "id": 446,
@@ -6560,7 +7680,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "446.webp"
+  "image": "446.webp",
+  "explain": {
+   "why": "Biển 3 có chữ ZONE và số 50 trong vòng đỏ, báo cả khu vực phía sau hạn chế tốc độ tối đa 50 km/h.",
+   "tip": "Chữ ZONE trên biển nghĩa là lệnh áp dụng cho cả khu vực.",
+   "source": "QCVN 41:2024/BGTVT, biển R.E,9d"
+  }
  },
  {
   "id": 447,
@@ -6574,7 +7699,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "447.webp"
+  "image": "447.webp",
+  "explain": {
+   "why": "Biển 2 vẽ làn riêng có hình ô tô khách bên cạnh làn thường, báo đường phía trước có làn dành cho ô tô khách. Biển 3 là rẽ ra đường có làn ô tô khách.",
+   "tip": null,
+   "source": "QCVN 41:2024/BGTVT, biển I.413a"
+  }
  },
  {
   "id": 448,
@@ -6588,7 +7718,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "448.webp"
+  "image": "448.webp",
+  "explain": {
+   "why": "Biển 3 vẽ hướng rẽ sang đường có làn ô tô khách, báo rẽ ra đường có làn dành cho ô tô khách. Biển 2 là đường phía trước có làn đó.",
+   "tip": null,
+   "source": "QCVN 41:2024/BGTVT, biển I.413(b,c)"
+  }
  },
  {
   "id": 449,
@@ -6602,7 +7737,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "449.webp"
+  "image": "449.webp",
+  "explain": {
+   "why": "Biển 1 và biển 2 vẽ nhánh rẽ bị chặn đỏ, đặt trên đường chính để báo lối rẽ vào đường cụt. Biển 3 báo chính con đường phía trước là đường cụt.",
+   "tip": "Vạch đỏ chặn ở nhánh bên là lối rẽ vào đường cụt; chặn ngay phía trước là đường cụt trước mặt.",
+   "source": "QCVN 41:2024/BGTVT, biển I.405"
+  }
  },
  {
   "id": 450,
@@ -6617,7 +7757,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "450.webp"
+  "image": "450.webp",
+  "explain": {
+   "why": "Biển 1 vẽ người đi lên bậc thang, chỉ dẫn cầu vượt cho người đi bộ. Biển 2 vẽ người đi xuống, là hầm chui.",
+   "tip": "Đi lên bậc là cầu vượt, đi xuống bậc là hầm chui.",
+   "source": "QCVN 41:2024/BGTVT, biển I.424(a,b)"
+  }
  },
  {
   "id": 451,
@@ -6632,7 +7777,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "451.webp"
+  "image": "451.webp",
+  "explain": {
+   "why": "Biển 2 vẽ người đi xuống bậc thang, chỉ dẫn hầm chui qua đường cho người đi bộ. Biển 1 đi lên là cầu vượt.",
+   "tip": "Đi lên bậc là cầu vượt, đi xuống bậc là hầm chui.",
+   "source": "QCVN 41:2024/BGTVT, biển I.424(c,d)"
+  }
  },
  {
   "id": 452,
@@ -6646,7 +7796,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "452.webp"
+  "image": "452.webp",
+  "explain": {
+   "why": "Biển 2 vuông xanh vẽ người ngồi xe lăn, chỉ dẫn nơi đỗ xe dành cho người khuyết tật. Biển 1 và biển 3 là biển tròn hiệu lệnh đường dành cho xe thô sơ và người đi bộ.",
+   "tip": "Hình xe lăn là chỗ dành cho người khuyết tật.",
+   "source": "QCVN 41:2024/BGTVT, biển I.446"
+  }
  },
  {
   "id": 453,
@@ -6660,7 +7815,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "453.webp"
+  "image": "453.webp",
+  "explain": {
+   "why": "Biển chữ P vẽ xe có một bên bánh trên bậc hè là biển nơi đỗ xe một phần trên hè phố: xe đỗ sao cho các bánh phía ghế phụ nằm trên hè, đáp án gọi là đỗ từ 1/2 thân xe trở lên trên hè phố.",
+   "tip": "Hình xe nửa trên hè là đỗ một phần trên hè phố.",
+   "source": "QCVN 41:2024/BGTVT, biển I.408a"
+  }
  },
  {
   "id": 454,
@@ -6674,7 +7834,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "454.webp"
+  "image": "454.webp",
+  "explain": {
+   "why": "Biển chỉ dẫn trạm cảnh sát giao thông. Đi qua khu vực này phải giảm tốc độ đến mức an toàn và không được vượt; biển không bắt mọi xe phải dừng.",
+   "tip": "Gặp trạm cảnh sát giao thông: chậm lại, không vượt.",
+   "source": "QCVN 41:2024/BGTVT, biển I.436"
+  }
  },
  {
   "id": 455,
@@ -6687,7 +7852,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "455.webp"
+  "image": "455.webp",
+  "explain": {
+   "why": "Biển tròn xanh có ba mũi tên nối vòng là biển hiệu lệnh nơi giao nhau chạy theo vòng xuyến. Xe muốn chuyển hướng bắt buộc phải chạy vòng quanh đảo an toàn theo hướng mũi tên.",
+   "tip": "Biển tròn xanh là lệnh, gặp là phải làm theo.",
+   "source": "QCVN 41:2024/BGTVT, biển R.303"
+  }
  },
  {
   "id": 456,
@@ -6701,7 +7871,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "456.webp"
+  "image": "456.webp",
+  "explain": {
+   "why": "Biển 2 ghi chữ \"Địa phận\" kèm tên tỉnh và lý trình, chỉ dẫn ranh giới hành chính. Biển 1 chỉ hướng đường, biển 3 chỉ dẫn tên một địa danh.",
+   "tip": "Chữ \"Địa phận\" là biển địa giới hành chính.",
+   "source": "QCVN 41:2024/BGTVT, biển I.419a"
+  }
  },
  {
   "id": 457,
@@ -6716,7 +7891,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "457.webp"
+  "image": "457.webp",
+  "explain": {
+   "why": "Biển 1 và biển 3 là biển chỉ dẫn nền xanh vẽ sơ đồ các nhánh lên xuống cầu vượt nối các tuyến đường, gọi là cầu vượt liên thông. Biển 2 tròn là biển hiệu lệnh tuyến đường cầu vượt cắt qua.",
+   "tip": "Biển chữ nhật có sơ đồ nhánh và tên đường là cầu vượt liên thông.",
+   "source": "QCVN 41:2024/BGTVT, biển I.447"
+  }
  },
  {
   "id": 458,
@@ -6730,7 +7910,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "458.webp"
+  "image": "458.webp",
+  "explain": {
+   "why": "Biển 1 là biển chữ nhật vẽ sơ đồ nhánh lên xuống cầu vượt nối giữa các tuyến đường, nên là biển cầu vượt liên thông. Nó không phải biển hiệu lệnh hướng đi.",
+   "tip": "Biển chữ nhật có sơ đồ nhánh và tên đường là cầu vượt liên thông.",
+   "source": "QCVN 41:2024/BGTVT, biển I.447"
+  }
  },
  {
   "id": 459,
@@ -6744,7 +7929,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "459.webp"
+  "image": "459.webp",
+  "explain": {
+   "why": "Biển 1 và biển 2 là biển tròn xanh vẽ hướng đi thẳng và nhánh rẽ qua cầu vượt, báo tuyến đường cầu vượt cắt qua. Biển 3 tam giác là biển cảnh báo cầu vồng.",
+   "tip": "Biển tròn xanh có nhánh vòng qua cầu là tuyến đường cầu vượt cắt qua.",
+   "source": "QCVN 41:2024/BGTVT, biển R.308"
+  }
  },
  {
   "id": 460,
@@ -6759,7 +7949,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "460.webp"
+  "image": "460.webp",
+  "explain": {
+   "why": "Biển vẽ làn rẽ ra kết thúc bằng ô đỏ trắng và ghi 300 m, chỉ dẫn khoảng cách tới làn cứu nạn (làn thoát xe khẩn cấp).",
+   "tip": "Làn rẽ ra có ô ca rô đỏ trắng ở cuối là làn cứu nạn.",
+   "source": "QCVN 41:2024/BGTVT, biển I.448"
+  }
  },
  {
   "id": 461,
@@ -6772,7 +7967,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "461.webp"
+  "image": "461.webp",
+  "explain": {
+   "why": "Biển làn đường dành riêng cho từng loại xe vẫn cho phép xe chuyển làn khi đến gần nơi giao nhau để đi đúng hành trình, miễn là chuyển làn đúng quy định.",
+   "tip": null,
+   "source": "QCVN 41:2024/BGTVT, biển R.412"
+  }
  },
  {
   "id": 462,
@@ -6785,7 +7985,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "462.webp"
+  "image": "462.webp",
+  "explain": {
+   "why": "Biển vẽ xe ô tô nhìn từ phía trước là đường dành cho xe ô tô, áp dụng cho mọi loại ô tô nên xe tải và xe khách được đi vào.",
+   "tip": "Ô tô nhìn thẳng là mọi loại ô tô; ô tô con nhìn ngang là chỉ xe con.",
+   "source": "QCVN 41:2024/BGTVT, biển R.403a"
+  }
  },
  {
   "id": 463,
@@ -6798,7 +8003,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "463.webp"
+  "image": "463.webp",
+  "explain": {
+   "why": "Biển vẽ xe con nhìn ngang là đường dành cho xe ô tô con, các loại xe khác như xe tải, xe khách không được đi vào.",
+   "tip": "Ô tô nhìn thẳng là mọi loại ô tô; ô tô con nhìn ngang là chỉ xe con.",
+   "source": "QCVN 41:2024/BGTVT, biển R.403d"
+  }
  },
  {
   "id": 464,
@@ -6812,7 +8022,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "464.webp"
+  "image": "464.webp",
+  "explain": {
+   "why": "Biển 2 nền xanh lá ghi tên đường cao tốc, hình cao tốc bị gạch và chữ \"Kết thúc\", báo hết đường cao tốc. Biển 1 là hết đường ưu tiên, biển 3 là hết đường dành cho xe ô tô.",
+   "tip": "Biển nền xanh lá là biển của đường cao tốc.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.453"
+  }
  },
  {
   "id": 465,
@@ -6826,7 +8041,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "465.webp"
+  "image": "465.webp",
+  "explain": {
+   "why": "Biển vẽ làn nhánh nhập vào đường chính, ghi \"Nhập làn\" và 250 m, chỉ dẫn vị trí nhập làn xe ở phía trước cách 250 m.",
+   "tip": "Số mét ghi dưới biển là khoảng cách tới chỗ được báo.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.467"
+  }
  },
  {
   "id": 466,
@@ -6840,7 +8060,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "466.webp"
+  "image": "466.webp",
+  "explain": {
+   "why": "Cả hai biển đều chỉ dẫn nhập làn: biển 1 đặt tại vị trí nhập làn, biển 2 có thêm khoảng cách báo trước 250 m.",
+   "tip": "Số mét ghi dưới biển là khoảng cách tới chỗ được báo.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.467"
+  }
  },
  {
   "id": 467,
@@ -6855,7 +8080,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "467.webp"
+  "image": "467.webp",
+  "explain": {
+   "why": "Biển chỉ dẫn bắt đầu đường cao tốc ghi tên và ký hiệu tuyến cao tốc, kèm tốc độ tối đa (100) và tốc độ tối thiểu (60). Vì vậy cả ý 1 và ý 3 đều đúng.",
+   "tip": null,
+   "source": "QCVN 41:2024/BGTVT, biển IE.452"
+  }
  },
  {
   "id": 468,
@@ -6869,7 +8099,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "468.webp"
+  "image": "468.webp",
+  "explain": {
+   "why": "Biển chỉ dẫn trạm dừng nghỉ trên cao tốc có ba dịch vụ chính là xăng dầu, ăn uống, nơi cung cấp thông tin (chữ i), thêm dịch vụ thứ tư là sửa chữa xe (cờ lê).",
+   "tip": "Chữ i là thông tin; cờ lê là sửa chữa.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.456"
+  }
  },
  {
   "id": 469,
@@ -6883,7 +8118,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "469.webp"
+  "image": "469.webp",
+  "explain": {
+   "why": "Biển ghi \"Trạm KTTT\" và 750 m, chỉ dẫn khoảng cách tới công trình kiểm tra tải trọng xe còn 750 m. Biển không vẽ mũi tên rẽ nên không phải biển chỉ hướng rẽ.",
+   "tip": "Số mét ghi dưới biển là khoảng cách tới chỗ được báo.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.463"
+  }
  },
  {
   "id": 470,
@@ -6897,7 +8137,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "470.webp"
+  "image": "470.webp",
+  "explain": {
+   "why": "Biển chỉ dẫn chướng ngại vật trên cao tốc (IE.468) có ba kiểu: đi bên trái, đi cả hai bên, đi bên phải. Biển 1 có các vạch chéo dốc xuống về phía bên trái, chỉ dẫn đi theo hướng bên trái.",
+   "tip": "Vạch chéo dốc xuống về phía nào thì đi về phía đó; vạch hình chữ V ở giữa là đi được cả hai bên.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.468"
+  }
  },
  {
   "id": 471,
@@ -6911,7 +8156,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "471.webp"
+  "image": "471.webp",
+  "explain": {
+   "why": "Biển chỉ dẫn chướng ngại vật trên cao tốc (IE.468) có ba kiểu: đi bên trái, đi cả hai bên, đi bên phải. Biển 3 có các vạch chéo dốc xuống về phía bên phải, chỉ dẫn đi theo hướng bên phải.",
+   "tip": "Vạch chéo dốc xuống về phía nào thì đi về phía đó; vạch hình chữ V ở giữa là đi được cả hai bên.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.468"
+  }
  },
  {
   "id": 472,
@@ -6925,7 +8175,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "472.webp"
+  "image": "472.webp",
+  "explain": {
+   "why": "Biển 2 có các vạch chéo xếp hình chữ V đối xứng, chỉ dẫn được đi cả hai bên chướng ngại vật. Biển 1 và biển 3 chỉ cho đi một bên.",
+   "tip": "Vạch chéo hình chữ V ở giữa là đi được cả hai bên.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.468"
+  }
  },
  {
   "id": 473,
@@ -6940,7 +8195,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "473.webp"
+  "image": "473.webp",
+  "explain": {
+   "why": "Biển 1 và biển 3 có một mũi chữ V lớn chỉ sang một bên, là biển chỉ dẫn hướng rẽ đặt ở lưng đường cong nguy hiểm. Biển 2 là biển chỉ dẫn chướng ngại vật, đi được cả hai bên.",
+   "tip": "Mũi chữ V lớn chỉ sang bên nào thì đường cong rẽ về bên đó.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.469"
+  }
  },
  {
   "id": 474,
@@ -6953,7 +8213,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "474.webp"
+  "image": "474.webp",
+  "explain": {
+   "why": "Biển 2 có các vạch chéo xếp hình chữ V đối xứng, chỉ dẫn được đi cả hai bên chướng ngại vật. Biển 1 là biển chỉ hướng rẽ ở đường cong.",
+   "tip": "Vạch chéo hình chữ V ở giữa là đi được cả hai bên.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.468"
+  }
  },
  {
   "id": 475,
@@ -6966,7 +8231,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "475.webp"
+  "image": "475.webp",
+  "explain": {
+   "why": "Biển nền vàng có một mũi chữ V lớn màu đen là biển chỉ dẫn hướng rẽ, nhắc người lái chuẩn bị đổi hướng khi sắp vào đường cong gấp.",
+   "tip": "Mũi chữ V lớn chỉ sang bên nào thì đường cong rẽ về bên đó.",
+   "source": "QCVN 41:2024/BGTVT, biển IE.469"
+  }
  },
  {
   "id": 476,
@@ -6981,7 +8251,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "476.webp"
+  "image": "476.webp",
+  "explain": {
+   "why": "Vạch 3 có mũi tên đi thẳng kèm một nhánh rẽ phải nên xe được đi thẳng và rẽ phải. Vạch 1 chỉ có hướng rẽ phải, vạch 2 là đi thẳng và rẽ trái.",
+   "tip": "Mũi tên trên mặt đường có nhánh nào thì được đi hướng đó.",
+   "source": null
+  }
  },
  {
   "id": 477,
@@ -6996,7 +8271,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "477.webp"
+  "image": "477.webp",
+  "explain": {
+   "why": "Vạch trắng dùng để chia các làn xe chạy cùng chiều: vạch 1 nét đứt được chuyển làn, vạch 2 nét liền không được chuyển làn. Vạch 3 màu vàng là vạch chia hai chiều ngược nhau.",
+   "tip": "Vạch trắng chia làn cùng chiều; vạch vàng chia hai chiều ngược nhau.",
+   "source": null
+  }
  },
  {
   "id": 478,
@@ -7011,7 +8291,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "478.webp"
+  "image": "478.webp",
+  "explain": {
+   "why": "Vạch 2 là vạch vàng liền đơn, là vạch tim đường chia hai chiều xe chạy, xe không được lấn làn, không được đè lên vạch. Vạch 1 và vạch 3 màu trắng là vạch chia làn cùng chiều.",
+   "tip": "Vạch trắng chia làn cùng chiều; vạch vàng chia hai chiều. Nét liền thì không được đè.",
+   "source": null
+  }
  },
  {
   "id": 479,
@@ -7026,7 +8311,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "479.webp"
+  "image": "479.webp",
+  "explain": {
+   "why": "Vạch 1 (vàng nét đứt) và vạch 3 (vàng nét liền) đều là vạch tim đường chia hai chiều xe chạy. Vạch 2 màu trắng là vạch chia làn cùng chiều.",
+   "tip": "Vạch trắng chia làn cùng chiều; vạch vàng chia hai chiều ngược nhau.",
+   "source": null
+  }
  },
  {
   "id": 480,
@@ -7039,7 +8329,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "480.webp"
+  "image": "480.webp",
+  "explain": {
+   "why": "Các vạch trong hình đều màu vàng (đứt, liền, đôi), là nhóm vạch tim đường dùng để phân chia hai chiều xe chạy ngược chiều nhau.",
+   "tip": "Vạch trắng chia làn cùng chiều; vạch vàng chia hai chiều ngược nhau.",
+   "source": null
+  }
  },
  {
   "id": 481,
@@ -7052,7 +8347,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "481.webp"
+  "image": "481.webp",
+  "explain": {
+   "why": "Hai vạch trong hình đều màu trắng (nét đứt và nét liền), là vạch phân chia các làn xe chạy cùng chiều nhau.",
+   "tip": "Vạch trắng chia làn cùng chiều; vạch vàng chia hai chiều ngược nhau.",
+   "source": null
+  }
  },
  {
   "id": 482,
@@ -7067,7 +8367,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "482.webp"
+  "image": "482.webp",
+  "explain": {
+   "why": "Vạch 1 (vàng nét đứt) và vạch 3 (trắng nét đứt) là vạch đứt nên xe được cắt qua, đè vạch khi cần. Vạch 2 là vạch liền, không được đè.",
+   "tip": "Nét đứt được đè qua, nét liền thì không.",
+   "source": null
+  }
  },
  {
   "id": 483,
@@ -7081,7 +8386,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "483.webp"
+  "image": "483.webp",
+  "explain": {
+   "why": "Các cụm vạch hình chữ V lặp lại cách đều nhau trên làn đường là vạch xác định khoảng cách, giúp người lái ước lượng và giữ khoảng cách an toàn với xe phía trước.",
+   "tip": "Các cụm chữ V lặp lại đều nhau trên làn là để canh khoảng cách với xe trước.",
+   "source": null
+  }
  },
  {
   "id": 484,
@@ -7095,7 +8405,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "484.webp"
+  "image": "484.webp",
+  "explain": {
+   "why": "Vạch hình thoi trắng vẽ trên làn đường trước vạch đi bộ là vạch báo sắp đến chỗ có vạch đi bộ qua đường, nhắc người lái chuẩn bị nhường đường cho người đi bộ.",
+   "tip": "Gặp hình thoi trắng trên đường: chuẩn bị nhường người đi bộ.",
+   "source": null
+  }
  },
  {
   "id": 485,
@@ -7109,7 +8424,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "485.webp"
+  "image": "485.webp",
+  "explain": {
+   "why": "Vạch vàng hình gãy khúc chữ M sát mép đường là vạch quy định vị trí dừng của xe buýt, xe vận tải hành khách công cộng; xe khác không được dừng đỗ ở đây.",
+   "tip": "Vạch vàng răng cưa sát lề là chỗ dừng của xe buýt.",
+   "source": null
+  }
  },
  {
   "id": 486,
