@@ -3272,7 +3272,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Rèn luyện đạo đức nghề nghiệp giúp người lái được khách hàng, đồng nghiệp, doanh nghiệp tin cậy và kinh doanh hiệu quả. Không có quy định nào “cộng điểm” vào giấy phép lái xe vì đạo đức tốt.",
+   "tip": "Đạo đức tốt mang lại uy tín, không mang lại điểm cộng.",
+   "source": null
+  }
  },
  {
   "id": 182,
@@ -3286,7 +3291,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người có văn hóa giao thông luôn tuân thủ pháp luật, biết nhường nhịn và giúp đỡ người khác. Vượt đèn đỏ, bấm còi nháy đèn liên tục hay không nhường đường đều là hành vi xấu.",
+   "tip": "Văn hóa giao thông = đúng luật + biết nhường.",
+   "source": null
+  }
  },
  {
   "id": 183,
@@ -3299,7 +3309,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Rèn luyện đạo đức nghề nghiệp gồm cả việc giữ gìn xe, tiết kiệm, sống lành mạnh lẫn việc chấp hành pháp luật, có trách nhiệm với khách và đồng nghiệp. Hai ý bổ sung cho nhau nên chọn cả hai.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 184,
@@ -3312,7 +3327,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe khách cần lịch sự, giúp đỡ hành khách yếu thế, đồng thời tu dưỡng bản thân, tôn trọng người khác và bảo vệ môi trường. Cả hai ý đều là phẩm chất cần có.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 185,
@@ -3325,7 +3345,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Văn hóa giao thông gồm hai mặt: hiểu và chấp hành nghiêm pháp luật, có trách nhiệm với cộng đồng; và cư xử tôn trọng, nhường nhịn, giúp đỡ nhau trên đường.",
+   "tip": "Văn hóa giao thông = hiểu luật + cư xử đẹp.",
+   "source": null
+  }
  },
  {
   "id": 186,
@@ -3338,7 +3363,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đi chậm qua vũng nước để nước không bắn lên người đi xe mô tô bên cạnh. Chạy nhanh làm nước tạt vào người khác, còn lấn sang làn mô tô là đi sai làn.",
+   "tip": "Qua vũng nước gần người khác: đi chậm để khỏi té nước.",
+   "source": null
+  }
  },
  {
   "id": 187,
@@ -3350,7 +3380,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đi sai làn, phóng nhanh, vượt ẩu, vượt đèn đỏ, đi vào đường cấm vừa là thiếu văn hóa vừa vi phạm quy tắc giao thông mà luật bắt buộc phải chấp hành.",
+   "tip": "Những hành vi này không chỉ xấu mà còn phạm luật.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 188,
@@ -3362,7 +3397,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Máu phun thành tia, phun mạnh theo nhịp mạch đập là dấu hiệu chảy máu động mạch. Theo bộ đề, trường hợp này phải cầm máu không trực tiếp: ấn chặn động mạch ở phía trên vết thương (phía gần tim), đồng thời gọi 115 để đưa nạn nhân đi cấp cứu ngay.",
+   "tip": "Máu phun theo nhịp mạch: chặn động mạch.",
+   "source": null
+  }
  },
  {
   "id": 189,
@@ -3374,7 +3414,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người có văn hóa giao thông hiểu và chấp hành nghiêm luật, có trách nhiệm với cộng đồng, tôn trọng và nhường nhịn người khác. Vượt quá tốc độ, đi sai làn là vi phạm.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 190,
@@ -3386,7 +3431,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái có văn hóa chấp hành hiệu lệnh, tốc độ, đèn, biển báo, vạch kẻ đường và nhường đường cho người đi bộ, người già, trẻ em, người khuyết tật. Chọn làn ít xe hay chỉ đội mũ khi có biển là sai.",
+   "tip": "Chấp hành mọi báo hiệu, nhường người yếu thế.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 191,
@@ -3399,7 +3449,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người đi mô tô phải đi bên phải theo chiều đi, đúng phần đường, làn đường, và luôn đội mũ bảo hiểm đạt chuẩn, cài quai đúng cách. Mũ bảo hiểm là bắt buộc ở mọi nơi, không chỉ nơi có biển.",
+   "tip": "Lên xe máy là đội mũ, cài quai, ở đâu cũng vậy.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1; Điều 33 khoản 2"
+  }
  },
  {
   "id": 192,
@@ -3412,7 +3467,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái có văn hóa đi bên phải, đúng làn, dừng đỗ đúng nơi quy định và không lái xe khi đã uống rượu, bia. Luật cấm lái xe khi có nồng độ cồn, dù uống ít.",
+   "tip": "Đã uống rượu, bia thì không lái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2"
+  }
  },
  {
   "id": 193,
@@ -3426,7 +3486,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Chỉ bấm còi khi thật cần, không bấm liên tục hay kéo dài và dùng còi đúng âm lượng quy định. Còi vẫn cần khi có nguy hiểm, nên “không cần dùng còi” cũng sai.",
+   "tip": "Còi để cảnh báo, không để thúc giục.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 21 khoản 2"
+  }
  },
  {
   "id": 194,
@@ -3440,7 +3505,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người gây tai nạn và người liên quan phải dừng ngay, cảnh báo, giữ hiện trường, cứu giúp và báo tin; ở lại hiện trường đến khi Công an tới (trừ khi đi cấp cứu hoặc bị đe dọa); và cung cấp thông tin cho cơ quan có thẩm quyền. Cả ba ý đều đúng.",
+   "tip": "Gây tai nạn: dừng, cứu, báo tin, ở lại, khai đúng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 80 khoản 1"
+  }
  },
  {
   "id": 195,
@@ -3452,7 +3522,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người có mặt tại nơi xảy ra tai nạn phải giúp đỡ người bị nạn, báo tin cho Công an, cơ sở y tế hoặc Ủy ban nhân dân, bảo vệ hiện trường và tài sản, cung cấp thông tin khi được yêu cầu. Chụp ảnh rồi bỏ đi là sai.",
+   "tip": "Gặp tai nạn: giúp người trước, không quay phim rồi bỏ đi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 80 khoản 2"
+  }
  },
  {
   "id": 196,
@@ -3464,7 +3539,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Nạn nhân ngừng thở thì phải đặt nằm ngửa và khai thông đường thở trước, rồi mới hô hấp nhân tạo. Thổi ngạt khi đường thở còn tắc sẽ không có tác dụng.",
+   "tip": "Thông đường thở trước, thổi ngạt sau.",
+   "source": null
+  }
  },
  {
   "id": 197,
@@ -3515,7 +3595,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Gặp tai nạn, người lái nên dừng xe, giúp đỡ nạn nhân và báo cho cơ quan chức năng. Đây là trách nhiệm của người có mặt tại hiện trường, không phân biệt người thân hay người lạ.",
+   "tip": "Gặp tai nạn thì dừng lại giúp.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 80 khoản 2"
+  }
  },
  {
   "id": 200,
@@ -3528,7 +3613,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi ùn tắc, người có văn hóa kiên nhẫn làm theo hướng dẫn hoặc đèn tín hiệu, đi đúng phần đường bên phải và nhường xe ngược chiều. Lấn làn ngược chiều hay leo vỉa hè chỉ làm tắc thêm và vi phạm luật.",
+   "tip": "Tắc đường: kiên nhẫn, giữ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 201,
@@ -3540,7 +3630,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Bấm còi liên tục, leo vỉa hè, chen mọi khoảng trống, lấn trái để vượt là những hành vi thiếu văn hóa khi ùn tắc. Ý còn lại là cách xử sự đúng.",
+   "tip": "Câu hỏi tìm hành vi xấu, đừng chọn hành vi tốt.",
+   "source": null
+  }
  },
  {
   "id": 202,
@@ -3554,7 +3649,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phòng cháy cho xe gồm cả ba việc: không lắp thêm thiết bị điện sai thiết kế và bảo dưỡng đúng hạn; tắt khóa điện, để xa nguồn lửa, mua nhiên liệu rõ nguồn gốc; không để chất dễ cháy trên xe và sạc xe điện an toàn.",
+   "tip": "Phòng cháy xe: đúng thiết kế, đúng nhiên liệu, không chở chất dễ cháy.",
+   "source": null
+  }
  },
  {
   "id": 203,
@@ -3567,7 +3667,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi xe cháy mà còn dập được: tắt khóa điện, hô hoán, gọi 114. Nếu nhiên liệu chưa trào ra (lửa chưa cháy dữ dội) có thể dùng nước hoặc bất cứ thứ gì có được; nếu nhiên liệu đã trào ra thì phải dùng bình chữa cháy, cát, chăn, bao tải hay vải nhúng nước, vì tạt nước vào xăng dầu đang cháy làm lửa lan rộng. Cả hai ý đều đúng.",
+   "tip": "Số cứu hỏa là 114.",
+   "source": null
+  }
  },
  {
   "id": 204,
@@ -3581,7 +3686,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Việc đầu tiên là bình tĩnh đưa xe sát vào lề, tránh xa đám đông và chất dễ cháy, tắt khóa điện rồi mới chữa cháy. Hô hoán, gọi lực lượng chức năng là bước sau, còn ý 3 sai: nhiên liệu đã trào ra thì không dùng nước mà dùng bình chữa cháy, cát, chăn ướt.",
+   "tip": "Thấy khói: tấp vào lề, tắt máy trước đã.",
+   "source": null
+  }
  },
  {
   "id": 205,
@@ -3595,7 +3705,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Sơ cứu bỏng gồm gọi 115 và giữ an toàn cho mình; tách nạn nhân khỏi nguồn nhiệt, làm mát vùng bỏng bằng nước sạch không quá lạnh; cho uống bù nước nếu còn tỉnh, giữ ấm rồi đưa đi viện. Cả ba ý đều đúng.",
+   "tip": "Số cấp cứu y tế là 115.",
+   "source": null
+  }
  },
  {
   "id": 206,
@@ -3610,8 +3725,8 @@
   "critical": true,
   "image": null,
   "explain": {
-   "why": "Giữ tay ga thì động cơ còn ghì xe lại. Dùng cả hai phanh để xe chậm đều, không trượt. Tắt máy là mất lực ghì đó.",
-   "tip": null,
+   "why": "Xe tay ga không có số để ghìm xe, nên phải giảm tốc bằng cả phanh trước và phanh sau cho xe chậm đều, không trượt bánh. Giữ máy nổ, tay ga ở mức phù hợp để vẫn chủ động được tốc độ; tắt máy hay tắt khóa điện khi đang xuống dốc là mất chủ động, dễ nguy hiểm.",
+   "tip": "Xuống dốc bằng xe tay ga: không tắt máy, dùng cả hai phanh.",
    "source": null
   }
  },
@@ -3625,7 +3740,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe số tự động phải đạp hết phanh chân rồi mới vào số và nhả phanh đỗ, kiểm tra đúng số rồi mới cho xe lăn bánh. Đạp ga khi vào số làm xe lao đi đột ngột.",
+   "tip": "Số tự động: đạp phanh khi vào số, không đạp ga.",
+   "source": null
+  }
  },
  {
   "id": 208,
@@ -3638,7 +3758,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Muốn nhả phanh tay, bóp khóa hãm rồi đẩy cần về phía trước hết hành trình. Nếu khóa hãm kẹt, kéo nhẹ cần về phía sau đồng thời bóp khóa hãm để gỡ kẹt.",
+   "tip": "Nhả phanh tay: bóp khóa rồi đẩy về trước.",
+   "source": null
+  }
  },
  {
   "id": 209,
@@ -3650,7 +3775,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đúng trình tự là: kiểm tra xung quanh, đạp hết côn, vào số 1, nhả phanh tay, báo còi đèn, tăng ga, rồi nhả côn từ từ đến nửa hành trình, giữ khoảng 3 giây, sau đó vừa tăng ga vừa nhả hết côn. Phải đạp hết côn trước khi vào số.",
+   "tip": "Đạp hết côn rồi mới vào số.",
+   "source": null
+  }
  },
  {
   "id": 210,
@@ -3662,7 +3792,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Quay đầu phải chọn nơi được phép, quan sát địa hình, đi chậm và báo tín hiệu liên tục. Ở chỗ nguy hiểm thì đưa đầu xe về phía nguy hiểm, đuôi xe về phía an toàn để người lái nhìn thấy chỗ nguy hiểm.",
+   "tip": "Quay đầu chậm, đầu xe hướng về phía nguy hiểm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 211,
@@ -3675,7 +3810,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ghế phải chỉnh để đạp phanh và ga dễ dàng, lưng thẳng, tay trái nắm vô lăng ở vị trí 9 đến 10 giờ, tay phải ở 2 đến 4 giờ. Ngồi sát, ngả nhiều hay nắm tùy ý đều khó điều khiển xe.",
+   "tip": "Hai tay như kim đồng hồ chỉ 9 giờ 15.",
+   "source": null
+  }
  },
  {
   "id": 212,
@@ -3687,7 +3827,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Lên dốc cao phải về số thấp từ chân dốc để xe đủ lực, gần đỉnh dốc đi chậm, sát bên phải và báo còi, đèn vì không nhìn thấy xe ngược chiều. Tăng số, tăng ga ở đỉnh dốc rất nguy hiểm.",
+   "tip": "Lên dốc: số thấp từ chân dốc, đến đỉnh thì chậm.",
+   "source": null
+  }
  },
  {
   "id": 213,
@@ -3700,7 +3845,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xuống dốc dài phải về số thấp để động cơ ghì xe, kết hợp phanh chân để giữ tốc độ. Số cao hay số không (0) làm mất lực ghì, xe lao nhanh và phanh dễ quá nóng.",
+   "tip": "Xuống dốc dài: số thấp, không về số 0.",
+   "source": null
+  }
  },
  {
   "id": 214,
@@ -3713,7 +3863,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dừng xe khi xuống dốc: xi nhan phải, đưa xe sát lề phải, phanh sớm và mạnh hơn trên đường bằng, về số 1, nửa côn cho xe đến chỗ dừng; dừng hẳn rồi mới về số không, giữ phanh chân và kéo phanh đỗ.",
+   "tip": "Xuống dốc muốn dừng: phanh sớm, chỉ về số không khi xe đã đứng yên.",
+   "source": null
+  }
  },
  {
   "id": 215,
@@ -3743,7 +3898,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Rẽ phải: báo xi nhan phải từ xa, giảm tốc độ, quan sát phía trước, sau, bên phải rồi rẽ từ từ. Chuyển sang làn trái hay tăng tốc khi rẽ đều sai.",
+   "tip": "Rẽ là phải giảm tốc, không tăng tốc.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 217,
@@ -3755,7 +3915,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Rẽ trái: báo xi nhan trái từ xa, giảm tốc độ, quan sát xung quanh nhất là bên trái, chuyển sang làn bên trái rồi rẽ từ từ. Tăng tốc hay đánh sang phải để mở rộng vòng cua là sai.",
+   "tip": "Rẽ hướng nào thì chuyển dần về làn phía đó.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 218,
@@ -3768,7 +3933,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Qua rãnh lớn phải vào số 1, cho bánh trước xuống rãnh từ từ, tăng ga cho bánh trước lên khỏi rãnh, rồi lại để bánh sau xuống từ từ và tăng dần ga cho xe lên. Tăng số, tăng tốc khi bánh sau chưa qua rãnh gây xóc mạnh, hỏng xe.",
+   "tip": "Qua rãnh: từng cặp bánh một, chậm và số 1.",
+   "source": null
+  }
  },
  {
   "id": 219,
@@ -3781,7 +3951,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Có chuông báo hoặc thanh chắn đã hạ thì phải dừng trước vạch dừng, kéo phanh tay nếu dốc hoặc chờ lâu. Không có chuông, chắn thì quan sát, đủ an toàn mới về số thấp, giữ ga và không đổi số khi qua đường ray để khỏi chết máy.",
+   "tip": "Qua đường sắt: không đổi số giữa đường ray.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 1"
+  }
  },
  {
   "id": 220,
@@ -3795,7 +3970,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe tự đổ phải đi chậm ở đường xấu, giảm tốc ở đường vòng, không lái hay phanh gấp; đổ hàng ở nền cứng, phẳng, dừng hẳn, kéo phanh đỗ rồi mới nâng thùng, đổ xong hạ thùng xuống. Thùng xe luôn phải hạ hết khi chạy, kể cả trên quốc lộ, nên ý 2 sai.",
+   "tip": "Xe ben chỉ nâng thùng khi đã dừng hẳn.",
+   "source": null
+  }
  },
  {
   "id": 221,
@@ -3807,7 +3987,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi tăng số, mắt luôn nhìn đường, không nhìn xuống buồng lái; tăng lần lượt từ thấp lên cao, phối hợp các thao tác nhịp nhàng, chính xác.",
+   "tip": "Sang số không nhìn tay số.",
+   "source": null
+  }
  },
  {
   "id": 222,
@@ -3819,7 +4004,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi giảm số, không nhìn xuống buồng lái, giảm lần lượt từ cao xuống thấp, phối hợp nhịp nhàng và vù ga phù hợp với tốc độ để xe không bị giật.",
+   "tip": "Giảm số: vù ga cho khớp tốc độ, mắt vẫn nhìn đường.",
+   "source": null
+  }
  },
  {
   "id": 223,
@@ -3832,7 +4022,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Giảm tốc khi xuống dốc dài phải về số thấp, nhả ga và phanh chân vừa phải, để động cơ cùng ghì xe. Đạp hết côn hay lên số cao làm mất lực ghì, phanh nhanh nóng và mất tác dụng.",
+   "tip": "Xuống dốc: số thấp giúp phanh.",
+   "source": null
+  }
  },
  {
   "id": 224,
@@ -3845,7 +4040,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Qua đường ngập phải ước lượng độ sâu trước, về số thấp, giữ đều ga và vững tay lái. Lên số cao, tăng giảm ga liên tục hay đạp hết côn dễ làm nước vào ống xả, chết máy.",
+   "tip": "Qua chỗ ngập: số thấp, ga đều, không dừng giữa chừng.",
+   "source": null
+  }
  },
  {
   "id": 225,
@@ -3858,7 +4058,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Gặp xe ngược chiều ban đêm phải chuyển sang đèn chiếu gần để không làm chói mắt người kia, và nhìn chếch sang bên phải đường để mình không bị lóa.",
+   "tip": "Gặp xe ngược chiều: đèn cốt, nhìn chếch phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 20 khoản 2 điểm c"
+  }
  },
  {
   "id": 226,
@@ -3888,7 +4093,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "227.webp"
+  "image": "227.webp",
+  "explain": {
+   "why": "Đèn chữ BRAKE và dấu chấm than trong vòng tròn báo phanh đỗ (phanh tay) đang được kéo. Nếu đã nhả phanh tay mà đèn vẫn sáng thì có thể thiếu dầu phanh, cần kiểm tra ngay.",
+   "tip": "Chữ BRAKE, chấm than giữa vòng tròn có hai vạch cong: phanh tay đang kéo.",
+   "source": null
+  }
  },
  {
   "id": 228,
@@ -3902,7 +4112,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "228.webp"
+  "image": "228.webp",
+  "explain": {
+   "why": "Hình bình dầu có giọt dầu nhỏ xuống là đèn báo áp suất dầu bôi trơn động cơ thấp. Gặp đèn này phải dừng xe, tắt máy và kiểm tra dầu.",
+   "tip": "Hình bình dầu: áp suất dầu thấp.",
+   "source": null
+  }
  },
  {
   "id": 229,
@@ -3916,7 +4131,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "229.webp"
+  "image": "229.webp",
+  "explain": {
+   "why": "Hình chiếc xe nhìn từ trên xuống với cửa mở ra hai bên là đèn báo cửa xe chưa đóng hoặc đóng chưa chặt.",
+   "tip": "Hình xe có cánh cửa mở: cửa chưa đóng.",
+   "source": null
+  }
  },
  {
   "id": 230,
@@ -3930,7 +4150,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "230.webp"
+  "image": "230.webp",
+  "explain": {
+   "why": "Hình người ngồi đeo dây chéo qua người là đèn nhắc chưa cài dây đai an toàn. Luật bắt người lái và người ngồi trên xe phải thắt dây đai ở chỗ có trang bị.",
+   "tip": "Hình người đeo dây chéo: chưa cài dây an toàn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 2"
+  }
  },
  {
   "id": 231,
@@ -3944,7 +4169,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "231.webp"
+  "image": "231.webp",
+  "explain": {
+   "why": "Hình cây bơm xăng là đèn báo nhiên liệu sắp hết. Cần tìm chỗ đổ nhiên liệu sớm.",
+   "tip": "Hình cây xăng: sắp hết nhiên liệu.",
+   "source": null
+  }
  },
  {
   "id": 232,
@@ -3957,7 +4187,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xăng sinh học và khí sinh học làm từ nguồn tái tạo và thải ít chất độc hơn, nên giảm ô nhiễm. Xăng và dầu diesel thông thường gây ô nhiễm nhiều hơn.",
+   "tip": "Có chữ “sinh học” là nhiên liệu sạch hơn.",
+   "source": null
+  }
  },
  {
   "id": 233,
@@ -3970,7 +4205,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Tiết kiệm nhiên liệu cần cả bảo dưỡng định kỳ, lên lộ trình trước, lẫn giữ áp suất lốp đúng và chạy tốc độ phù hợp. Cả hai ý đều đúng.",
+   "tip": "Lốp đủ hơi, xe bảo dưỡng tốt thì đỡ tốn xăng.",
+   "source": null
+  }
  },
  {
   "id": 234,
@@ -4001,7 +4241,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ở đường sắt không có rào chắn, người điều khiển giao thông: dừng trước vạch dừng, quan sát hai phía, không có tàu thì nhẹ ga đi qua; có tàu thì chờ tàu qua hẳn mới đi. Cả hai ý đều đúng.",
+   "tip": "Đường ngang không chắn: dừng, nhìn hai phía rồi mới qua.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 2"
+  }
  },
  {
   "id": 236,
@@ -4014,7 +4259,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cách làm nêu trong câu hỏi đúng với quy tắc qua đường ngang không có rào chắn: dừng trước vạch, nhìn hai phía, chỉ đi khi không có tàu. Tăng số, tăng ga để vượt khi thấy tàu ở xa là rất nguy hiểm.",
+   "tip": "Tàu ở xa cũng không tăng ga để vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 2"
+  }
  },
  {
   "id": 237,
@@ -4027,7 +4277,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường trơn, lầy thì về số thấp để động cơ ghì xe, kết hợp phanh chân nhẹ nhàng. Giữ số D mà dùng phanh đỗ, hay về số N, đều dễ làm xe trượt, mất lái.",
+   "tip": "Đường trơn: số thấp, phanh chân nhẹ.",
+   "source": null
+  }
  },
  {
   "id": 238,
@@ -4040,7 +4295,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi động cơ đang nổ, chỉnh ghế phải để cần số ở N, P hoặc số 0 để xe không tự chạy nếu lỡ chân chạm ga. Để ở D, số 1 hay R thì xe có thể lao đi.",
+   "tip": "Chỉnh ghế: cần số ở vị trí xe không chạy.",
+   "source": null
+  }
  },
  {
   "id": 239,
@@ -4053,7 +4313,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe số tự động không có bàn đạp côn, nên chỉ dùng chân phải cho cả phanh và ga, chân trái để nghỉ. Dùng hai chân dễ đạp nhầm hoặc đạp cùng lúc cả ga và phanh.",
+   "tip": "Xe số tự động: một chân phải lo cả ga lẫn phanh.",
+   "source": null
+  }
  },
  {
   "id": 240,
@@ -4066,7 +4331,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Sương mù hay mưa to làm hạn chế tầm nhìn nên phải giảm tốc độ, giữ khoảng cách xa với xe trước, bật đèn sương mù và đèn chiếu gần. Bám sát xe trước hay tăng tốc vượt đều nguy hiểm.",
+   "tip": "Nhìn kém thì đi chậm và cách xa.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm m"
+  }
  },
  {
   "id": 241,
@@ -4079,7 +4349,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Bị đèn pha xe ngược chiều làm chói, phải giảm tốc độ, giữ vững tay lái và nhìn chếch sang lề bên phải. Bật pha đáp trả làm cả hai cùng bị lóa.",
+   "tip": "Bị chói: chậm lại, nhìn lề phải, không pha lại.",
+   "source": null
+  }
  },
  {
   "id": 242,
@@ -4092,7 +4367,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phanh mô tô hiệu quả nhất khi nhả hết ga và dùng đồng thời cả phanh trước lẫn phanh sau. Chỉ dùng một phanh thì quãng phanh dài hơn và dễ trượt, ngã.",
+   "tip": "Phanh xe máy: nhả ga, bóp cả hai phanh.",
+   "source": null
+  }
  },
  {
   "id": 243,
@@ -4105,7 +4385,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường nhiều ổ gà phải giảm tốc độ, về số thấp và giữ đều ga để xe qua êm, không mất lái. Tăng tốc hay đánh lái liên tục dễ hỏng xe, lật xe.",
+   "tip": "Ổ gà: chậm và đều ga.",
+   "source": null
+  }
  },
  {
   "id": 244,
@@ -4118,7 +4403,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Mưa to, sương mù thì bật đèn chiếu gần và đèn vàng nếu có, bật gạt nước, đi chậm để quan sát được; khi cần thì tìm chỗ an toàn dừng xe và bật đèn khẩn cấp. Bật đèn chiếu xa làm lóa người khác và không giúp nhìn rõ trong sương.",
+   "tip": "Sương mù: đèn cốt, đèn vàng, đi chậm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 20 khoản 1; Điều 12 khoản 3 điểm m"
+  }
  },
  {
   "id": 245,
@@ -4167,7 +4457,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong khu đông dân cư phải giảm tốc độ, quan sát, nhường người đi bộ, giữ khoảng cách với xe trước; đồng thời đi đúng làn và chỉ chuyển làn ở nơi cho phép. Cả hai ý đều đúng.",
+   "tip": "Khu đông dân: chậm, nhường người đi bộ, giữ làn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm e"
+  }
  },
  {
   "id": 248,
@@ -4180,7 +4475,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Nhập cao tốc phải quan sát, báo tín hiệu, nhường xe đang chạy trên cao tốc, đi trên làn tăng tốc nếu có rồi mới nhập vào khi đủ an toàn. Không được nhập ngay mà không nhường, và không giảm tốc khi nhập làn.",
+   "tip": "Vào cao tốc: tăng tốc trên làn tăng tốc, nhường xe đang chạy.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 1 điểm a"
+  }
  },
  {
   "id": 249,
@@ -4192,7 +4492,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ra cao tốc phải tìm biển chỉ dẫn lối ra, quan sát phía sau và bên phải, báo tín hiệu, chuyển dần sang làn phải và đi vào làn giảm tốc nếu có. Lỡ qua lối ra thì đi tiếp đến lối sau, tuyệt đối không lùi xe trên cao tốc.",
+   "tip": "Lỡ lối ra cao tốc thì đi tiếp, không lùi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 1 điểm b; Điều 16 khoản 2"
+  }
  },
  {
   "id": 250,
@@ -4205,7 +4510,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Làn dừng khẩn cấp chỉ dành cho xe gặp sự cố kỹ thuật hoặc trường hợp bất khả kháng. Dừng để nghỉ, đi vệ sinh, chụp ảnh là vi phạm.",
+   "tip": "Làn khẩn cấp chỉ cho xe hỏng, xe gặp nạn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 2"
+  }
  },
  {
   "id": 251,
@@ -4219,7 +4529,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Vượt xe kéo rơ moóc cần giữ khoảng cách, tránh điểm mù, xi nhan và báo đèn, còi xin vượt; chỉ vượt dứt khoát khi đủ an toàn, không đi song song; vượt xong quan sát gương phải rồi mới trở về làn. Cả ba ý đều đúng.",
+   "tip": "Vượt xe dài: dứt khoát, không chạy song song.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 3"
+  }
  },
  {
   "id": 252,
@@ -4302,7 +4617,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trước khi mở cửa phải quan sát phía trước, phía sau và bên mở cửa; thấy an toàn thì mở hé trước rồi mới mở đủ rộng để xuống. Mở toang cửa mà không nhìn phía sau dễ va vào xe đang tới.",
+   "tip": "Mở hé cửa trước, nhìn phía sau rồi mới xuống.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 19 khoản 2"
+  }
  },
  {
   "id": 257,
@@ -4316,7 +4636,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Quay đầu mô tô phải bật xi nhan và giảm tốc, chỉ quay ở nơi được phép, quan sát mọi phía và nhường đường cho xe khác. Cả ba ý đều đúng.",
+   "tip": "Quay đầu: xi nhan, chậm, đúng chỗ, nhường xe khác.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 258,
@@ -4330,7 +4655,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Tay ga điều tiết công suất động cơ, qua đó điều khiển tốc độ cho xe chạy về phía trước. Xe mô tô hai bánh không dùng tay ga để chạy lùi.",
+   "tip": "Tay ga chỉ để xe chạy tới và điều chỉnh tốc độ, không dùng để lùi.",
+   "source": null
+  }
  },
  {
   "id": 259,
@@ -4344,7 +4674,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Gương chiếu hậu dùng để quan sát phía sau ở cả bên trái và bên phải trước khi chuyển hướng. Gương không dùng để nhìn phía trước, và không chỉ dùng cho một bên.",
+   "tip": "Gương chiếu hậu nhìn phía sau, cả hai bên.",
+   "source": null
+  }
  },
  {
   "id": 260,
@@ -4377,7 +4712,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ở đường xấu, hẹp phải đi chậm, nhìn trước 5 đến 10 m để chỉnh hướng sớm, hạn chế phanh trước để bánh lái không bị khóa, và giữ trọng tâm người trùng với xe. Cả ba ý đều đúng.",
+   "tip": "Đường hẹp, xấu: chậm, nhìn xa, người thẳng theo xe.",
+   "source": null
+  }
  },
  {
   "id": 262,
@@ -4391,7 +4731,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe điện xuống dốc dài cần kiểm tra hệ thống an toàn và pin trước khi đi, nhả ga để phanh tái sinh ghì xe, và rà phanh chân sẵn sàng xử lý. Cả ba ý đều đúng.",
+   "tip": "Xe điện xuống dốc: nhả ga cho phanh tái sinh làm việc.",
+   "source": null
+  }
  },
  {
   "id": 263,
@@ -4405,7 +4750,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe điện qua chỗ ngập cần biết xe chịu được mức nước nào, giữ lái vững, đều ga, không dừng giữa dòng, đi chậm không tạo sóng và giữ khoảng cách với người xung quanh. Cả ba ý đều đúng.",
+   "tip": "Qua nước: biết sức xe, đi chậm, không dừng giữa dòng.",
+   "source": null
+  }
  },
  {
   "id": 264,
@@ -4418,7 +4768,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải lau sạch que thăm rồi cắm lại mới đọc đúng mức dầu, vì lần rút đầu dầu bám lung tung trên que. Mức dầu đúng nằm giữa hai vạch tối thiểu và tối đa.",
+   "tip": "Rút, lau, cắm lại, rút ra đọc: dầu nằm giữa hai vạch.",
+   "source": null
+  }
  },
  {
   "id": 265,
@@ -4431,7 +4786,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe ô tô ra đường phải đủ cả hai nhóm yêu cầu: kính an toàn, phanh, lái, tay lái bên trái, còi đúng chuẩn; và đủ đèn, bộ phận giảm thanh, giảm khói, kết cấu đủ bền.",
+   "tip": "Kính, phanh, lái, còi, đèn, giảm thanh, giảm khói: đều là yêu cầu bắt buộc với xe ô tô.",
+   "source": null
+  }
  },
  {
   "id": 266,
@@ -4444,7 +4804,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe mô tô và ô tô phải có đủ bộ phận giảm thanh để giảm tiếng ồn, đó là yêu cầu bắt buộc về an toàn kỹ thuật và bảo vệ môi trường.",
+   "tip": "Ống bô phải có giảm thanh, không được tháo bỏ.",
+   "source": null
+  }
  },
  {
   "id": 267,
@@ -4458,7 +4823,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe ô tô phải có đủ đèn chiếu sáng gần và xa, đèn soi biển số, đèn báo hãm và đèn tín hiệu. Dàn đèn pha trên nóc xe không phải đèn bắt buộc.",
+   "tip": "Đèn bắt buộc là đèn để nhìn đường và để người khác thấy mình, không phải đèn trang trí.",
+   "source": null
+  }
  },
  {
   "id": 268,
@@ -4470,7 +4840,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Kính chắn gió phải là kính an toàn nhiều lớp, đúng quy cách, không rạn nứt, nhìn qua rõ và không méo. Chỉ \"trong suốt\" là chưa đủ.",
+   "tip": "Kính chắn gió: kính an toàn nhiều lớp, khi vỡ không văng mảnh sắc.",
+   "source": null
+  }
  },
  {
   "id": 269,
@@ -4483,7 +4858,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Bánh xe phải chắc chắn, lắp đúng quy cách; lốp phải đủ số lượng, đủ áp suất, không phồng rộp, đúng cỡ, và lốp trên cùng một trục phải cùng kiểu loại. Cả hai đều cần.",
+   "tip": "Hai lốp cùng trục khác loại thì xe bám đường lệch, dễ kéo lái.",
+   "source": null
+  }
  },
  {
   "id": 270,
@@ -4496,7 +4876,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hệ thống lái phải cho xe đổi hướng chính xác, nhẹ nhàng, an toàn ở mọi vận tốc; khi làm việc không va chạm bộ phận khác và lực quay vô lăng hai bên gần như nhau. Cả hai ý đều đúng.",
+   "tip": "Vô lăng tốt: nhẹ, chính xác, quay trái hay phải đều như nhau.",
+   "source": null
+  }
  },
  {
   "id": 271,
@@ -4509,7 +4894,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Bảo dưỡng thường xuyên giữ xe luôn tốt, giảm hao mòn, kéo dài tuổi thọ, đồng thời phát hiện sớm hư hỏng và giữ hình thức xe. Cả hai ý đều là tác dụng của bảo dưỡng.",
+   "tip": "Bảo dưỡng là phòng bệnh, sửa chữa là chữa bệnh.",
+   "source": null
+  }
  },
  {
   "id": 272,
@@ -4522,7 +4912,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Động cơ diesel không đánh lửa bằng bugi: nhiên liệu phun vào không khí đã bị nén nóng và tự bốc cháy, nên không có chuyện thiếu tia lửa điện. Nguyên nhân không nổ là hết nhiên liệu, tắc lọc nhiên liệu, tắc lọc khí, nhiên liệu lẫn không khí hoặc tạp chất.",
+   "tip": "Máy dầu không có bugi đánh lửa: ý nào nhắc \"tia lửa điện\" là sai.",
+   "source": null
+  }
  },
  {
   "id": 273,
@@ -4535,7 +4930,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ống xả không được đặt ở chỗ dễ gây cháy, ảnh hưởng người trên xe hay cản trở hệ thống khác; miệng xả không được hướng ra trước và không hướng sang phải theo chiều xe chạy. Cả hai ý đều đúng.",
+   "tip": "Khí xả nóng và độc: không hướng về phía trước, không hướng sang phía lề có người đi bộ.",
+   "source": null
+  }
  },
  {
   "id": 274,
@@ -4548,7 +4948,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dây đai an toàn phải đủ, chắc, khóa cài dễ dùng, kéo ra thu vào dễ, và cơ cấu hãm phải giữ chặt dây khi bị giật đột ngột. Nếu khi giật mà hãm mở ra thì dây không giữ được người.",
+   "tip": "Giật mạnh thì dây đai khóa lại, kéo từ từ thì dây ra.",
+   "source": null
+  }
  },
  {
   "id": 275,
@@ -4560,7 +4965,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Động cơ 4 kỳ cần 4 hành trình của pít tông (nạp, nén, nổ, xả) để xong một chu trình, trong đó chỉ có một lần sinh công.",
+   "tip": "4 kỳ: nạp, nén, nổ, xả.",
+   "source": null
+  }
  },
  {
   "id": 276,
@@ -4573,7 +4983,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hệ thống bôi trơn đưa dầu sạch, đủ, có áp suất đến các chi tiết để giảm ma sát, giảm mài mòn, làm kín, làm sạch, làm mát và chống gỉ. Cung cấp nhiên liệu là việc của hệ thống nhiên liệu.",
+   "tip": "Bôi trơn lo dầu nhớt, nhiên liệu lo xăng dầu đốt.",
+   "source": null
+  }
  },
  {
   "id": 277,
@@ -4586,7 +5001,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Nghị định 89/2026/NĐ-CP quy định xe ô tô chở hàng (xe ô tô tải) có niên hạn sử dụng 25 năm, tính từ năm sản xuất đến hết ngày 31/12 của năm hết niên hạn.",
+   "tip": "Xe tải 25 năm, xe khách trên 8 chỗ 20 năm.",
+   "source": "Nghị định 89/2026/NĐ-CP, Điều 18 khoản 1"
+  }
  },
  {
   "id": 278,
@@ -4599,7 +5019,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Nghị định 89/2026/NĐ-CP quy định xe ô tô chở người từ 09 người trở lên (không kể người lái xe) có niên hạn sử dụng 20 năm, tính từ năm sản xuất. Xe chở người đến 08 chỗ thì không áp dụng niên hạn.",
+   "tip": "Xe khách trên 8 chỗ 20 năm, xe tải 25 năm; xe con đến 8 chỗ không có niên hạn.",
+   "source": "Nghị định 89/2026/NĐ-CP, Điều 18 khoản 2"
+  }
  },
  {
   "id": 279,
@@ -4612,7 +5037,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Động cơ đốt nhiên liệu, biến nhiệt năng thành cơ năng làm trục khuỷu quay, rồi truyền lực tới bánh xe chủ động cho xe chạy. Ý ngược lại (cơ năng thành nhiệt năng) là sai.",
+   "tip": "Động cơ: đốt cháy sinh nhiệt, nhiệt thành chuyển động.",
+   "source": null
+  }
  },
  {
   "id": 280,
@@ -4625,7 +5055,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hệ thống truyền lực đưa mô men quay từ động cơ tới bánh xe chủ động. Đổi hướng là việc của hệ thống lái, giảm tốc và dừng là việc của hệ thống phanh.",
+   "tip": "Truyền lực: từ máy xuống bánh.",
+   "source": null
+  }
  },
  {
   "id": 281,
@@ -4638,7 +5073,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ly hợp (côn) dùng để nối hoặc ngắt truyền động từ động cơ sang hộp số, nhờ đó xe khởi hành êm và chuyển số được.",
+   "tip": "Đạp côn là cắt máy khỏi hộp số.",
+   "source": null
+  }
  },
  {
   "id": 282,
@@ -4651,7 +5091,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hộp số thay đổi mô men từ động cơ tới bánh xe chủ động, có thể cắt truyền động (số 0) và cho xe chạy lùi. Các ý kia tả vi sai và các đăng.",
+   "tip": "Hộp số: đổi sức kéo, có số không và số lùi.",
+   "source": null
+  }
  },
  {
   "id": 283,
@@ -4664,7 +5109,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hệ thống lái dùng để đổi hướng chuyển động hoặc giữ xe đi ổn định theo hướng đã chọn.",
+   "tip": "Lái là để chọn hướng, không phải để đổi sức kéo.",
+   "source": null
+  }
  },
  {
   "id": 284,
@@ -4677,7 +5127,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hệ thống phanh dùng để giảm tốc độ, dừng xe và giữ xe đứng yên trên dốc.",
+   "tip": "Phanh: giảm, dừng, giữ.",
+   "source": null
+  }
  },
  {
   "id": 285,
@@ -4690,7 +5145,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đèn phanh sáng lên khi phanh để báo xe sau biết mình đang giảm tốc, đồng thời đèn đỏ phía sau giúp xe sau nhận ra vị trí xe vào ban đêm. Cả hai ý đều đúng.",
+   "tip": "Đèn đỏ phía sau: cho người sau biết mình ở đâu và đang phanh.",
+   "source": null
+  }
  },
  {
   "id": 286,
@@ -4704,7 +5164,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "286.webp"
+  "image": "286.webp",
+  "explain": {
+   "why": "Hình nhiệt kế nhúng trong sóng nước màu đỏ báo nhiệt độ nước làm mát động cơ quá cao. Nên dừng xe ở chỗ an toàn và cho máy nguội.",
+   "tip": "Nhiệt kế trên sóng nước: máy đang nóng quá.",
+   "source": null
+  }
  },
  {
   "id": 287,
@@ -4718,7 +5183,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "287.webp"
+  "image": "287.webp",
+  "explain": {
+   "why": "Hình khối động cơ màu vàng là đèn báo cần kiểm tra động cơ, tức hệ thống điều khiển động cơ phát hiện lỗi.",
+   "tip": "Hình cái máy: kiểm tra động cơ.",
+   "source": null
+  }
  },
  {
   "id": 288,
@@ -4732,7 +5202,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "288.webp"
+  "image": "288.webp",
+  "explain": {
+   "why": "Hình mặt cắt lốp có dấu chấm than ở giữa báo áp suất lốp không đủ. Cần kiểm tra và bơm lốp.",
+   "tip": "Hình chữ U có răng ở đáy giống lốp xe: báo áp suất lốp.",
+   "source": null
+  }
  },
  {
   "id": 289,
@@ -4746,7 +5221,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "289.webp"
+  "image": "289.webp",
+  "explain": {
+   "why": "Chữ ABS trong vòng tròn sáng khi máy đã chạy báo hệ thống chống bó cứng phanh bị lỗi. Phanh thường vẫn dùng được nhưng phanh gấp dễ bó bánh.",
+   "tip": "Thấy chữ ABS sáng: chống bó cứng phanh có vấn đề.",
+   "source": null
+  }
  },
  {
   "id": 290,
@@ -4759,7 +5239,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "290.webp"
+  "image": "290.webp",
+  "explain": {
+   "why": "Xe số tự động dùng chìa khóa thông minh phải đạp hết hành trình phanh chân thì nút khởi động mới cho nổ máy. Việc này giữ xe đứng yên khi máy vừa nổ.",
+   "tip": "Số tự động: chân phanh trước, nút bấm sau.",
+   "source": null
+  }
  },
  {
   "id": 291,
@@ -4773,7 +5258,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Ắc quy tích trữ điện năng và cấp điện cho các phụ tải khi máy phát chưa làm việc, như lúc khởi động máy. Các ý kia là tác dụng của hệ thống hỗ trợ phanh, cân bằng điện tử và hỗ trợ khởi hành ngang dốc.",
+   "tip": "Ắc quy là kho điện, máy phát là nguồn điện.",
+   "source": null
+  }
  },
  {
   "id": 292,
@@ -4787,7 +5277,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Máy phát điện tạo ra điện cấp cho các phụ tải khi máy chạy và nạp lại điện cho ắc quy. Tích trữ điện là việc của ắc quy.",
+   "tip": "Máy phát sinh điện và nạp ắc quy.",
+   "source": null
+  }
  },
  {
   "id": 293,
@@ -4799,7 +5294,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dây đai an toàn giữ chặt người lái và hành khách trên ghế khi xe dừng đột ngột, để người không lao về phía trước.",
+   "tip": "Dây đai giữ người, không giữ xe.",
+   "source": null
+  }
  },
  {
   "id": 294,
@@ -4813,7 +5313,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Túi khí bung ra để giảm va đập của đầu, ngực vào các vật trong xe và hấp thụ một phần lực va đập lên người. Giữ người trên ghế là việc của dây đai.",
+   "tip": "Túi khí làm đệm, dây đai giữ người: phải thắt dây đai thì túi khí mới bảo vệ tốt.",
+   "source": null
+  }
  },
  {
   "id": 295,
@@ -4827,7 +5332,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "295.webp"
+  "image": "295.webp",
+  "explain": {
+   "why": "Hình vô lăng kèm dấu chấm than sáng mãi không tắt báo hệ thống lái gặp sự cố, thường là trợ lực lái.",
+   "tip": "Hình vô lăng: hệ thống lái.",
+   "source": null
+  }
  },
  {
   "id": 296,
@@ -4841,7 +5351,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": "296.webp"
+  "image": "296.webp",
+  "explain": {
+   "why": "Thiết bị trong hình là con đội (kích) cắt kéo kèm tay quay, dùng để nâng xe lên, ví dụ khi thay lốp.",
+   "tip": "Khung hình thoi có tay quay: con đội nâng xe.",
+   "source": null
+  }
  },
  {
   "id": 297,
@@ -4855,7 +5370,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "297.webp"
+  "image": "297.webp",
+  "explain": {
+   "why": "Trong hình là búa thoát hiểm có đầu nhọn, dùng để phá cửa kính xe khi gặp sự cố khẩn cấp.",
+   "tip": "Búa đỏ đầu nhọn trên xe: đập kính cửa bên để thoát hiểm, gõ vào góc kính.",
+   "source": null
+  }
  },
  {
   "id": 298,
@@ -4868,7 +5388,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": "298.webp"
+  "image": "298.webp",
+  "explain": {
+   "why": "Trong hình là bình chữa cháy màu đỏ có van và vòi, dùng để dập lửa khi có hỏa hoạn.",
+   "tip": "Bình đỏ có van bóp: bình chữa cháy.",
+   "source": null
+  }
  },
  {
   "id": 299,
@@ -4882,7 +5407,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "299.webp"
+  "image": "299.webp",
+  "explain": {
+   "why": "Nút hình tam giác đỏ lồng nhau là đèn cảnh báo nguy hiểm: bật lên thì mọi đèn xi nhan cùng nháy, báo xe đang ở tình huống nguy hiểm.",
+   "tip": "Hai tam giác lồng nhau: bật đèn khẩn cấp.",
+   "source": null
+  }
  },
  {
   "id": 300,
@@ -4896,7 +5426,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "300.webp"
+  "image": "300.webp",
+  "explain": {
+   "why": "Chữ ECO sáng trên bảng đồng hồ báo xe đang ở chế độ lái tiết kiệm nhiên liệu.",
+   "tip": "ECO: chạy tiết kiệm nhiên liệu.",
+   "source": null
+  }
  },
  {
   "id": 301,

@@ -1926,7 +1926,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 182
+  "source600": 182,
+  "explain": {
+   "why": "Người có văn hóa giao thông luôn tuân thủ pháp luật, biết nhường nhịn và giúp đỡ người khác. Vượt đèn đỏ, bấm còi nháy đèn liên tục hay không nhường đường đều là hành vi xấu.",
+   "tip": "Văn hóa giao thông = đúng luật + biết nhường.",
+   "source": null
+  }
  },
  {
   "id": 102,
@@ -1940,7 +1945,12 @@
   "answer": 3,
   "critical": false,
   "image": null,
-  "source600": 185
+  "source600": 185,
+  "explain": {
+   "why": "Văn hóa giao thông gồm hai mặt: hiểu và chấp hành nghiêm pháp luật, có trách nhiệm với cộng đồng; và cư xử tôn trọng, nhường nhịn, giúp đỡ nhau trên đường.",
+   "tip": "Văn hóa giao thông = hiểu luật + cư xử đẹp.",
+   "source": null
+  }
  },
  {
   "id": 103,
@@ -1953,7 +1963,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 187
+  "source600": 187,
+  "explain": {
+   "why": "Đi sai làn, phóng nhanh, vượt ẩu, vượt đèn đỏ, đi vào đường cấm vừa là thiếu văn hóa vừa vi phạm quy tắc giao thông mà luật bắt buộc phải chấp hành.",
+   "tip": "Những hành vi này không chỉ xấu mà còn phạm luật.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 104,
@@ -1966,7 +1981,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 189
+  "source600": 189,
+  "explain": {
+   "why": "Người có văn hóa giao thông hiểu và chấp hành nghiêm luật, có trách nhiệm với cộng đồng, tôn trọng và nhường nhịn người khác. Vượt quá tốc độ, đi sai làn là vi phạm.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 105,
@@ -1980,7 +2000,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 191
+  "source600": 191,
+  "explain": {
+   "why": "Người đi mô tô phải đi bên phải theo chiều đi, đúng phần đường, làn đường, và luôn đội mũ bảo hiểm đạt chuẩn, cài quai đúng cách. Mũ bảo hiểm là bắt buộc ở mọi nơi, không chỉ nơi có biển.",
+   "tip": "Lên xe máy là đội mũ, cài quai, ở đâu cũng vậy.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1; Điều 33 khoản 2"
+  }
  },
  {
   "id": 106,
@@ -1994,7 +2019,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 192
+  "source600": 192,
+  "explain": {
+   "why": "Người lái có văn hóa đi bên phải, đúng làn, dừng đỗ đúng nơi quy định và không lái xe khi đã uống rượu, bia. Luật cấm lái xe khi có nồng độ cồn, dù uống ít.",
+   "tip": "Đã uống rượu, bia thì không lái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2"
+  }
  },
  {
   "id": 107,
@@ -2009,7 +2039,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 193
+  "source600": 193,
+  "explain": {
+   "why": "Chỉ bấm còi khi thật cần, không bấm liên tục hay kéo dài và dùng còi đúng âm lượng quy định. Còi vẫn cần khi có nguy hiểm, nên “không cần dùng còi” cũng sai.",
+   "tip": "Còi để cảnh báo, không để thúc giục.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 21 khoản 2"
+  }
  },
  {
   "id": 108,
@@ -2024,7 +2059,12 @@
   "answer": 4,
   "critical": false,
   "image": null,
-  "source600": 194
+  "source600": 194,
+  "explain": {
+   "why": "Người gây tai nạn và người liên quan phải dừng ngay, cảnh báo, giữ hiện trường, cứu giúp và báo tin; ở lại hiện trường đến khi Công an tới (trừ khi đi cấp cứu hoặc bị đe dọa); và cung cấp thông tin cho cơ quan có thẩm quyền. Cả ba ý đều đúng.",
+   "tip": "Gây tai nạn: dừng, cứu, báo tin, ở lại, khai đúng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 80 khoản 1"
+  }
  },
  {
   "id": 109,
@@ -2037,7 +2077,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 195
+  "source600": 195,
+  "explain": {
+   "why": "Người có mặt tại nơi xảy ra tai nạn phải giúp đỡ người bị nạn, báo tin cho Công an, cơ sở y tế hoặc Ủy ban nhân dân, bảo vệ hiện trường và tài sản, cung cấp thông tin khi được yêu cầu. Chụp ảnh rồi bỏ đi là sai.",
+   "tip": "Gặp tai nạn: giúp người trước, không quay phim rồi bỏ đi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 80 khoản 2"
+  }
  },
  {
   "id": 110,
@@ -2051,7 +2096,12 @@
   "answer": 3,
   "critical": false,
   "image": null,
-  "source600": 200
+  "source600": 200,
+  "explain": {
+   "why": "Khi ùn tắc, người có văn hóa kiên nhẫn làm theo hướng dẫn hoặc đèn tín hiệu, đi đúng phần đường bên phải và nhường xe ngược chiều. Lấn làn ngược chiều hay leo vỉa hè chỉ làm tắc thêm và vi phạm luật.",
+   "tip": "Tắc đường: kiên nhẫn, giữ bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1"
+  }
  },
  {
   "id": 111,
@@ -2067,8 +2117,8 @@
   "image": null,
   "source600": 206,
   "explain": {
-   "why": "Giữ tay ga thì động cơ còn ghì xe lại. Dùng cả hai phanh để xe chậm đều, không trượt. Tắt máy là mất lực ghì đó.",
-   "tip": null,
+   "why": "Xe tay ga không có số để ghìm xe, nên phải giảm tốc bằng cả phanh trước và phanh sau cho xe chậm đều, không trượt bánh. Giữ máy nổ, tay ga ở mức phù hợp để vẫn chủ động được tốc độ; tắt máy hay tắt khóa điện khi đang xuống dốc là mất chủ động, dễ nguy hiểm.",
+   "tip": "Xuống dốc bằng xe tay ga: không tắt máy, dùng cả hai phanh.",
    "source": null
   }
  },
@@ -2102,7 +2152,12 @@
   "answer": 3,
   "critical": false,
   "image": null,
-  "source600": 219
+  "source600": 219,
+  "explain": {
+   "why": "Có chuông báo hoặc thanh chắn đã hạ thì phải dừng trước vạch dừng, kéo phanh tay nếu dốc hoặc chờ lâu. Không có chuông, chắn thì quan sát, đủ an toàn mới về số thấp, giữ ga và không đổi số khi qua đường ray để khỏi chết máy.",
+   "tip": "Qua đường sắt: không đổi số giữa đường ray.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 1"
+  }
  },
  {
   "id": 114,
@@ -2116,7 +2171,12 @@
   "answer": 2,
   "critical": false,
   "image": null,
-  "source600": 232
+  "source600": 232,
+  "explain": {
+   "why": "Xăng sinh học và khí sinh học làm từ nguồn tái tạo và thải ít chất độc hơn, nên giảm ô nhiễm. Xăng và dầu diesel thông thường gây ô nhiễm nhiều hơn.",
+   "tip": "Có chữ “sinh học” là nhiên liệu sạch hơn.",
+   "source": null
+  }
  },
  {
   "id": 115,
@@ -2130,7 +2190,12 @@
   "answer": 3,
   "critical": false,
   "image": null,
-  "source600": 233
+  "source600": 233,
+  "explain": {
+   "why": "Tiết kiệm nhiên liệu cần cả bảo dưỡng định kỳ, lên lộ trình trước, lẫn giữ áp suất lốp đúng và chạy tốc độ phù hợp. Cả hai ý đều đúng.",
+   "tip": "Lốp đủ hơi, xe bảo dưỡng tốt thì đỡ tốn xăng.",
+   "source": null
+  }
  },
  {
   "id": 116,
@@ -2144,7 +2209,12 @@
   "answer": 2,
   "critical": false,
   "image": null,
-  "source600": 240
+  "source600": 240,
+  "explain": {
+   "why": "Sương mù hay mưa to làm hạn chế tầm nhìn nên phải giảm tốc độ, giữ khoảng cách xa với xe trước, bật đèn sương mù và đèn chiếu gần. Bám sát xe trước hay tăng tốc vượt đều nguy hiểm.",
+   "tip": "Nhìn kém thì đi chậm và cách xa.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm m"
+  }
  },
  {
   "id": 117,
@@ -2158,7 +2228,12 @@
   "answer": 1,
   "critical": false,
   "image": null,
-  "source600": 241
+  "source600": 241,
+  "explain": {
+   "why": "Bị đèn pha xe ngược chiều làm chói, phải giảm tốc độ, giữ vững tay lái và nhìn chếch sang lề bên phải. Bật pha đáp trả làm cả hai cùng bị lóa.",
+   "tip": "Bị chói: chậm lại, nhìn lề phải, không pha lại.",
+   "source": null
+  }
  },
  {
   "id": 118,
@@ -2172,7 +2247,12 @@
   "answer": 3,
   "critical": false,
   "image": null,
-  "source600": 242
+  "source600": 242,
+  "explain": {
+   "why": "Phanh mô tô hiệu quả nhất khi nhả hết ga và dùng đồng thời cả phanh trước lẫn phanh sau. Chỉ dùng một phanh thì quãng phanh dài hơn và dễ trượt, ngã.",
+   "tip": "Phanh xe máy: nhả ga, bóp cả hai phanh.",
+   "source": null
+  }
  },
  {
   "id": 119,
@@ -2225,7 +2305,12 @@
   "answer": 4,
   "critical": false,
   "image": null,
-  "source600": 257
+  "source600": 257,
+  "explain": {
+   "why": "Quay đầu mô tô phải bật xi nhan và giảm tốc, chỉ quay ở nơi được phép, quan sát mọi phía và nhường đường cho xe khác. Cả ba ý đều đúng.",
+   "tip": "Quay đầu: xi nhan, chậm, đúng chỗ, nhường xe khác.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 122,
@@ -2240,7 +2325,12 @@
   "answer": 4,
   "critical": false,
   "image": null,
-  "source600": 258
+  "source600": 258,
+  "explain": {
+   "why": "Tay ga điều tiết công suất động cơ, qua đó điều khiển tốc độ cho xe chạy về phía trước. Xe mô tô hai bánh không dùng tay ga để chạy lùi.",
+   "tip": "Tay ga chỉ để xe chạy tới và điều chỉnh tốc độ, không dùng để lùi.",
+   "source": null
+  }
  },
  {
   "id": 123,
@@ -2255,7 +2345,12 @@
   "answer": 3,
   "critical": false,
   "image": null,
-  "source600": 259
+  "source600": 259,
+  "explain": {
+   "why": "Gương chiếu hậu dùng để quan sát phía sau ở cả bên trái và bên phải trước khi chuyển hướng. Gương không dùng để nhìn phía trước, và không chỉ dùng cho một bên.",
+   "tip": "Gương chiếu hậu nhìn phía sau, cả hai bên.",
+   "source": null
+  }
  },
  {
   "id": 124,
@@ -2290,7 +2385,12 @@
   "answer": 4,
   "critical": false,
   "image": null,
-  "source600": 261
+  "source600": 261,
+  "explain": {
+   "why": "Ở đường xấu, hẹp phải đi chậm, nhìn trước 5 đến 10 m để chỉnh hướng sớm, hạn chế phanh trước để bánh lái không bị khóa, và giữ trọng tâm người trùng với xe. Cả ba ý đều đúng.",
+   "tip": "Đường hẹp, xấu: chậm, nhìn xa, người thẳng theo xe.",
+   "source": null
+  }
  },
  {
   "id": 126,
