@@ -16,7 +16,7 @@
     "checked": "2026-12-05",
     "timeline": [
       {"label": "Khai giảng", "text": "Trường gửi đăng ký khóa học của bạn lên Sở Xây dựng trong 7 ngày làm việc kể từ ngày khai giảng."},
-      {"label": "Học ở trường", "span": "Tối đa 90 ngày", "text": "Lý thuyết, mô phỏng, sa hình và lái trên đường; thiết bị DAT ghi đủ quãng đường và giờ lái."},
+      {"label": "Học ở trường", "span": "Tối đa 90 ngày", "text": "Lý thuyết, mô phỏng, sa hình và lái trên đường; thiết bị DAT ghi quãng đường và giờ lái trên đường."},
       {"label": "Kiểm tra cuối khóa", "text": "Trường kiểm tra lý thuyết, mô phỏng, sa hình, tiến lùi hình chữ chi và lái trên đường. Quá 1 năm chưa đạt thì phải học lại."},
       {"label": "Trường báo học xong", "span": "Trong 2 ngày làm việc", "text": "Trường cấp giấy xác nhận học xong và gửi danh sách lên Sở Xây dựng."},
       {"label": "Sở Xây dựng kiểm dữ liệu DAT", "span": "Tới 7 ngày", "text": "Sở đối chiếu quãng đường và giờ lái trên đường rồi đưa lên hệ thống, nên ngày thi sớm nhất có thể lùi vài ngày."},
@@ -42,10 +42,10 @@
         {"label": "Giấy tờ", "text": "Đơn đề nghị học lái xe theo mẫu. Người nước ngoài nộp thêm bản sao thẻ tạm trú, thẻ thường trú hoặc chứng minh thư ngoại giao, công vụ."},
         {"label": "Cách nộp", "text": "Nộp cho trường: trực tiếp, qua bưu chính hoặc trực tuyến."}
       ] },
-      { "title": "Học ở trường", "summary": "Một khóa không quá 90 ngày", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 4, 6", "items": [
-        {"label": "Số tự động", "text": "Ít nhất 196 giờ (60 giờ thực hành) và 950 km."},
-        {"label": "Số sàn", "text": "Ít nhất 228 giờ (76 giờ thực hành) và 1.050 km."},
-        {"label": "Thiết bị DAT", "text": "Gắn trên xe tập, ghi giờ và quãng đường bạn lái trên đường. Phải đủ số km và ít nhất một nửa số giờ trên đường mới được kiểm tra cuối khóa."},
+      { "title": "Học ở trường", "summary": "Một khóa không quá 90 ngày", "source": "Thông tư 14/2025/TT-BXD, sửa đổi bởi Thông tư 17/2026/TT-BXD, Điều 4, 6", "items": [
+        {"label": "Số tự động", "text": "Ít nhất 196 giờ: 136 giờ lý thuyết và 60 giờ thực hành (34 giờ trên sân, 24 giờ trên đường, 2 giờ cabin); 950 km, trong đó 710 km trên đường."},
+        {"label": "Số sàn", "text": "Ít nhất 228 giờ: 152 giờ lý thuyết và 76 giờ thực hành (34 giờ trên sân, 40 giờ trên đường, 2 giờ cabin); 1.050 km, trong đó 810 km trên đường."},
+        {"label": "Thiết bị DAT", "text": "Gắn trên xe tập, ghi giờ và quãng đường bạn lái trên đường. Phải lái đủ số km trên đường (số tự động 710 km, số sàn 810 km) và ít nhất một nửa số giờ trên đường (số tự động 12 giờ, số sàn 20 giờ) mới được kiểm tra cuối khóa."},
         {"label": "Học lý thuyết", "text": "Học tại trường, hoặc từ xa có hướng dẫn nếu trường tổ chức."},
         {"label": "Kiểm tra cuối khóa", "text": "Lý thuyết, mô phỏng, tiến lùi chữ chi, sa hình và đường trường. Quá 1 năm từ lần xét đầu mà chưa đạt thì phải học lại."}
       ] },

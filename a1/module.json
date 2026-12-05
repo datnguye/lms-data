@@ -17,7 +17,7 @@
       {"label": "Khai giảng", "text": "Trường gửi đăng ký khóa học của bạn ngay trong ngày khai giảng."},
       {"label": "Học", "span": "Tối đa 10 ngày", "text": "Học đủ giờ là hoàn thành, không có bài kiểm tra cuối khóa; lý thuyết có thể tự học."},
       {"label": "Nhận giấy xác nhận học xong", "text": "Trường cấp; giấy này cần cho hồ sơ dự thi."},
-      {"label": "Nộp hồ sơ dự thi", "span": "Ít nhất 7 ngày làm việc trước kỳ thi", "text": "Luật không bắt chờ 20 ngày sau khi học xong. Chờ bao lâu là tùy lịch kiểm tra cuối khóa của trường và lịch thi của Phòng CSGT, công bố trước ngày 20 của tháng trước."},
+      {"label": "Nộp hồ sơ dự thi", "span": "Ít nhất 7 ngày làm việc trước kỳ thi", "text": "Luật không bắt chờ 20 ngày sau khi học xong. Chờ bao lâu là tùy lịch thi của Phòng CSGT, công bố trước ngày 20 của tháng trước."},
       {"label": "Nhận lịch thi", "span": "Ít nhất 2 ngày làm việc trước kỳ thi", "text": "Phòng CSGT báo giờ và nơi thi. Đã báo lịch mà không đến thì mất phí."},
       {"label": "Thi sát hạch", "text": "Lý thuyết rồi thực hành trên sân; không thi đường trường. Đạt hết thì bằng điện tử được cấp trong 2 giờ sau khi kỳ thi kết thúc."}
     ],
