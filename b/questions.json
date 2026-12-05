@@ -10,7 +10,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Theo luật, phần của đường bộ dành cho xe đi lại gọi là phần đường xe chạy. Lề đường không thuộc phần này, và không có khái niệm “phần đường xe cơ giới” trong định nghĩa.",
+   "tip": "Xe chạy ở đâu thì đó là phần đường xe chạy.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 5"
+  }
  },
  {
   "id": 2,
@@ -23,7 +28,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Làn đường là một phần của phần đường xe chạy, chia theo chiều dọc và phải đủ rộng cho xe chạy an toàn. Chỉ “sử dụng cho xe chạy” thì chưa đủ, phải có đủ chiều rộng.",
+   "tip": "Làn đường: chia theo chiều dọc, đủ rộng để chạy an toàn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 6"
+  }
  },
  {
   "id": 3,
@@ -36,7 +46,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khổ giới hạn gồm cả chiều rộng và chiều cao, tính cả hàng hóa xếp trên xe, để xe đi qua an toàn. Hai ý còn lại chỉ nói một chiều (rộng hoặc cao) nên thiếu.",
+   "tip": "Khổ giới hạn = rộng và cao, tính cả hàng trên xe.",
+   "source": "Luật Đường bộ 2024, Điều 27 khoản 2"
+  }
  },
  {
   "id": 4,
@@ -49,7 +64,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dải phân cách dùng để tách hai chiều xe chạy, hoặc tách phần đường xe cơ giới với xe thô sơ, hoặc tách các loại xe khác nhau trên cùng một chiều. Nó không dùng để tách đường với hành lang an toàn.",
+   "tip": "Dải phân cách chia chiều đi hoặc chia loại xe.",
+   "source": "Luật Đường bộ 2024, Điều 24 khoản 7"
+  }
  },
  {
   "id": 5,
@@ -63,7 +83,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Theo luật, vạch kẻ đường là vạch chỉ sự phân chia làn đường, vị trí hoặc hướng đi, vị trí dừng lại. Cảnh báo nguy hiểm bằng âm thanh là việc của thiết bị âm thanh, còn thông tin về đường là việc của cột Km, cọc H.",
+   "tip": "Vạch kẻ đường: chia làn, chỉ hướng, chỉ chỗ dừng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 6"
+  }
  },
  {
   "id": 6,
@@ -76,7 +101,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người điều khiển phương tiện là người điều khiển xe cơ giới, xe thô sơ và xe máy chuyên dùng. Người hướng dẫn giao thông là người điều khiển giao thông, một khái niệm khác.",
+   "tip": "Điều khiển phương tiện là cầm lái xe, không phải chỉ đường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 9"
+  }
  },
  {
   "id": 7,
@@ -89,7 +119,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Luật gọi người điều khiển xe cơ giới là người lái xe. Người đi xe thô sơ hay xe máy chuyên dùng không được gọi là người lái xe.",
+   "tip": "Người lái xe = người lái xe cơ giới.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 9"
+  }
  },
  {
   "id": 8,
@@ -101,7 +136,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe cơ giới gồm xe ô tô, rơ moóc, sơ mi rơ moóc, xe chở người và chở hàng bốn bánh có gắn động cơ, xe mô tô, xe gắn máy và xe tương tự. Nhóm còn lại sai vì có xe đạp, xe đạp máy, xe đạp điện (là xe thô sơ) và máy kéo, xe máy chuyên dùng.",
+   "tip": "Xe đạp điện là xe thô sơ, máy kéo là xe máy chuyên dùng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 34 khoản 1"
+  }
  },
  {
   "id": 9,
@@ -114,7 +154,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe thô sơ gồm xe đạp, xe đạp máy (kể cả xe đạp điện), xe xích lô, xe lăn cho người khuyết tật, xe vật nuôi kéo và xe tương tự. Xe gắn máy, ô tô, máy kéo không phải xe thô sơ.",
+   "tip": "Xe đạp điện vẫn là xe thô sơ, xe gắn máy thì không.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 34 khoản 2"
+  }
  },
  {
   "id": 10,
@@ -127,7 +172,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phương tiện giao thông đường bộ gồm cả xe cơ giới, xe thô sơ, xe máy chuyên dùng và các loại xe tương tự, nên phải chọn cả hai ý.",
+   "tip": "Mọi loại xe đi trên đường đều là phương tiện.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 2"
+  }
  },
  {
   "id": 11,
@@ -140,7 +190,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người tham gia giao thông gồm người điều khiển, người được chở trên xe, người dẫn dắt vật nuôi và người đi bộ trên đường, nên cả hai ý đều đúng.",
+   "tip": "Ai có mặt trên đường, kể cả người đi bộ, đều là người tham gia giao thông.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 8"
+  }
  },
  {
   "id": 12,
@@ -153,7 +208,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người điều khiển phương tiện gồm người điều khiển xe cơ giới, xe thô sơ và xe máy chuyên dùng, nên cả hai ý đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 9"
+  }
  },
  {
   "id": 13,
@@ -166,7 +226,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người điều khiển giao thông là Cảnh sát giao thông và người được giao nhiệm vụ hướng dẫn giao thông. Người lái xe là người điều khiển phương tiện, khác hẳn.",
+   "tip": "Điều khiển giao thông là người đứng chỉ đường, không phải người cầm lái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 10"
+  }
  },
  {
   "id": 14,
@@ -179,7 +244,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Dừng xe là đứng yên tạm thời, chỉ đủ thời gian cho người lên xuống, xếp dỡ hàng, kiểm tra xe. Khi dừng không tắt máy, không rời vị trí lái, trừ khi xuống đóng mở cửa, xếp dỡ hàng, kiểm tra xe và đã dùng phanh đỗ.",
+   "tip": "Dừng là tạm thời và vẫn ngồi lái. Đỗ là không giới hạn thời gian.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 1"
+  }
  },
  {
   "id": 15,
@@ -191,7 +261,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đỗ xe là đứng yên không giới hạn thời gian. Chỉ được rời xe khi đã dùng phanh đỗ hoặc biện pháp an toàn khác; đỗ trên dốc phải đánh lái về phía lề và chèn bánh.",
+   "tip": "Đỗ là không giới hạn thời gian; trên dốc nhớ đánh lái vào lề và chèn bánh.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 2"
+  }
  },
  {
   "id": 16,
@@ -203,7 +278,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường cao tốc là một cấp kỹ thuật của đường bộ: chỉ cho một số loại xe đi, có dải phân cách hai chiều, không giao cùng mức với đường khác, chỉ ra vào ở điểm nhất định. Ý còn lại mô tả quốc lộ, không phải cao tốc.",
+   "tip": "Cao tốc: hai chiều tách riêng, không có ngã tư cùng mức.",
+   "source": "Luật Đường bộ 2024, Điều 44 khoản 1; Điều 8 khoản 1 điểm a"
+  }
  },
  {
   "id": 17,
@@ -215,7 +295,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Thiết bị an toàn cho trẻ em giữ trẻ ở tư thế ngồi hoặc nằm, hạn chế cơ thể trẻ di chuyển để giảm chấn thương khi va chạm hoặc xe giảm tốc đột ngột. Không có tư thế đứng, và thiết bị dùng cho lúc nguy hiểm chứ không phải lúc xe chạy bình thường.",
+   "tip": "Ghế trẻ em: ngồi hoặc nằm, giữ chặt khi va chạm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 2 khoản 13"
+  }
  },
  {
   "id": 18,
@@ -228,7 +313,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Theo chức năng phục vụ, đường bộ gồm đủ: đường chính, đường nhánh, đường gom, đường bên, đường dành cho giao thông công cộng, đường nội bộ, đường dành riêng cho người đi bộ, người đi xe đạp và đường khác. Hai ý còn lại thiếu đường bên hoặc đường nội bộ.",
+   "tip": "Chọn danh sách đủ cả “đường bên” và “đường nội bộ”.",
+   "source": "Luật Đường bộ 2024, Điều 9"
+  }
  },
  {
   "id": 19,
@@ -420,7 +510,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cải tạo trái phép, tua lại đồng hồ quãng đường, đục sửa số khung, số máy đều bị cấm. Cải tạo xe thành xe chở người phục vụ quốc phòng, an ninh là trường hợp được luật cho phép.",
+   "tip": "Quốc phòng, an ninh là ngoại lệ được phép.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 10 và khoản 11"
+  }
  },
  {
   "id": 30,
@@ -451,7 +546,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Sản xuất, sử dụng, mua, bán trái phép biển số xe là hành vi bị nghiêm cấm, không có ngoại lệ.",
+   "tip": "Biển số do nhà nước cấp, làm hay mua bán trái phép đều cấm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 17"
+  }
  },
  {
   "id": 32,
@@ -482,7 +582,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Biển báo hiệu đường bộ có năm nhóm: biển báo cấm, biển báo nguy hiểm, biển hiệu lệnh, biển chỉ dẫn và biển phụ.",
+   "tip": "Cấm, nguy hiểm, hiệu lệnh, chỉ dẫn, phụ: năm nhóm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 5"
+  }
  },
  {
   "id": 34,
@@ -533,7 +638,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": "036.webp"
+  "image": "036.webp",
+  "explain": {
+   "why": "Trong hình, Cảnh sát giao thông dang ngang hai tay. Khi đó người ở phía trước và phía sau phải dừng lại, người ở bên phải và bên trái được đi.",
+   "tip": "Dang tay ngang: trước và sau dừng, hai bên đi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 3 điểm b"
+  }
  },
  {
   "id": 37,
@@ -547,7 +657,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": "037.webp"
+  "image": "037.webp",
+  "explain": {
+   "why": "Trong hình, Cảnh sát giao thông giơ tay thẳng đứng. Hiệu lệnh này bắt người ở tất cả các hướng phải dừng lại; xe đã vào trong giao lộ thì đi tiếp cho hết.",
+   "tip": "Giơ tay thẳng đứng: mọi hướng dừng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 3 điểm a"
+  }
  },
  {
   "id": 38,
@@ -560,7 +675,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hiệu lệnh của người điều khiển giao thông đứng đầu thứ tự ưu tiên, trên cả đèn tín hiệu và biển báo. Khi trái nhau, làm theo người điều khiển giao thông.",
+   "tip": "Người điều khiển giao thông trước, rồi đèn, rồi biển, rồi vạch.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 2 điểm a"
+  }
  },
  {
   "id": 39,
@@ -573,7 +693,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi biển cố định và biển tạm thời cùng chỗ mà khác nghĩa, phải theo biển tạm thời, vì biển tạm thời phản ánh tình hình hiện tại của đường.",
+   "tip": "Biển tạm thời thắng biển cố định.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 12"
+  }
  },
  {
   "id": 40,
@@ -586,7 +711,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đèn vàng là phải dừng trước vạch dừng; chỉ được đi tiếp nếu đã ở trên hoặc qua vạch dừng. Vàng nhấp nháy thì được đi nhưng phải quan sát, giảm tốc hoặc dừng nhường người đi bộ và xe khác.",
+   "tip": "Đèn vàng không phải để tăng ga vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4 điểm b"
+  }
  },
  {
   "id": 41,
@@ -599,7 +729,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe phải chấp hành quy định về tốc độ, nghĩa là không được vượt quá tốc độ tối đa cho phép, dù đường vắng hay ban đêm.",
+   "tip": "Tốc độ tối đa không có ngoại lệ đường vắng hay ban đêm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 1"
+  }
  },
  {
   "id": 42,
@@ -611,7 +746,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trẻ dưới 10 tuổi và cao dưới 1,35 mét không được ngồi cùng hàng ghế với người lái, trừ xe chỉ có một hàng ghế; người lái phải dùng và hướng dẫn dùng thiết bị an toàn phù hợp cho trẻ.",
+   "tip": "Dưới 10 tuổi, dưới 1,35 mét: không ngồi ghế trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 3"
+  }
  },
  {
   "id": 43,
@@ -624,7 +764,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe đi chậm hơn phải đi về bên phải theo chiều đi của mình, để xe nhanh hơn đi bên trái và vượt.",
+   "tip": "Chậm thì đi bên phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 1"
+  }
  },
  {
   "id": 44,
@@ -637,7 +782,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên một chiều đường có vạch phân làn, xe thô sơ đi làn bên phải trong cùng, còn xe cơ giới và xe máy chuyên dùng đi làn bên trái.",
+   "tip": "Xe thô sơ sát phải, xe cơ giới bên trái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 3"
+  }
  },
  {
   "id": 45,
@@ -651,7 +801,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi xe sau xin vượt và đủ điều kiện an toàn, xe trước phải giảm tốc, bật tín hiệu rẽ phải và đi sát bên phải cho đến khi xe sau vượt qua.",
+   "tip": "Cho vượt: giảm tốc, xi nhan phải, nép phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 4"
+  }
  },
  {
   "id": 46,
@@ -663,7 +818,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Vượt xe là khi mỗi chiều chỉ có một làn cho xe cơ giới, xe sau sang bên trái để lên trước xe trước. Đường có từ hai làn cùng chiều thì việc lên trước theo quy tắc sử dụng làn đường, không gọi là vượt xe.",
+   "tip": "Vượt xe: một làn mỗi chiều, lấn sang trái để lên trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 1"
+  }
  },
  {
   "id": 47,
@@ -712,7 +872,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được dùng còi từ 22 giờ đến 05 giờ sáng hôm sau trong khu đông dân cư và khu vực khám chữa bệnh, trừ xe ưu tiên. Vậy chỉ được dùng còi từ 05 giờ đến 22 giờ.",
+   "tip": "Trong khu dân cư, từ 22 giờ đến 5 giờ sáng: im còi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 21 khoản 2"
+  }
  },
  {
   "id": 50,
@@ -725,7 +890,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Còi chỉ được dùng để báo hiệu khi có tình huống có thể mất an toàn hoặc báo hiệu chuẩn bị vượt xe. Dùng còi ban đêm trong khu đông dân cư là bị cấm.",
+   "tip": "Còi chỉ để cảnh báo nguy hiểm và xin vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 21 khoản 1"
+  }
  },
  {
   "id": 51,
@@ -738,7 +908,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đi qua khu đông dân cư có đèn đường đang sáng thì phải tắt đèn chiếu xa, chỉ bật đèn chiếu gần, để không làm chói người khác.",
+   "tip": "Phố có đèn đường: chỉ đèn cốt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 20 khoản 2 điểm b"
+  }
  },
  {
   "id": 52,
@@ -786,7 +961,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Luật cấm quay đầu xe ở tất cả các nơi nêu trong cả hai ý: phần đường cho người đi bộ, cầu, gầm cầu vượt, ngầm, đường ngang đường sắt, đường hẹp, dốc, cong khuất, cao tốc, hầm và đường một chiều.",
+   "tip": "Nơi khuất tầm nhìn, hẹp, dốc, cao tốc, hầm, một chiều: không quay đầu.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 4"
+  }
  },
  {
   "id": 55,
@@ -818,7 +998,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trước khi chuyển hướng phải làm đủ: quan sát, giữ khoảng cách với xe sau, giảm tốc, bật tín hiệu, chuyển dần sang làn gần hướng rẽ, và chỉ rẽ khi an toàn.",
+   "tip": "Nhìn, giảm tốc, xi nhan, vào làn, rồi mới rẽ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 57,
@@ -831,7 +1016,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi chuyển làn phải có tín hiệu báo trước, tức là bật đèn báo rẽ trước khi đổi làn để xe khác kịp biết.",
+   "tip": "Xi nhan trước, chuyển làn sau.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 2"
+  }
  },
  {
   "id": 58,
@@ -863,7 +1053,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm dừng, đỗ trên miệng cống, miệng hầm điện thoại, điện cao thế, chỗ xe chữa cháy lấy nước, và cả trong phạm vi an toàn đường sắt, nên cả hai ý đều đúng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 4 điểm m và điểm o"
+  }
  },
  {
   "id": 60,
@@ -877,7 +1072,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên đường phố, dừng đỗ sát lề hoặc vỉa hè bên phải, bánh xe gần nhất không cách lề quá 0,25 mét.",
+   "tip": "Dừng đỗ trong phố: cách lề không quá 0,25 mét.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 6"
+  }
  },
  {
   "id": 61,
@@ -891,7 +1091,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được dừng, đỗ cách xe ô tô đang đỗ ngược chiều dưới 20 mét trên đường phố hẹp, nên tối thiểu là 20 mét.",
+   "tip": "Phố hẹp 20 mét, đường một làn mỗi chiều 40 mét.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 4 điểm e"
+  }
  },
  {
   "id": 62,
@@ -904,7 +1109,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm dừng, đỗ song song với xe khác đang dừng đỗ, trên đường cong hoặc gần đầu dốc khuất tầm nhìn, và bên trái đường một chiều. Lề rộng hoặc khu đất ngoài phần đường xe chạy lại chính là nơi được dừng đỗ.",
+   "tip": "Lề rộng là chỗ nên dừng, không phải chỗ cấm.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18 khoản 4 điểm a, điểm b, điểm đ và khoản 5"
+  }
  },
  {
   "id": 63,
@@ -1028,7 +1238,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe mô tô hai bánh, xe gắn máy chỉ được chở một người; được chở tối đa hai người khi chở người bệnh đi cấp cứu, áp giải người vi phạm, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật. Người say rượu hay dùng ma túy không thuộc các trường hợp này.",
+   "tip": "Chở hai người chỉ khi cấp cứu, áp giải, trẻ dưới 12 tuổi, người già yếu hoặc khuyết tật.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 1"
+  }
  },
  {
   "id": 70,
@@ -1134,7 +1349,12 @@
   ],
   "answer": 4,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người được chở không đội mũ bảo hiểm hoặc không cài quai thì chính họ bị phạt, và người lái cũng bị phạt vì chở người không đội mũ. Vì vậy cả hai đều bị xử phạt.",
+   "tip": "Không mũ bảo hiểm: người ngồi sau bị phạt, người lái cũng bị phạt.",
+   "source": "Nghị định 168/2024/NĐ-CP, Điều 7 khoản 2 điểm i và Điều 12 khoản 5 điểm b"
+  }
  },
  {
   "id": 76,
@@ -1147,7 +1367,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe mô tô phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng cách mọi lúc, không dùng ô, thiết bị âm thanh (trừ máy trợ thính) và không cầm điện thoại khi xe đang chạy.",
+   "tip": "Lên xe là đội mũ, cài quai; tay chỉ để lái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 2, khoản 3 điểm c; Điều 9 khoản 6"
+  }
  },
  {
   "id": 77,
@@ -1160,7 +1385,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi xuống phà, xe cơ giới và xe máy chuyên dùng xuống trước, xe thô sơ và người đi bộ xuống sau. Khi lên bến thì ngược lại, người đi bộ lên trước.",
+   "tip": "Xuống phà: xe máy móc trước. Lên bờ: người đi bộ trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 23 khoản 3 điểm b"
+  }
  },
  {
   "id": 78,
@@ -1173,7 +1403,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên đường nhiều làn cùng chiều, phải đi trong một làn, chỉ chuyển làn ở nơi cho phép, mỗi lần sang một làn liền kề, có tín hiệu báo trước và quan sát đủ trước, sau, hai bên.",
+   "tip": "Mỗi lần chỉ sang một làn liền kề, có xi nhan.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 2"
+  }
  },
  {
   "id": 79,
@@ -1186,7 +1421,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trên một chiều đường có vạch phân làn, xe thô sơ đi làn bên phải trong cùng, xe cơ giới và xe máy chuyên dùng đi làn bên trái.",
+   "tip": "Xe thô sơ sát phải, xe cơ giới bên trái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13 khoản 3"
+  }
  },
  {
   "id": 80,
@@ -1199,7 +1439,12 @@
   ],
   "answer": 3,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trong đô thị và khu đông dân cư từ 22 giờ đến 05 giờ sáng hôm sau, xin vượt chỉ được báo hiệu bằng đèn, không dùng còi để khỏi làm ồn.",
+   "tip": "Ban đêm trong phố: xin vượt bằng đèn, không bằng còi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 5"
+  }
  },
  {
   "id": 81,
@@ -1212,7 +1457,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi xe sau xin vượt và đủ điều kiện an toàn, xe trước phải giảm tốc, bật tín hiệu rẽ phải và đi sát bên phải cho đến khi xe sau vượt qua, không được cản trở.",
+   "tip": "Cho vượt: giảm tốc, xi nhan phải, nép phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 4"
+  }
  },
  {
   "id": 82,
@@ -1225,7 +1475,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi không đủ điều kiện an toàn để cho vượt, xe trước bật tín hiệu rẽ trái để báo cho xe sau biết là chưa được vượt.",
+   "tip": "Xi nhan phải: mời vượt. Xi nhan trái: chưa được vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 4"
+  }
  },
  {
   "id": 83,
@@ -1238,7 +1493,12 @@
   ],
   "answer": 1,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi chuyển hướng, người lái xe phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều và chỉ rẽ khi không gây trở ngại hay nguy hiểm cho ai. Rẽ nhanh hay bắt người khác dừng đều sai.",
+   "tip": "Rẽ thì nhường: người đi bộ, xe thô sơ, xe ngược chiều.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 3"
+  }
  },
  {
   "id": 84,
@@ -1251,7 +1511,12 @@
   ],
   "answer": 2,
   "critical": false,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trước khi chuyển hướng phải quan sát, giữ khoảng cách với xe sau, giảm tốc, bật tín hiệu suốt quá trình rẽ, chuyển dần sang làn gần hướng rẽ và chỉ rẽ khi an toàn. Tăng tốc hay rẽ ngay khi chỉ nhìn gương là sai.",
+   "tip": "Nhìn, giảm tốc, xi nhan, vào làn, rồi mới rẽ.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2"
+  }
  },
  {
   "id": 85,
