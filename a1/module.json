@@ -1,17 +1,74 @@
 {
   "order": 2,
-  "art": "motorbike",
   "name": "Thi sát hạch bằng lái xe máy hạng A1",
   "short": "Hạng A1 (xe máy)",
   "summary": "Bộ 250 câu hỏi lý thuyết hạng A1 và A, chọn từ bộ 600 câu chính thức (Cục CSGT, áp dụng từ 01/06/2025), và đề thi thử theo cấu trúc sát hạch hạng A1.",
   "source": "250 câu hỏi dùng cho sát hạch lái xe mô tô hạng A1, A theo Công văn 2262/CSGT-P5 Phụ lục 1, nguyên văn từ bộ 600 câu hỏi của Cục Cảnh sát giao thông (2025)",
   "chapters": [
-    { "id": 1, "short": "Quy tắc GTĐB", "name": "Quy định chung và quy tắc giao thông đường bộ" },
+    { "id": 1, "short": "Quy tắc giao thông", "name": "Quy định chung và quy tắc giao thông đường bộ" },
     { "id": 2, "short": "Văn hóa, đạo đức", "name": "Văn hóa giao thông, đạo đức người lái xe" },
     { "id": 3, "short": "Kỹ thuật lái", "name": "Kỹ thuật lái xe" },
-    { "id": 4, "short": "Biển báo", "name": "Báo hiệu đường bộ" },
-    { "id": 5, "short": "Sa hình", "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông" }
+    { "id": 4, "short": "Biển báo", "name": "Báo hiệu đường bộ", "groups": [{"id":"prohibitory","short":"Cấm","name":"Biển báo cấm"},{"id":"warning","short":"Nguy hiểm","name":"Biển báo nguy hiểm và cảnh báo"},{"id":"mandatory","short":"Hiệu lệnh","name":"Biển hiệu lệnh"},{"id":"guide","short":"Chỉ dẫn","name":"Biển chỉ dẫn"},{"id":"marking","short":"Vạch kẻ đường","name":"Vạch kẻ đường"}] },
+    { "id": 5, "short": "Thế sa hình", "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông" }
   ],
+  "journey": {
+    "checked": "2026-12-05",
+    "steps": [
+      { "title": "Kiểm tra điều kiện", "summary": "Đủ 18 tuổi và đủ sức khỏe", "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57, 59; Thông tư 36/2024/TT-BYT; Thông tư 108/2026/TT-BCA, Điều 16", "items": [
+        {"label": "Tuổi", "text": "Đủ 18 tuổi tính đến ngày thi."},
+        {"label": "Lái được xe gì", "text": "Mô tô hai bánh đến 125 cm³ hoặc động cơ điện đến 11 kW."},
+        {"label": "Khám sức khỏe", "text": "Khám ở cơ sở y tế đủ điều kiện, theo mẫu cho người lái xe, có xét nghiệm ma túy. Giấy có giá trị 12 tháng và phải còn hạn khi nộp hồ sơ thi. Hồ sơ thi dùng bản điện tử, nên hỏi cơ sở khám có gửi bản điện tử không."}
+      ] },
+      { "title": "Chọn trường", "summary": "Kiểm tra giấy phép và đọc hợp đồng trước khi đóng tiền", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 30; Nghị định 94/2026/NĐ-CP", "items": [
+        {"label": "Trường hợp pháp", "text": "Cơ sở dạy A1 phải gửi phương án đào tạo đến Sở Xây dựng trước khi dạy."},
+        {"label": "Tự kiểm tra", "text": "Tìm danh sách cơ sở đào tạo lái xe trên trang của Sở Xây dựng tỉnh, xem trường có được dạy hạng bạn học không."},
+        {"label": "Học phí", "text": "Trường phải công khai học phí trên trang của trường. So vài trường, hỏi rõ đã gồm phí thi và tiền thuê xe tập thêm chưa."},
+        {"label": "Hợp đồng", "text": "Phải ghi hạng bằng, nơi học, ngày học xong, học phí và cách đóng, mức bồi thường, cách thanh lý. Đọc kỹ phần nghỉ giữa chừng và chuyển trường."},
+        {"label": "Tránh xa", "text": "Lời hứa «bao đậu», «thi hộ», «không cần thi», hoặc đòi chuyển tiền cọc cho cá nhân. Không ai can thiệp được kết quả thi."}
+      ] },
+      { "title": "Nộp hồ sơ học", "summary": "Một đơn đề nghị học lái xe", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 14", "items": [
+        {"label": "Giấy tờ", "text": "Đơn đề nghị học lái xe theo mẫu. Người nước ngoài nộp thêm bản sao thẻ tạm trú, thẻ thường trú hoặc chứng minh thư ngoại giao, công vụ."},
+        {"label": "Cách nộp", "text": "Nộp cho trường: trực tiếp, qua bưu chính hoặc trực tuyến."}
+      ] },
+      { "title": "Học", "summary": "Một khóa không quá 10 ngày", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 4, 5", "items": [
+        {"label": "Giờ học", "text": "Ít nhất 12 giờ: 9 giờ lý thuyết và 3 giờ thực hành. Không quy định số km."},
+        {"label": "Tự học lý thuyết", "text": "Được, nhưng vẫn phải đăng ký ở cơ sở đào tạo. Thực hành phải học tại cơ sở."},
+        {"label": "Cuối khóa", "text": "Không có bài kiểm tra, học đủ giờ là hoàn thành."}
+      ] },
+      { "title": "Đăng ký thi", "summary": "Trường nộp giúp, hoặc bạn tự nộp", "source": "Thông tư 108/2026/TT-BCA, Điều 9, 16, 19; Thông tư 154/2025/TT-BTC", "items": [
+        {"label": "Ai nộp", "text": "Trường nộp cho cả lớp, hoặc bạn tự nộp trên Cổng Dịch vụ công quốc gia hay VNeID, ít nhất 7 ngày làm việc trước kỳ thi."},
+        {"label": "Hồ sơ", "text": "Giấy xác nhận học xong khóa và giấy khám sức khỏe còn hạn. Thi lại thì thêm biên bản kỳ trước."},
+        {"label": "Phí thi", "text": "Lý thuyết 60.000, thực hành 70.000 đồng, tính mỗi lần thi. Cả hai là 130.000 đồng."},
+        {"label": "Phạt nguội", "text": "Còn vi phạm giao thông chưa xử lý xong thì chưa được thi. Kiểm tra trước khi đăng ký."},
+        {"label": "Lịch thi", "text": "Bạn được báo giờ và nơi thi trước ít nhất 2 ngày làm việc. Đã báo lịch mà không đến thì mất phí."}
+      ] },
+      { "title": "Thi lý thuyết", "summary": "Phần 1/2, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 4, 12", "items": [
+        {"label": "Được miễn", "text": "Đã có bằng ô tô còn hiệu lực thì không phải thi phần này."},
+        {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2026-12-31"},
+        {"label": "Nhận diện", "text": "Nhận diện bằng thiết bị định danh điện tử. Hỏi trung tâm trước xem cần mang gì.", "from": "2027-01-01"},
+        {"label": "Điện thoại", "text": "Mang điện thoại hay tài liệu vào phòng thi hoặc lên xe thi là bị đình chỉ, hủy kết quả."},
+        {"label": "Nếu trượt", "text": "Dừng ở đây, chưa được thi thực hành. Đăng ký thi lại ở kỳ khác."},
+        {"label": "Nếu đạt", "text": "Kết quả được giữ 1 năm."}
+      ] },
+      { "title": "Thi thực hành", "summary": "Phần 2/2, lái trên sân", "source": "Thông tư 12/2025/TT-BCA, Phụ lục II; Thông tư 108/2026/TT-BCA, Phụ lục I, Điều 42", "items": [
+        {"label": "Làm gì", "text": "Lái 4 bài trong 10 phút: hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề.", "until": "2027-02-28"},
+        {"label": "Làm gì", "text": "Lái 4 bài trong 3 phút: hình số 8, vạch đường thẳng, đường có vạch cản, đường gồ ghề. Phải bật, tắt xi nhan đúng chỗ.", "from": "2027-03-01"},
+        {"label": "Bài thêm", "text": "Bài thực hành số 2: 11 tình huống giả định trên sân trong 5 phút, đạt từ 80/100.", "from": "2028-01-01"},
+        {"label": "Đạt khi", "text": "Còn từ 80/100 điểm."},
+        {"label": "Trừ 5 điểm mỗi lần", "text": "Chạm chân xuống đất, đè vạch, chết máy.", "until": "2027-02-28"},
+        {"label": "Trượt ngay khi", "text": "Đi sai trình tự, cả hai bánh ra ngoài hình, đổ xe hoặc không hoàn thành bài."},
+        {"label": "Cũng trượt ngay khi", "text": "Không ngoái đầu quan sát trước khi xuất phát, không đội mũ bảo hiểm hoặc không cài quai đúng cách.", "from": "2027-03-01"},
+        {"label": "Thi lại từ 01/03/2027", "text": "Phần còn nợ phải thi theo luật mới, kể cả khi lần đầu bạn thi theo luật cũ."}
+      ] },
+      { "title": "Nhận bằng", "summary": "Bản điện tử trước, thẻ nhựa sau", "source": "Thông tư 108/2026/TT-BCA, Điều 19; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57, 58; Thông tư 154/2025/TT-BTC", "items": [
+        {"label": "Bằng điện tử", "text": "Theo thông tư, được cấp trong 2 giờ sau khi kỳ thi kết thúc."},
+        {"label": "Lệ phí cấp bằng", "text": "115.000 đồng."},
+        {"label": "Thẻ nhựa", "text": "Nhận trong 3,5 ngày làm việc, tại Phòng Cảnh sát giao thông, qua trường, trung tâm sát hạch hoặc bưu chính."},
+        {"label": "Thời hạn", "text": "Bằng A1 không có thời hạn."},
+        {"label": "12 điểm", "text": "Vi phạm bị trừ điểm. Còn điểm và 12 tháng không bị trừ thêm thì phục hồi đủ 12. Hết điểm thì không được lái, ít nhất 6 tháng sau mới được kiểm tra lại."}
+      ] }
+    ]
+  },
   "rules": [
     {
       "id": "tt12-2025",
@@ -40,7 +97,8 @@
       "minutes": 27,
       "passMark": 36,
       "criticalFails": false,
-      "draw": null
+      "provisional": true,
+      "draw": [{"chapter": 1, "count": 14}, {"chapter": 2, "count": 2}, {"chapter": 3, "count": 2}, {"chapter": 4, "count": 13}, {"chapter": 5, "count": 9}]
     }
   ],
   "simulator": null

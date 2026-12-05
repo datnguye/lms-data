@@ -241,7 +241,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm rải vật sắc nhọn, đổ chất gây trơn trượt trên đường bộ.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 20"
+  }
  },
  {
   "id": 20,
@@ -254,7 +259,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm đưa xe không bảo đảm quy định về an toàn kỹ thuật và bảo vệ môi trường, hoặc không đủ điều kiện, ra tham gia giao thông.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 8"
+  }
  },
  {
   "id": 21,
@@ -267,7 +277,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm đua xe và tổ chức đua xe trái phép, nên cuộc đua chỉ hợp pháp khi được cơ quan có thẩm quyền cho phép.",
+   "tip": "Đua xe hợp pháp luôn cần giấy phép.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 5"
+  }
  },
  {
   "id": 22,
@@ -279,7 +294,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đua xe trái phép bị xử phạt hành chính, như tịch thu xe. Gây thiệt hại đến mức luật định hoặc tái phạm thì bị xử lý hình sự.",
+   "tip": null,
+   "source": "Nghị định 168/2024/NĐ-CP, Điều 35 khoản 3 và khoản 4; Bộ luật Hình sự 2015, Điều 266"
+  }
  },
  {
   "id": 23,
@@ -292,7 +312,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Lái ô tô khi trong cơ thể có chất ma túy vừa bị phạt tiền, vừa bị tước giấy phép lái xe.",
+   "tip": null,
+   "source": "Nghị định 168/2024/NĐ-CP, Điều 6 khoản 11 điểm c và khoản 15 điểm c"
+  }
  },
  {
   "id": 24,
@@ -305,7 +330,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm lái xe khi trong máu hoặc hơi thở có nồng độ cồn, không có mức tối thiểu được phép.",
+   "tip": "Đã uống thì không lái. Không có mức \"một chút\".",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 2"
+  }
  },
  {
   "id": 25,
@@ -318,7 +348,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Có nồng độ cồn là bị phạt tiền, dù ở mức nào. Mức cao nhất còn bị tước giấy phép lái xe, nên đáp án viết \"có thể\".",
+   "tip": null,
+   "source": "Nghị định 168/2024/NĐ-CP, Điều 6 khoản 6 điểm c, khoản 9 điểm a, khoản 11 điểm a và khoản 15 điểm c"
+  }
  },
  {
   "id": 26,
@@ -331,7 +366,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm điều khiển phương tiện giao thông khi trong máu hoặc hơi thở có nồng độ cồn. Lệnh cấm áp dụng cho người điều khiển, không áp dụng cho người được chở.",
+   "tip": "Cấm người cầm lái, không cấm người ngồi sau.",
+   "source": "Luật Phòng, chống tác hại của rượu, bia 2019, Điều 5 khoản 6"
+  }
  },
  {
   "id": 27,
@@ -345,7 +385,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm giao xe cơ giới cho người không đủ điều kiện lái. Người lái phải đủ tuổi và có giấy phép lái xe còn điểm, còn hiệu lực.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 7 và Điều 56 khoản 1"
+  }
  },
  {
   "id": 28,
@@ -358,7 +403,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm lạng lách, đánh võng, rú ga liên tục; cấm chống đối hoặc không chấp hành hiệu lệnh, yêu cầu kiểm tra của người thi hành công vụ.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 4 và khoản 5"
+  }
  },
  {
   "id": 29,
@@ -383,7 +433,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm lắp, dùng thiết bị âm thanh, ánh sáng gây mất trật tự, an toàn giao thông; cấm cản trở hoặc ném vật vào người, xe đang đi trên đường.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 16 và khoản 21"
+  }
  },
  {
   "id": 31,
@@ -409,7 +464,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm điều khiển xe lạng lách, đánh võng, rú ga liên tục.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 5"
+  }
  },
  {
   "id": 33,
@@ -435,7 +495,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Tại nơi có vạch dành cho người đi bộ hoặc có người đi bộ, xe lăn đang qua đường, người lái phải quan sát, giảm tốc độ hoặc dừng lại.",
+   "tip": "Có người đi bộ: nhìn, giảm, dừng. Đáp án bắt đầu bằng \"Quan sát\" và có \"dừng lại\" là đúng.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm a"
+  }
  },
  {
   "id": 35,
@@ -449,7 +514,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải quan sát, giảm tốc độ hoặc dừng lại ở đường hẹp, đường vòng, đèo dốc, cầu cống hẹp, hầm và khi thời tiết xấu, mặt đường trơn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm d, điểm đ và điểm m"
+  }
  },
  {
   "id": 36,
@@ -606,7 +676,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được vượt xe trên cầu hẹp có một làn đường và ở đường cong có tầm nhìn bị hạn chế.",
+   "tip": "Cầu hẹp một làn hoặc đường cong khuất tầm nhìn thì không vượt, dù vắng hay vội.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 6 điểm b và điểm c"
+  }
  },
  {
   "id": 48,
@@ -619,7 +694,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe xin vượt phải báo hiệu bằng cách nháy đèn chiếu sáng phía trước hoặc bấm còi.",
+   "tip": "Xin vượt: nháy đèn hoặc bấm còi. Trong khu đông dân cư từ 22 giờ đến 5 giờ chỉ nháy đèn.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 5"
+  }
  },
  {
   "id": 49,
@@ -670,7 +750,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm dùng tay cầm và sử dụng điện thoại hoặc thiết bị điện tử khác khi đang lái xe di chuyển trên đường.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 6"
+  }
  },
  {
   "id": 53,
@@ -683,7 +768,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được vượt xe trên cầu hẹp có một làn đường, nơi đường giao nhau, nơi giao cùng mức với đường sắt và khi gặp xe ưu tiên.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 6 điểm b, điểm đ và điểm g"
+  }
  },
  {
   "id": 54,
@@ -709,7 +799,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được quay đầu xe ở phần đường dành cho người đi bộ, trên cầu, đầu cầu, đường cao tốc, nơi giao cùng mức với đường sắt, đường hẹp, đường dốc.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 4"
+  }
  },
  {
   "id": 56,
@@ -750,7 +845,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được lùi xe ở đường một chiều, khu vực cấm dừng, phần đường cho người đi bộ, nơi giao nhau, nơi khuất tầm nhìn, trong hầm và trên cao tốc.",
+   "tip": "Chỗ nào không thấy rõ phía sau hoặc xe khác chạy nhanh thì không lùi.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 16 khoản 2"
+  }
  },
  {
   "id": 59,
@@ -818,7 +918,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe mô tô, xe gắn máy không được dùng xe để kéo, đẩy xe khác hoặc vật khác.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 3 điểm đ"
+  }
  },
  {
   "id": 64,
@@ -830,7 +935,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe mô tô, xe gắn máy không được buông cả hai tay, đứng hoặc nằm trên xe, quệt chân chống xuống đường khi xe đang chạy.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 3 điểm d và điểm e"
+  }
  },
  {
   "id": 65,
@@ -844,7 +954,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe mô tô, xe gắn máy không được buông cả hai tay, kéo đẩy xe khác, quệt chân chống xuống đường khi xe đang chạy.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 3 điểm d, điểm đ và điểm e"
+  }
  },
  {
   "id": 66,
@@ -858,7 +973,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người ngồi trên xe mô tô, xe gắn máy không được mang, vác vật cồng kềnh và không được bám, kéo hoặc đẩy phương tiện khác.",
+   "tip": "Câu hỏi về người được chở: cấm cầm điện thoại chỉ áp dụng cho người lái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 4 điểm a và điểm c"
+  }
  },
  {
   "id": 67,
@@ -872,7 +992,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người ngồi trên xe mô tô, xe gắn máy không được bám, kéo hoặc đẩy phương tiện khác, không có ngoại lệ khi xe hỏng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 4 điểm c"
+  }
  },
  {
   "id": 68,
@@ -885,7 +1010,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cả người lái và người được chở phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 2"
+  }
  },
  {
   "id": 69,
@@ -912,7 +1042,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Luật cấm người lái xe mô tô, xe gắn máy làm tất cả các hành vi nêu trong ba ý.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 3 điểm a, điểm d, điểm đ và điểm e"
+  }
  },
  {
   "id": 71,
@@ -925,7 +1060,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe mô tô, xe gắn máy không được đi dàn hàng ngang, đi vào phần đường của người đi bộ và phương tiện khác, dùng ô hoặc thiết bị âm thanh (trừ thiết bị trợ thính).",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 3 điểm a, điểm b và điểm c"
+  }
  },
  {
   "id": 72,
@@ -938,7 +1078,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người lái xe mô tô, xe gắn máy không được đi dàn hàng ngang và không được đi vào phần đường dành cho người đi bộ.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 3 điểm a và điểm b"
+  }
  },
  {
   "id": 73,
@@ -952,7 +1097,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người ngồi trên xe mô tô, xe gắn máy không được sử dụng ô.",
+   "tip": "Xe máy thì không dùng ô, mưa hay nắng, lái hay ngồi sau.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 4 điểm b"
+  }
  },
  {
   "id": 74,
@@ -965,7 +1115,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Người ngồi trên xe mô tô không được bám, kéo hoặc đẩy phương tiện khác, kể cả xe đạp.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 33 khoản 4 điểm c"
+  }
  },
  {
   "id": 75,
@@ -1109,7 +1264,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi lùi xe phải quan sát hai bên và phía sau, có tín hiệu lùi và chỉ lùi khi bảo đảm an toàn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 16 khoản 1"
+  }
  },
  {
   "id": 86,
@@ -1122,7 +1282,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Không được lùi xe ở nơi tầm nhìn bị che khuất.",
+   "tip": "Khuất tầm nhìn: không lùi. \"Lùi chậm\" cũng sai.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 16 khoản 2"
+  }
  },
  {
   "id": 87,
@@ -1135,7 +1300,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Hai xe đi ngược chiều tránh nhau trên đường không phân chia hai chiều thì phải giảm tốc độ và cho xe đi về bên phải theo chiều của mình.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 17 khoản 1"
+  }
  },
  {
   "id": 88,
@@ -1149,7 +1319,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe ở gần chỗ tránh hơn, xe xuống dốc và xe có chướng ngại vật phía trước phải nhường đường cho xe đi ngược chiều.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 17 khoản 2"
+  }
  },
  {
   "id": 89,
@@ -1162,7 +1337,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe xuống dốc phải nhường đường cho xe lên dốc.",
+   "tip": "Xuống dốc nhường lên dốc.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 17 khoản 2 điểm b"
+  }
  },
  {
   "id": 90,
@@ -1175,7 +1355,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải quan sát, giảm tốc độ hoặc dừng lại ở đường vòng và nơi tầm nhìn bị hạn chế.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm c và điểm d"
+  }
  },
  {
   "id": 91,
@@ -1188,7 +1373,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe trên đường ưu tiên hoặc đường chính từ bất kỳ hướng nào tới.",
+   "tip": "Đường chính đi trước, bất kể từ hướng nào.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 92,
@@ -1201,7 +1391,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Nơi có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đến từ bên trái.",
+   "tip": "Vòng xuyến nhường trái. Không có vòng xuyến nhường phải.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 3"
+  }
  },
  {
   "id": 93,
@@ -1214,7 +1409,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Nơi đường giao nhau không có báo hiệu đi theo vòng xuyến, phải nhường đường cho xe đến từ bên phải.",
+   "tip": "Không có vòng xuyến nhường phải. Vòng xuyến nhường trái.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2"
+  }
  },
  {
   "id": 94,
@@ -1267,7 +1467,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe công an chỉ là xe ưu tiên khi đi làm nhiệm vụ khẩn cấp và có tín hiệu ưu tiên. Xe không phát tín hiệu thì được vượt theo điều kiện an toàn thông thường.",
+   "tip": "Không phát tín hiệu ưu tiên thì coi như xe thường.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 1, khoản 3 và Điều 14 khoản 3"
+  }
  },
  {
   "id": 98,
@@ -1281,7 +1486,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Xe cứu thương đi làm nhiệm vụ cấp cứu là xe ưu tiên, và không được vượt khi gặp xe ưu tiên.",
+   "tip": "Đang phát tín hiệu ưu tiên thì không vượt.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 14 khoản 6 điểm g và Điều 27 khoản 1"
+  }
  },
  {
   "id": 99,
@@ -1334,7 +1544,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi nhân viên gác chắn ra hiệu lệnh, đèn đỏ nhấp nháy, chuông kêu hoặc chắn đang dịch chuyển hay đã đóng, phải dừng bên phải đường, trước vạch dừng.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24 khoản 1"
+  }
  },
  {
   "id": 103,
@@ -1530,7 +1745,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trước khi nhập làn cao tốc phải có tín hiệu xin vào, nhường đường, giữ khoảng cách an toàn và chạy trên làn tăng tốc nếu có.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 25 khoản 1 điểm a"
+  }
  },
  {
   "id": 118,
@@ -2138,7 +2358,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải quan sát, giảm tốc độ hoặc dừng lại khi có báo hiệu cảnh báo nguy hiểm trên đường.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm b"
+  }
  },
  {
   "id": 164,
@@ -2165,7 +2390,12 @@
   ],
   "answer": 4,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải quan sát, giảm tốc độ hoặc dừng lại ở nơi người đi bộ qua đường, nơi giao nhau, đường hẹp, đèo dốc và khu vực đông người.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm a, điểm d và điểm e"
+  }
  },
  {
   "id": 166,
@@ -2190,7 +2420,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải quan sát, giảm tốc độ hoặc dừng lại ở điểm dừng, đỗ xe trên đường có khách đang lên, xuống xe.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm i"
+  }
  },
  {
   "id": 168,
@@ -2582,7 +2817,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm bỏ trốn sau khi gây tai nạn để trốn tránh trách nhiệm và cấm cố ý không cứu giúp người bị nạn khi có điều kiện.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 26"
+  }
  },
  {
   "id": 198,
@@ -2596,7 +2836,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Tại nơi có vạch dành cho người đi bộ, người lái phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm a"
+  }
  },
  {
   "id": 199,
@@ -2703,7 +2948,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Giữ tay ga thì động cơ còn ghì xe lại. Dùng cả hai phanh để xe chậm đều, không trượt. Tắt máy là mất lực ghì đó.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 207,
@@ -2815,7 +3065,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Phải quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn ở đường vòng, đường quanh co.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm d"
+  }
  },
  {
   "id": 216,
@@ -2955,7 +3210,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Đường trơn thì bánh xe bám kém. Đánh lái ngoặt hoặc phanh gấp làm bánh trượt, xe mất lái.",
+   "tip": "Đường trơn: mọi thao tác đều nhẹ và đều.",
+   "source": null
+  }
  },
  {
   "id": 227,
@@ -3063,7 +3323,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trước khi mở cửa phải quan sát phía trước, phía sau và bên phía mở cửa, thấy an toàn mới được mở cửa và ra khỏi xe.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 19 khoản 2"
+  }
  },
  {
   "id": 235,
@@ -3206,7 +3471,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Trời mưa phải quan sát, giảm tốc độ hoặc dừng lại, và phải bật đèn chiếu sáng phía trước khi mưa làm hạn chế tầm nhìn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm m và Điều 20 khoản 1"
+  }
  },
  {
   "id": 246,
@@ -3219,7 +3489,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi lùi xe phải quan sát hai bên và phía sau, có tín hiệu lùi và chỉ lùi khi bảo đảm an toàn.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 16 khoản 1"
+  }
  },
  {
   "id": 247,
@@ -3296,7 +3571,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Số thấp để động cơ ghì xe, phanh chân đỡ nóng. Về số N là mất lực ghì, xe lao nhanh và phanh dễ quá nóng.",
+   "tip": "Xuống dốc dài không bao giờ về số N.",
+   "source": null
+  }
  },
  {
   "id": 253,
@@ -3309,7 +3589,12 @@
   ],
   "answer": 1,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Khi đến gần nơi giao nhau phải quan sát, giảm tốc độ; xe từ đường nhánh phải nhường đường cho xe trên đường chính từ bất kỳ hướng nào tới.",
+   "tip": null,
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1"
+  }
  },
  {
   "id": 254,
@@ -3322,7 +3607,12 @@
   ],
   "answer": 2,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Cấm dùng tay cầm và sử dụng điện thoại khi đang lái xe di chuyển trên đường, nên phải dừng xe ở nơi cho phép trước.",
+   "tip": "Muốn dùng điện thoại thì dừng xe trước.",
+   "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 9 khoản 6"
+  }
  },
  {
   "id": 255,
@@ -3335,7 +3625,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Chỉ bóp phanh trước dễ làm bánh trước khóa cứng, xe trượt ngã. Phải dùng cả phanh trước và phanh sau.",
+   "tip": null,
+   "source": null
+  }
  },
  {
   "id": 256,
@@ -3403,7 +3698,12 @@
   ],
   "answer": 3,
   "critical": true,
-  "image": null
+  "image": null,
+  "explain": {
+   "why": "Tăng ga từ từ để xe không vọt lên. Giảm ga nhanh để xe chậm lại ngay khi gặp nguy hiểm.",
+   "tip": "Tăng từ từ, giảm thật nhanh.",
+   "source": null
+  }
  },
  {
   "id": 261,
@@ -3941,6 +4241,7 @@
  {
   "id": 301,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm các loại xe cơ giới đi vào, trừ xe máy hai bánh, xe gắn máy và các loại xe ưu tiên theo quy định?",
   "options": [
    "Biển 1.",
@@ -3955,6 +4256,7 @@
  {
   "id": 302,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm xe ô tô tải?",
   "options": [
    "Cả ba biển.",
@@ -3969,6 +4271,7 @@
  {
   "id": 303,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm máy kéo?",
   "options": [
    "Biển 1.",
@@ -3983,6 +4286,7 @@
  {
   "id": 304,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu cấm xe mô tô ba bánh chở hàng đi qua?",
   "options": [
    "Biển 1 và biển 2.",
@@ -3996,6 +4300,7 @@
  {
   "id": 305,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào dưới đây xe gắn máy được phép đi vào?",
   "options": [
    "Biển 1.",
@@ -4009,6 +4314,7 @@
  {
   "id": 306,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu cấm xe mô tô hai bánh đi vào?",
   "options": [
    "Biển 1.",
@@ -4022,6 +4328,7 @@
  {
   "id": 307,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Khi gặp biển nào thì xe mô tô hai bánh được đi vào?",
   "options": [
    "Không biển nào.",
@@ -4036,6 +4343,7 @@
  {
   "id": 308,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cho phép xe ô tô con được vượt?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4050,6 +4358,7 @@
  {
   "id": 309,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào không cho phép xe ô tô con vượt?",
   "options": [
    "Biển 1.",
@@ -4063,6 +4372,7 @@
  {
   "id": 310,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm xe ô tô tải vượt?",
   "options": [
    "Biển 1.",
@@ -4077,6 +4387,7 @@
  {
   "id": 311,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm xe tải vượt?",
   "options": [
    "Biển 1.",
@@ -4090,6 +4401,7 @@
  {
   "id": 312,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào xe ô tô con được phép vượt?",
   "options": [
    "Biển 1.",
@@ -4102,6 +4414,7 @@
  {
   "id": 313,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm quay đầu xe?",
   "options": [
    "Biển 1.",
@@ -4116,6 +4429,7 @@
  {
   "id": 314,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm xe rẽ trái?",
   "options": [
    "Biển 1.",
@@ -4129,6 +4443,7 @@
  {
   "id": 315,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Khi gặp biển nào xe được rẽ trái?",
   "options": [
    "Biển 1.",
@@ -4142,6 +4457,7 @@
  {
   "id": 316,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm xe ô tô rẽ trái?",
   "options": [
    "Biển 1.",
@@ -4155,6 +4471,7 @@
  {
   "id": 317,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm các phương tiện rẽ phải?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4169,6 +4486,7 @@
  {
   "id": 318,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm các phương tiện rẽ trái?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4183,6 +4501,7 @@
  {
   "id": 319,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào dưới đây chỉ cấm xe ô tô quay đầu?",
   "options": [
    "Biển 1.",
@@ -4197,6 +4516,7 @@
  {
   "id": 320,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào dưới đây cấm xe ô tô rẽ trái và quay đầu?",
   "options": [
    "Biển 1.",
@@ -4211,6 +4531,7 @@
  {
   "id": 321,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm xe taxi mà không cấm các phương tiện khác?",
   "options": [
    "Biển 1.",
@@ -4224,6 +4545,7 @@
  {
   "id": 322,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào xe được phép rẽ trái?",
   "options": [
    "Biển 1.",
@@ -4237,6 +4559,7 @@
  {
   "id": 323,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào xe quay đầu không bị cấm?",
   "options": [
    "Biển 1.",
@@ -4250,6 +4573,7 @@
  {
   "id": 324,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào xe được phép quay đầu nhưng không được rẽ trái?",
   "options": [
    "Biển 1.",
@@ -4263,6 +4587,7 @@
  {
   "id": 325,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào là biển \"Cấm đi ngược chiều\"?",
   "options": [
    "Biển 1.",
@@ -4276,6 +4601,7 @@
  {
   "id": 326,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào dưới đây các phương tiện không được phép đi vào?",
   "options": [
    "Biển 1.",
@@ -4289,6 +4615,7 @@
  {
   "id": 327,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Gặp biển nào người lái xe không được đỗ xe vào ngày chẵn?",
   "options": [
    "Biển 1.",
@@ -4303,6 +4630,7 @@
  {
   "id": 328,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Gặp biển nào người lái xe không được đỗ xe vào ngày lẻ?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4317,6 +4645,7 @@
  {
   "id": 329,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Khi gặp biển nào xe ưu tiên theo luật định vẫn phải dừng lại?",
   "options": [
    "Biển 1.",
@@ -4330,6 +4659,7 @@
  {
   "id": 330,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm tất cả các loại xe cơ giới và thô sơ đi lại trên đường, trừ xe ưu tiên theo luật định (nếu đường vẫn cho xe chạy được)?",
   "options": [
    "Biển 1.",
@@ -4343,6 +4673,7 @@
  {
   "id": 331,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào là biển \"Cấm xe chở hàng nguy hiểm\"?",
   "options": [
    "Biển 1.",
@@ -4356,6 +4687,7 @@
  {
   "id": 332,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Gặp biển nào xe xích lô được phép đi vào?",
   "options": [
    "Biển 1.",
@@ -4370,6 +4702,7 @@
  {
   "id": 333,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Gặp biển nào xe lam, xe xích lô máy được phép đi vào?",
   "options": [
    "Biển 1.",
@@ -4383,6 +4716,7 @@
  {
   "id": 334,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Đường cấm súc vật vận tải hàng hóa.",
@@ -4396,6 +4730,7 @@
  {
   "id": 335,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Tốc độ tối đa cho phép về ban đêm cho các phương tiện là 70 km/h.",
@@ -4408,6 +4743,7 @@
  {
   "id": 336,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Khi gặp các biển này xe ưu tiên theo luật định (có tải trọng hay chiều cao toàn bộ vượt quá chỉ số ghi trên biển) có được phép đi qua hay không?",
   "options": [
    "Được phép.",
@@ -4420,6 +4756,7 @@
  {
   "id": 337,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào hạn chế chiều cao của xe và hàng?",
   "options": [
    "Biển 1.",
@@ -4433,6 +4770,7 @@
  {
   "id": 338,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển số 2 có ý nghĩa như thế nào?",
   "options": [
    "Cho phép xe ô tô có tải trọng trục lớn hơn 7 tấn đi qua.",
@@ -4445,6 +4783,7 @@
  {
   "id": 339,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển số 3 có ý nghĩa như thế nào?",
   "options": [
    "Cấm các loại xe có tải trọng toàn bộ trên 10 tấn đi qua.",
@@ -4458,6 +4797,7 @@
  {
   "id": 340,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm máy kéo kéo theo rơ moóc?",
   "options": [
    "Biển 1.",
@@ -4471,6 +4811,7 @@
  {
   "id": 341,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Khi gặp biển số 1, xe ô tô tải có được đi vào không?",
   "options": [
    "Được đi vào.",
@@ -4483,6 +4824,7 @@
  {
   "id": 342,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào không có hiệu lực đối với xe ô tô tải không kéo moóc?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4497,6 +4839,7 @@
  {
   "id": 343,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào cấm máy kéo?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4511,6 +4854,7 @@
  {
   "id": 344,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Khi gặp biển này, xe mô tô ba bánh chở hàng có được phép rẽ trái hoặc rẽ phải hay không?",
   "options": [
    "Được phép.",
@@ -4523,6 +4867,7 @@
  {
   "id": 345,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển này có hiệu lực đối với xe mô tô hai bánh, ba bánh chở hàng không?",
   "options": [
    "Có.",
@@ -4535,6 +4880,7 @@
  {
   "id": 346,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Cấm xe cơ giới (trừ xe ưu tiên theo luật định) đi thẳng.",
@@ -4548,6 +4894,7 @@
  {
   "id": 347,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển phụ đặt dưới biển cấm bóp còi có ý nghĩa như thế nào?",
   "options": [
    "Báo khoảng cách đến nơi cấm bóp còi.",
@@ -4561,6 +4908,7 @@
  {
   "id": 348,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Chiều dài đoạn đường 500 m từ nơi đặt biển này, người lái xe có được phép bấm còi không?",
   "options": [
    "Được phép.",
@@ -4573,6 +4921,7 @@
  {
   "id": 349,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào xe mô tô hai bánh được đi vào?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4586,6 +4935,7 @@
  {
   "id": 350,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào xe mô tô hai bánh không được đi vào?",
   "options": [
    "Biển 1.",
@@ -4599,6 +4949,7 @@
  {
   "id": 351,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Ba biển này có hiệu lực như thế nào?",
   "options": [
    "Cấm các loại xe ở biển phụ đi vào.",
@@ -4611,6 +4962,7 @@
  {
   "id": 352,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu chiều dài đoạn đường phải giữ cự ly tối thiểu giữa hai xe?",
   "options": [
    "Biển 1.",
@@ -4624,6 +4976,7 @@
  {
   "id": 353,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu khoảng cách thực tế từ nơi đặt biển đến nơi cần cự ly tối thiểu giữa hai xe?",
   "options": [
    "Biển 1.",
@@ -4637,6 +4990,7 @@
  {
   "id": 354,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Cấm dừng xe về hướng bên trái.",
@@ -4650,6 +5004,7 @@
  {
   "id": 355,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Theo hướng bên phải có được phép đỗ xe, dừng xe không?",
   "options": [
    "Không được phép.",
@@ -4662,6 +5017,7 @@
  {
   "id": 356,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Gặp biển này, xe ô tô sơ mi rơ moóc có chiều dài toàn bộ kể cả xe, moóc và hàng lớn hơn trị số ghi trên biển có được phép đi vào hay không?",
   "options": [
    "Không được phép.",
@@ -4674,6 +5030,7 @@
  {
   "id": 357,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Xe ô tô chở hàng vượt quá phía trước và sau thùng xe, mỗi phía quá 10% chiều dài toàn bộ thân xe, tổng chiều dài xe (cả hàng) từ trước đến sau nhỏ hơn trị số ghi trên biển thì có được phép đi vào không?",
   "options": [
    "Không được phép.",
@@ -4686,6 +5043,7 @@
  {
   "id": 358,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Cấm ô tô buýt.",
@@ -4699,6 +5057,7 @@
  {
   "id": 359,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Hạn chế chiều cao của xe và hàng.",
@@ -4712,6 +5071,7 @@
  {
   "id": 360,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào là biển \"Tốc độ tối đa cho phép về ban đêm\"?",
   "options": [
    "Biển 1.",
@@ -4725,6 +5085,7 @@
  {
   "id": 361,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển báo nào báo hiệu bắt đầu đoạn đường vào phạm vi khu dân cư, các phương tiện tham gia giao thông phải tuân theo các quy định đi đường được áp dụng ở khu đông dân cư?",
   "options": [
    "Biển 1.",
@@ -4737,6 +5098,7 @@
  {
   "id": 362,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu hạn chế tốc độ của phương tiện không vượt quá trị số ghi trên biển?",
   "options": [
    "Biển 1.",
@@ -4749,6 +5111,7 @@
  {
   "id": 363,
   "chapter": 5,
+  "group": "guide",
   "text": "Trong các biển báo dưới đây biển nào báo hiệu \"Kết thúc đường cao tốc\"?",
   "options": [
    "Biển 1.",
@@ -4762,6 +5125,7 @@
  {
   "id": 364,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Số 50 ghi trên biển báo dưới đây có ý nghĩa như thế nào?",
   "options": [
    "Tốc độ tối đa các xe cơ giới được phép chạy.",
@@ -4774,6 +5138,7 @@
  {
   "id": 365,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào dưới đây chỉ dẫn bắt đầu đường cao tốc phân làn đường có tốc độ khác nhau?",
   "options": [
    "Biển 1.",
@@ -4787,6 +5152,7 @@
  {
   "id": 366,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển báo dưới đây có ý nghĩa như thế nào?",
   "options": [
    "Báo hiệu tốc độ tối đa cho phép các xe cơ giới chạy.",
@@ -4799,6 +5165,7 @@
  {
   "id": 367,
   "chapter": 5,
+  "group": "warning",
   "text": "Gặp biển nào người lái xe phải nhường đường cho người đi bộ?",
   "options": [
    "Biển 1.",
@@ -4812,6 +5179,7 @@
  {
   "id": 368,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào chỉ đường dành cho người đi bộ, các loại xe không được đi vào khi gặp biển này?",
   "options": [
    "Biển 1.",
@@ -4826,6 +5194,7 @@
  {
   "id": 369,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào báo hiệu \"Đường dành cho xe thô sơ\"?",
   "options": [
    "Biển 1.",
@@ -4839,6 +5208,7 @@
  {
   "id": 370,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu sắp đến chỗ giao nhau nguy hiểm?",
   "options": [
    "Biển 1.",
@@ -4853,6 +5223,7 @@
  {
   "id": 371,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường sắt có rào chắn\"?",
   "options": [
    "Biển 1.",
@@ -4866,6 +5237,7 @@
  {
   "id": 372,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau có tín hiệu đèn\"?",
   "options": [
    "Biển 1.",
@@ -4880,6 +5252,7 @@
  {
   "id": 373,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu nguy hiểm giao nhau với đường sắt?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4894,6 +5267,7 @@
  {
   "id": 374,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu đường bộ giao nhau với đường sắt không có rào chắn?",
   "options": [
    "Biển 1 và biển 2.",
@@ -4908,6 +5282,7 @@
  {
   "id": 375,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu sắp đến chỗ giao nhau giữa đường bộ và đường sắt?",
   "options": [
    "Biển 1.",
@@ -4922,6 +5297,7 @@
  {
   "id": 376,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Cửa chui\"?",
   "options": [
    "Biển 1.",
@@ -4935,6 +5311,7 @@
  {
   "id": 377,
   "chapter": 5,
+  "group": "warning",
   "text": "Hai biển này có ý nghĩa như thế nào?",
   "options": [
    "Để chỉ nơi đường sắt giao vuông góc với đường bộ không có rào chắn.",
@@ -4948,6 +5325,7 @@
  {
   "id": 378,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Nơi đường sắt giao vuông góc với đường bộ\"?",
   "options": [
    "Biển 1.",
@@ -4962,6 +5340,7 @@
  {
   "id": 379,
   "chapter": 5,
+  "group": "warning",
   "text": "Các biển này có ý nghĩa như thế nào?",
   "options": [
    "Nơi đường sắt giao nhau với đường bộ.",
@@ -4975,6 +5354,7 @@
  {
   "id": 380,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu \"Hết đoạn đường ưu tiên\"?",
   "options": [
    "Biển 1.",
@@ -4988,6 +5368,7 @@
  {
   "id": 381,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu, chỉ dẫn xe đi trên đường này được quyền ưu tiên qua nơi giao nhau?",
   "options": [
    "Biển 1 và biển 2.",
@@ -5002,6 +5383,7 @@
  {
   "id": 382,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường không ưu tiên\"?",
   "options": [
    "Biển 1.",
@@ -5016,6 +5398,7 @@
  {
   "id": 383,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường ưu tiên\"?",
   "options": [
    "Biển 1 và biển 3.",
@@ -5029,6 +5412,7 @@
  {
   "id": 384,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường bị thu hẹp\"?",
   "options": [
    "Biển 1 và biển 2.",
@@ -5043,6 +5427,7 @@
  {
   "id": 385,
   "chapter": 5,
+  "group": "warning",
   "text": "Khi gặp biển nào, người lái xe phải giảm tốc độ, chú ý xe đi ngược chiều, xe đi ở phía đường bị hẹp phải nhường đường cho xe đi ngược chiều?",
   "options": [
    "Biển 1.",
@@ -5057,6 +5442,7 @@
  {
   "id": 386,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường ưu tiên\"?",
   "options": [
    "Biển 1.",
@@ -5071,6 +5457,7 @@
  {
   "id": 387,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường giao nhau\" của các tuyến đường cùng cấp?",
   "options": [
    "Biển 1.",
@@ -5084,6 +5471,7 @@
  {
   "id": 388,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường không ưu tiên\"?",
   "options": [
    "Biển 1.",
@@ -5097,6 +5485,7 @@
  {
   "id": 389,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường hai chiều\"?",
   "options": [
    "Biển 1.",
@@ -5110,6 +5499,7 @@
  {
   "id": 390,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu phải giảm tốc độ, nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp?",
   "options": [
    "Biển 1.",
@@ -5123,6 +5513,7 @@
  {
   "id": 391,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn \"Được ưu tiên qua đường hẹp\"?",
   "options": [
    "Biển 1.",
@@ -5137,6 +5528,7 @@
  {
   "id": 392,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường đôi\"?",
   "options": [
    "Biển 1.",
@@ -5150,6 +5542,7 @@
  {
   "id": 393,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường đôi\"?",
   "options": [
    "Biển 1.",
@@ -5163,6 +5556,7 @@
  {
   "id": 394,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Kết thúc đường đôi\"?",
   "options": [
    "Biển 1.",
@@ -5176,6 +5570,7 @@
  {
   "id": 395,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường hai chiều\"?",
   "options": [
    "Biển 1.",
@@ -5189,6 +5584,7 @@
  {
   "id": 396,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường hai chiều\"?",
   "options": [
    "Biển 1.",
@@ -5202,6 +5598,7 @@
  {
   "id": 397,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Giao nhau với đường hai chiều\"?",
   "options": [
    "Biển 1.",
@@ -5215,6 +5612,7 @@
  {
   "id": 398,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Chú ý chướng ngại vật\"?",
   "options": [
    "Biển 1.",
@@ -5228,6 +5626,7 @@
  {
   "id": 399,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn cho người tham gia giao thông biết vị trí và khoảng cách có làn đường cứu nạn hay làn thoát xe khẩn cấp?",
   "options": [
    "Biển 1.",
@@ -5241,6 +5640,7 @@
  {
   "id": 400,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào báo hiệu \"Đường hầm\"?",
   "options": [
    "Cả ba biển.",
@@ -5254,6 +5654,7 @@
  {
   "id": 401,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào dưới đây là biển \"Cầu hẹp\"?",
   "options": [
    "Biển 1.",
@@ -5267,6 +5668,7 @@
  {
   "id": 402,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào dưới đây là biển \"Cầu quay - cầu cất\"?",
   "options": [
    "Biển 1.",
@@ -5280,6 +5682,7 @@
  {
   "id": 403,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào dưới đây là biển \"Kè, vực sâu phía trước\"?",
   "options": [
    "Biển 1.",
@@ -5293,6 +5696,7 @@
  {
   "id": 404,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây là biển \"Kè, vực sâu bên đường phía bên trái\"?",
   "options": [
    "Biển 1.",
@@ -5307,6 +5711,7 @@
  {
   "id": 405,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây là biển \"Kè, vực sâu bên đường phía bên phải\"?",
   "options": [
    "Biển 1.",
@@ -5320,6 +5725,7 @@
  {
   "id": 406,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây là biển \"Đường trơn\"?",
   "options": [
    "Biển 1.",
@@ -5333,6 +5739,7 @@
  {
   "id": 407,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây là biển \"Lề đường nguy hiểm\"?",
   "options": [
    "Biển 1.",
@@ -5346,6 +5753,7 @@
  {
   "id": 408,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây báo trước gần tới đoạn đường đang tiến hành thi công sửa chữa?",
   "options": [
    "Biển 1.",
@@ -5360,6 +5768,7 @@
  {
   "id": 409,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây cảnh báo nguy hiểm đoạn đường thường xảy ra tai nạn?",
   "options": [
    "Biển 1.",
@@ -5373,6 +5782,7 @@
  {
   "id": 410,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào dưới đây báo hiệu đoạn đường hay xảy ra ùn tắc giao thông?",
   "options": [
    "Biển 1.",
@@ -5387,6 +5797,7 @@
  {
   "id": 411,
   "chapter": 5,
+  "group": "warning",
   "text": "Gặp biển nào người tham gia giao thông phải đi chậm và thận trọng đề phòng khả năng xuất hiện và di chuyển bất ngờ của trẻ em trên mặt đường?",
   "options": [
    "Biển 1.",
@@ -5399,6 +5810,7 @@
  {
   "id": 412,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn nơi bắt đầu đoạn đường dành cho người đi bộ?",
   "options": [
    "Biển 1.",
@@ -5412,6 +5824,7 @@
  {
   "id": 413,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào dưới đây báo hiệu gần đến đoạn đường thường có trẻ em đi ngang qua?",
   "options": [
    "Biển 1.",
@@ -5426,6 +5839,7 @@
  {
   "id": 414,
   "chapter": 5,
+  "group": "warning",
   "text": "Gặp biển nào dưới đây người tham gia giao thông cần phải điều chỉnh tốc độ xe chạy cho thích hợp, đề phòng gió ngang thổi mạnh gây lật xe?",
   "options": [
    "Biển 1.",
@@ -5439,6 +5853,7 @@
  {
   "id": 415,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây là biển \"Dốc xuống nguy hiểm\"?",
   "options": [
    "Biển 1.",
@@ -5451,6 +5866,7 @@
  {
   "id": 416,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển nào sau đây là biển \"Dốc lên nguy hiểm\"?",
   "options": [
    "Biển 1.",
@@ -5463,6 +5879,7 @@
  {
   "id": 417,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên phải khi đường cong vòng sang trái.",
@@ -5475,6 +5892,7 @@
  {
   "id": 418,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Báo trước đoạn đường có gió ngang.",
@@ -5488,6 +5906,7 @@
  {
   "id": 419,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Báo hiệu đường có ổ gà, lồi lõm.",
@@ -5500,6 +5919,7 @@
  {
   "id": 420,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Báo hiệu đường có ổ gà, lồi lõm.",
@@ -5512,6 +5932,7 @@
  {
   "id": 421,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo dưới đây có ý nghĩa như thế nào?",
   "options": [
    "Để báo trước gần tới đoạn đường có hiện tượng đất đá từ trên ta luy dương sụt lở bất ngờ gây nguy hiểm cho xe cộ và người đi đường.",
@@ -5525,6 +5946,7 @@
  {
   "id": 422,
   "chapter": 5,
+  "group": "warning",
   "text": "Các biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Để báo trước gần tới đoạn đường có hiện tượng đất đá từ trên ta luy dương sụt lở bất ngờ gây nguy hiểm cho xe cộ và người đi đường.",
@@ -5538,6 +5960,7 @@
  {
   "id": 423,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Để báo trước gần tới đoạn đường có hiện tượng đất đá từ trên ta luy dương sụt lở bất ngờ gây nguy hiểm cho xe cộ và người đi đường.",
@@ -5551,6 +5974,7 @@
  {
   "id": 424,
   "chapter": 5,
+  "group": "warning",
   "text": "Gặp biển báo này người lái xe phải xử lý thế nào?",
   "options": [
    "Đi chậm, quan sát và dừng lại nếu gặp gia súc trên đường.",
@@ -5563,6 +5987,7 @@
  {
   "id": 425,
   "chapter": 5,
+  "group": "warning",
   "text": "Biển báo này có ý nghĩa như thế nào?",
   "options": [
    "Báo hiệu khu vực nguy hiểm thường xuyên có sét đánh.",
@@ -5575,6 +6000,7 @@
  {
   "id": 426,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu các phương tiện phải đi đúng làn đường quy định và tuân thủ tốc độ tối đa cho phép?",
   "options": [
    "Biển 1.",
@@ -5588,6 +6014,7 @@
  {
   "id": 427,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào báo hiệu các phương tiện phải tuân thủ tốc độ tối đa cho phép trên từng làn đường?",
   "options": [
    "Biển 1.",
@@ -5601,6 +6028,7 @@
  {
   "id": 428,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào báo hiệu \"Đường dành cho xe ô tô\"?",
   "options": [
    "Biển 1.",
@@ -5613,6 +6041,7 @@
  {
   "id": 429,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào báo hiệu \"Hết đoạn đường dành cho xe ô tô\"?",
   "options": [
    "Biển 1.",
@@ -5625,6 +6054,7 @@
  {
   "id": 430,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Khi gặp biển nào thì các phương tiện không được đi vào, trừ xe ô tô và xe mô tô?",
   "options": [
    "Biển 1.",
@@ -5637,6 +6067,7 @@
  {
   "id": 431,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Chỉ hướng đi phải theo.",
@@ -5650,6 +6081,7 @@
  {
   "id": 432,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào (đặt trước ngã ba, ngã tư) cho phép xe được rẽ sang hướng khác?",
   "options": [
    "Biển 1.",
@@ -5663,6 +6095,7 @@
  {
   "id": 433,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào báo hiệu \"Hướng đi thẳng phải theo\"?",
   "options": [
    "Biển 1.",
@@ -5675,6 +6108,7 @@
  {
   "id": 434,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu \"Đường một chiều\"?",
   "options": [
    "Biển 1.",
@@ -5688,6 +6122,7 @@
  {
   "id": 435,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Trong các biển dưới đây biển nào là biển \"Hết tốc độ tối đa cho phép\"?",
   "options": [
    "Biển 1.",
@@ -5702,6 +6137,7 @@
  {
   "id": 436,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Hiệu lực của biển \"Tốc độ tối đa cho phép\" hết tác dụng khi gặp biển nào dưới đây?",
   "options": [
    "Biển 1.",
@@ -5716,6 +6152,7 @@
  {
   "id": 437,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Trong các biển dưới đây biển nào là biển \"Hết tốc độ tối thiểu\"?",
   "options": [
    "Biển 1.",
@@ -5730,6 +6167,7 @@
  {
   "id": 438,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Biển nào dưới đây báo hiệu hết cấm vượt?",
   "options": [
    "Biển 1.",
@@ -5744,6 +6182,7 @@
  {
   "id": 439,
   "chapter": 5,
+  "group": "prohibitory",
   "text": "Trong các biển dưới đây biển nào là biển \"Hết mọi lệnh cấm\"?",
   "options": [
    "Biển 1.",
@@ -5758,6 +6197,7 @@
  {
   "id": 440,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào cho phép được quay đầu xe đi theo hướng ngược lại khi đặt biển trước ngã ba, ngã tư?",
   "options": [
    "Biển 1.",
@@ -5772,6 +6212,7 @@
  {
   "id": 441,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào không cho phép rẽ phải?",
   "options": [
    "Biển 1.",
@@ -5786,6 +6227,7 @@
  {
   "id": 442,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Khi đến chỗ giao nhau, gặp biển nào thì người lái xe không được cho xe đi thẳng, phải rẽ sang hướng khác?",
   "options": [
    "Biển 1 và biển 2.",
@@ -5800,6 +6242,7 @@
  {
   "id": 443,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào cho phép quay đầu xe?",
   "options": [
    "Biển 1.",
@@ -5813,6 +6256,7 @@
  {
   "id": 444,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn tên đường trên các tuyến đường đối ngoại?",
   "options": [
    "Biển 1.",
@@ -5827,6 +6271,7 @@
  {
   "id": 445,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển số 1 có ý nghĩa như thế nào?",
   "options": [
    "Biển chỉ dẫn hết cấm đỗ xe theo giờ trong khu vực.",
@@ -5840,6 +6285,7 @@
  {
   "id": 446,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển số 3 có ý nghĩa như thế nào?",
   "options": [
    "Biển chỉ dẫn khu vực cấm đỗ xe trên các tuyến đường đối ngoại.",
@@ -5854,6 +6300,7 @@
  {
   "id": 447,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu \"Đường phía trước có làn đường dành cho ô tô khách\"?",
   "options": [
    "Biển 1.",
@@ -5867,6 +6314,7 @@
  {
   "id": 448,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu \"Rẽ ra đường có làn đường dành cho ô tô khách\"?",
   "options": [
    "Biển 1.",
@@ -5880,6 +6328,7 @@
  {
   "id": 449,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào đặt trên đường chính trước khi đến nơi đường giao nhau để rẽ vào đường cụt?",
   "options": [
    "Biển 1 và 2.",
@@ -5893,6 +6342,7 @@
  {
   "id": 450,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn cho người đi bộ sử dụng cầu vượt qua đường?",
   "options": [
    "Biển 1.",
@@ -5907,6 +6357,7 @@
  {
   "id": 451,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn cho người đi bộ sử dụng hầm chui qua đường?",
   "options": [
    "Biển 1.",
@@ -5921,6 +6372,7 @@
  {
   "id": 452,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu \"Nơi đỗ xe dành cho người khuyết tật\"?",
   "options": [
    "Biển 1.",
@@ -5934,6 +6386,7 @@
  {
   "id": 453,
   "chapter": 5,
+  "group": "guide",
   "text": "Gặp biển báo này, người lái xe phải đỗ xe như thế nào?",
   "options": [
    "Đỗ xe hoàn toàn trên hè phố.",
@@ -5947,6 +6400,7 @@
  {
   "id": 454,
   "chapter": 5,
+  "group": "guide",
   "text": "Gặp biển báo này, người tham gia giao thông phải xử lý như thế nào?",
   "options": [
    "Dừng xe tại khu vực có trạm Cảnh sát giao thông.",
@@ -5960,6 +6414,7 @@
  {
   "id": 455,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Gặp biển báo dưới đây, người lái xe có bắt buộc phải chạy vòng theo đảo an toàn theo hướng mũi tên khi muốn chuyển hướng hay không?",
   "options": [
    "Bắt buộc.",
@@ -5972,6 +6427,7 @@
  {
   "id": 456,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào dưới đây chỉ dẫn địa giới hành chính giữa các thành phố, tỉnh, huyện?",
   "options": [
    "Biển 1.",
@@ -5985,6 +6441,7 @@
  {
   "id": 457,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu \"Cầu vượt liên thông\"?",
   "options": [
    "Biển 2 và biển 3.",
@@ -5999,6 +6456,7 @@
  {
   "id": 458,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển số 1 có ý nghĩa như thế nào?",
   "options": [
    "Đi thẳng hoặc rẽ trái trên cầu vượt.",
@@ -6012,6 +6470,7 @@
  {
   "id": 459,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Biển nào báo hiệu \"Tuyến đường cầu vượt cắt qua\"?",
   "options": [
    "Biển 1 và biển 2.",
@@ -6025,6 +6484,7 @@
  {
   "id": 460,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển báo dưới đây có ý nghĩa như thế nào?",
   "options": [
    "Chỉ dẫn khoảng cách đến làn đường cứu nạn (làn thoát xe khẩn cấp).",
@@ -6039,6 +6499,7 @@
  {
   "id": 461,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Tại đoạn đường có biển \"Làn đường dành riêng cho từng loại xe\" dưới đây, các phương tiện có được phép chuyển sang làn khác để đi theo hành trình mong muốn khi đến gần nơi đường bộ giao nhau hay không?",
   "options": [
    "Được phép chuyển sang làn khác.",
@@ -6051,6 +6512,7 @@
  {
   "id": 462,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Tại đoạn đường có cắm biển dưới đây, xe tải và xe khách có được phép đi vào không?",
   "options": [
    "Có.",
@@ -6063,6 +6525,7 @@
  {
   "id": 463,
   "chapter": 5,
+  "group": "mandatory",
   "text": "Tại đoạn đường có cắm biển dưới đây, xe tải và xe khách có được phép đi vào không?",
   "options": [
    "Có.",
@@ -6075,6 +6538,7 @@
  {
   "id": 464,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào báo hiệu kết thúc đường cao tốc?",
   "options": [
    "Biển 1.",
@@ -6088,6 +6552,7 @@
  {
   "id": 465,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Chỉ dẫn sắp đến vị trí nhập làn xe.",
@@ -6101,6 +6566,7 @@
  {
   "id": 466,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn nhập làn xe?",
   "options": [
    "Biển 1.",
@@ -6114,6 +6580,7 @@
  {
   "id": 467,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Bắt đầu đường cao tốc.",
@@ -6128,6 +6595,7 @@
  {
   "id": 468,
   "chapter": 5,
+  "group": "guide",
   "text": "Ý nghĩa các biểu tượng ghi trên biển chỉ dẫn là như thế nào?",
   "options": [
    "Xăng dầu, ăn uống, thông tin, sửa chữa xe.",
@@ -6141,6 +6609,7 @@
  {
   "id": 469,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Chỉ dẫn đến trạm kiểm tra tải trọng xe.",
@@ -6154,6 +6623,7 @@
  {
   "id": 470,
   "chapter": 5,
+  "group": "guide",
   "text": "Trên đường cao tốc, gặp biển nào thì người lái xe đi theo hướng bên trái để tránh chướng ngại vật?",
   "options": [
    "Biển 1.",
@@ -6167,6 +6637,7 @@
  {
   "id": 471,
   "chapter": 5,
+  "group": "guide",
   "text": "Trên đường cao tốc, gặp biển nào thì người lái xe đi theo hướng bên phải để tránh chướng ngại vật?",
   "options": [
    "Biển 1.",
@@ -6180,6 +6651,7 @@
  {
   "id": 472,
   "chapter": 5,
+  "group": "guide",
   "text": "Trên đường cao tốc, gặp biển nào thì người lái xe đi được cả hai hướng (bên trái hoặc bên phải) để tránh chướng ngại vật?",
   "options": [
    "Biển 1.",
@@ -6193,6 +6665,7 @@
  {
   "id": 473,
   "chapter": 5,
+  "group": "guide",
   "text": "Trên đường cao tốc, gặp biển nào người lái xe phải chú ý đổi hướng đi khi sắp vào đường cong nguy hiểm?",
   "options": [
    "Biển 1 và biển 2.",
@@ -6207,6 +6680,7 @@
  {
   "id": 474,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển nào chỉ dẫn người lái xe đi được cả hai hướng?",
   "options": [
    "Biển 1.",
@@ -6219,6 +6693,7 @@
  {
   "id": 475,
   "chapter": 5,
+  "group": "guide",
   "text": "Biển này có ý nghĩa như thế nào?",
   "options": [
    "Chỉ dẫn chướng ngại vật phía trước để cảnh báo phía trước có sự cản trở lưu thông bình thường (nằm bên trong phần xe chạy hay ngay sát phần đường xe chạy) và chỉ dẫn hướng đi qua đó cần đặt biển.",
@@ -6231,6 +6706,7 @@
  {
   "id": 476,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch mũi tên chỉ hướng trên mặt đường nào dưới đây cho phép xe chỉ được đi thẳng và rẽ phải?",
   "options": [
    "Vạch 1.",
@@ -6245,6 +6721,7 @@
  {
   "id": 477,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch kẻ đường nào dưới đây là vạch phân chia các làn xe cùng chiều?",
   "options": [
    "Vạch 1.",
@@ -6259,6 +6736,7 @@
  {
   "id": 478,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch kẻ đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tim đường), xe không được lấn làn, không được đè lên vạch?",
   "options": [
    "Vạch 1.",
@@ -6273,6 +6751,7 @@
  {
   "id": 479,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch kẻ đường nào dưới đây là vạch phân chia hai chiều xe chạy (vạch tim đường)?",
   "options": [
    "Vạch 1.",
@@ -6287,6 +6766,7 @@
  {
   "id": 480,
   "chapter": 5,
+  "group": "marking",
   "text": "Các vạch dưới đây có tác dụng như thế nào?",
   "options": [
    "Phân chia hai chiều xe chạy ngược chiều nhau.",
@@ -6299,6 +6779,7 @@
  {
   "id": 481,
   "chapter": 5,
+  "group": "marking",
   "text": "Các vạch dưới đây có tác dụng như thế nào?",
   "options": [
    "Phân chia hai chiều xe chạy ngược chiều nhau.",
@@ -6311,6 +6792,7 @@
  {
   "id": 482,
   "chapter": 5,
+  "group": "marking",
   "text": "Khi gặp vạch kẻ đường nào các xe được phép đè vạch?",
   "options": [
    "Vạch 1.",
@@ -6325,6 +6807,7 @@
  {
   "id": 483,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch dưới đây có tác dụng như thế nào?",
   "options": [
    "Để xác định làn đường.",
@@ -6338,6 +6821,7 @@
  {
   "id": 484,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch dưới đây có ý nghĩa như thế nào?",
   "options": [
    "Báo cho người điều khiển không được dừng phương tiện trong phạm vi phần mặt đường có bố trí vạch để tránh ùn tắc giao thông.",
@@ -6351,6 +6835,7 @@
  {
   "id": 485,
   "chapter": 5,
+  "group": "marking",
   "text": "Vạch dưới đây có ý nghĩa như thế nào?",
   "options": [
    "Vị trí dừng xe của các phương tiện vận tải hành khách công cộng.",

@@ -1,18 +1,81 @@
 {
   "order": 1,
-  "art": "car",
   "name": "Thi sát hạch bằng lái xe hạng B",
   "short": "Hạng B",
   "summary": "Bộ 600 câu hỏi lý thuyết chính thức (Cục CSGT, áp dụng từ 01/06/2025) và đề thi thử theo cấu trúc sát hạch hạng B, dùng chung cho xe số sàn và số tự động.",
   "source": "600 câu hỏi dùng cho sát hạch lái xe cơ giới đường bộ, Cục Cảnh sát giao thông (2025), ban hành kèm Công văn 2262/CSGT-P5",
   "chapters": [
-    { "id": 1, "short": "Quy tắc GTĐB", "name": "Quy định chung và quy tắc giao thông đường bộ" },
+    { "id": 1, "short": "Quy tắc giao thông", "name": "Quy định chung và quy tắc giao thông đường bộ" },
     { "id": 2, "short": "Văn hóa, đạo đức", "name": "Văn hóa giao thông, đạo đức người lái xe, kỹ năng phòng cháy, chữa cháy và cứu hộ, cứu nạn" },
     { "id": 3, "short": "Kỹ thuật lái", "name": "Kỹ thuật lái xe" },
     { "id": 4, "short": "Cấu tạo, sửa chữa", "name": "Cấu tạo và sửa chữa" },
-    { "id": 5, "short": "Biển báo", "name": "Báo hiệu đường bộ" },
-    { "id": 6, "short": "Sa hình", "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông" }
+    { "id": 5, "short": "Biển báo", "name": "Báo hiệu đường bộ", "groups": [{"id":"prohibitory","short":"Cấm","name":"Biển báo cấm"},{"id":"warning","short":"Nguy hiểm","name":"Biển báo nguy hiểm và cảnh báo"},{"id":"mandatory","short":"Hiệu lệnh","name":"Biển hiệu lệnh"},{"id":"guide","short":"Chỉ dẫn","name":"Biển chỉ dẫn"},{"id":"marking","short":"Vạch kẻ đường","name":"Vạch kẻ đường"}] },
+    { "id": 6, "short": "Thế sa hình", "name": "Giải các thế sa hình và kỹ năng xử lý tình huống giao thông" }
   ],
+  "journey": {
+    "checked": "2026-12-05",
+    "steps": [
+      { "title": "Kiểm tra điều kiện", "summary": "Đủ 18 tuổi và đủ sức khỏe", "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57, 59; Thông tư 36/2024/TT-BYT; Thông tư 108/2026/TT-BCA, Điều 16, 18", "items": [
+        {"label": "Tuổi", "text": "Đủ 18 tuổi tính đến ngày thi."},
+        {"label": "Số sàn hay số tự động", "text": "Bằng B số tự động không được lái xe số sàn. Chọn trước khi đăng ký vì giờ học khác nhau."},
+        {"label": "Lái được xe gì", "text": "Ô tô chở người đến 8 chỗ (không kể ghế lái) và ô tô tải đến 3.500 kg."},
+        {"label": "Khám sức khỏe", "text": "Khám ở cơ sở y tế đủ điều kiện, theo mẫu cho người lái xe, có xét nghiệm ma túy. Giấy có giá trị 12 tháng và phải còn hạn khi nộp hồ sơ thi. Hồ sơ thi dùng bản điện tử, nên hỏi cơ sở khám có gửi bản điện tử không."}
+      ] },
+      { "title": "Chọn trường", "summary": "Kiểm tra giấy phép và đọc hợp đồng trước khi đóng tiền", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 30; Nghị định 94/2026/NĐ-CP", "items": [
+        {"label": "Trường hợp pháp", "text": "Phải có giấy phép đào tạo lái xe ô tô do Sở Xây dựng cấp, và chỉ được dạy đúng hạng, đúng địa điểm ghi trong giấy phép."},
+        {"label": "Tự kiểm tra", "text": "Tìm danh sách cơ sở đào tạo lái xe trên trang của Sở Xây dựng tỉnh, xem trường có được dạy hạng bạn học không."},
+        {"label": "Học phí", "text": "Trường phải công khai học phí trên trang của trường. So vài trường, hỏi rõ đã gồm phí thi và tiền thuê xe tập thêm chưa."},
+        {"label": "Hợp đồng", "text": "Phải ghi hạng bằng, nơi học, ngày học xong, học phí và cách đóng, mức bồi thường, cách thanh lý. Đọc kỹ phần nghỉ giữa chừng và chuyển trường."},
+        {"label": "Tránh xa", "text": "Lời hứa «bao đậu», «thi hộ», «không cần thi», hoặc đòi chuyển tiền cọc cho cá nhân. Không ai can thiệp được kết quả thi."}
+      ] },
+      { "title": "Nộp hồ sơ học", "summary": "Một đơn đề nghị học lái xe", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 14", "items": [
+        {"label": "Giấy tờ", "text": "Đơn đề nghị học lái xe theo mẫu. Người nước ngoài nộp thêm bản sao thẻ tạm trú, thẻ thường trú hoặc chứng minh thư ngoại giao, công vụ."},
+        {"label": "Cách nộp", "text": "Nộp cho trường: trực tiếp, qua bưu chính hoặc trực tuyến."}
+      ] },
+      { "title": "Học ở trường", "summary": "Một khóa không quá 90 ngày", "source": "Thông tư 14/2025/TT-BXD (sửa đổi 2026), Điều 4, 6", "items": [
+        {"label": "Số tự động", "text": "Ít nhất 196 giờ (60 giờ thực hành) và 950 km."},
+        {"label": "Số sàn", "text": "Ít nhất 228 giờ (76 giờ thực hành) và 1.050 km."},
+        {"label": "Thiết bị DAT", "text": "Gắn trên xe tập, ghi giờ và quãng đường bạn lái trên đường. Phải đủ số km và ít nhất một nửa số giờ trên đường mới được kiểm tra cuối khóa."},
+        {"label": "Học lý thuyết", "text": "Học tại trường, hoặc từ xa có hướng dẫn nếu trường tổ chức."},
+        {"label": "Kiểm tra cuối khóa", "text": "Lý thuyết, mô phỏng, tiến lùi chữ chi, sa hình và đường trường. Quá 1 năm từ lần xét đầu mà chưa đạt thì phải học lại."}
+      ] },
+      { "title": "Đăng ký thi", "summary": "Trường nộp giúp, hoặc bạn tự nộp", "source": "Thông tư 108/2026/TT-BCA, Điều 9, 16, 19; Thông tư 154/2025/TT-BTC", "items": [
+        {"label": "Ai nộp", "text": "Trường nộp cho cả lớp, hoặc bạn tự nộp trên Cổng Dịch vụ công quốc gia hay VNeID, ít nhất 7 ngày làm việc trước kỳ thi."},
+        {"label": "Hồ sơ", "text": "Giấy xác nhận học xong khóa và giấy khám sức khỏe còn hạn. Thi lại thì thêm biên bản kỳ trước."},
+        {"label": "Phí thi", "text": "Lý thuyết 100.000, sa hình 350.000, đường trường 80.000 đồng, tính mỗi lần thi. Đủ ba phần là 530.000 đồng."},
+        {"label": "Phạt nguội", "text": "Còn vi phạm giao thông chưa xử lý xong thì chưa được thi. Kiểm tra trước khi đăng ký."},
+        {"label": "Lịch thi", "text": "Bạn được báo giờ và nơi thi trước ít nhất 2 ngày làm việc. Đã báo lịch mà không đến thì mất phí."}
+      ] },
+      { "title": "Thi lý thuyết", "summary": "Phần 1/3, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 12", "items": [
+        {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2026-12-31"},
+        {"label": "Nhận diện", "text": "Nhận diện bằng thiết bị định danh điện tử. Hỏi trung tâm trước xem cần mang gì.", "from": "2027-01-01"},
+        {"label": "Điện thoại", "text": "Mang điện thoại hay tài liệu vào phòng thi hoặc lên xe thi là bị đình chỉ, hủy kết quả."},
+        {"label": "Nếu trượt", "text": "Dừng ở đây, chưa được thi sa hình. Đăng ký thi lại ở kỳ khác, không giới hạn số lần."},
+        {"label": "Nếu đạt", "text": "Kết quả được giữ 1 năm."}
+      ] },
+      { "title": "Thi sa hình", "summary": "Phần 2/3, lái trên sân có máy chấm", "exam": "sim", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 12, 42", "items": [
+        {"label": "Trượt ngay khi", "text": "Ví dụ: lái lên vỉa hè, gây tai nạn, đi sai trình tự bài, quá vạch hoặc tụt quá 50 cm ở bài dốc, quá 30 giây chưa xuất phát. Danh sách đủ ở trang Chuẩn bị ngày thi."},
+        {"label": "Nếu trượt", "text": "Kết quả lý thuyết được giữ 1 năm kể từ ngày đạt; trong thời gian đó chỉ thi lại từ sa hình."},
+        {"label": "Nếu đạt", "text": "Kết quả được giữ trong thời gian còn lại của phần lý thuyết."},
+        {"label": "Thi lại từ 01/03/2027", "text": "Phần còn nợ phải thi theo luật mới, kể cả khi lần đầu bạn thi theo luật cũ."}
+      ] },
+      { "title": "Thi đường trường", "summary": "Phần 3/3, lái trên đường thật", "source": "Thông tư 12/2025/TT-BCA, Phụ lục IV; Thông tư 108/2026/TT-BCA, Phụ lục III", "items": [
+        {"label": "Làm gì", "text": "Lái ít nhất 2 km, sát hạch viên ngồi cạnh. Ít nhất 4 bài: xuất phát, tăng số, giảm số, kết thúc.", "until": "2027-02-28"},
+        {"label": "Làm gì", "text": "Lái ít nhất 5 km với 12 bài, trong đó có vượt xe, rẽ, quay đầu, nhường người đi bộ và dừng khi gặp nguy hiểm.", "from": "2027-03-01"},
+        {"label": "Đạt khi", "text": "Còn từ 80/100 điểm. Không quy định tổng thời gian."},
+        {"label": "Trượt ngay khi", "text": "Không theo hiệu lệnh của sát hạch viên, gây tai nạn, choạng lái quá làn đường, quá 30 giây chưa xuất phát."},
+        {"label": "Cũng trượt ngay khi", "text": "Không kiểm tra an toàn trước khi đi, vượt đèn đỏ.", "from": "2027-03-01"},
+        {"label": "Nếu trượt", "text": "Còn trong thời gian giữ kết quả thì chỉ thi lại đường trường."}
+      ] },
+      { "title": "Nhận bằng", "summary": "Bản điện tử trước, thẻ nhựa sau", "source": "Thông tư 108/2026/TT-BCA, Điều 19; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57, 58; Thông tư 154/2025/TT-BTC", "items": [
+        {"label": "Bằng điện tử", "text": "Theo thông tư, được cấp trong 2 giờ sau khi kỳ thi kết thúc."},
+        {"label": "Lệ phí cấp bằng", "text": "115.000 đồng."},
+        {"label": "Thẻ nhựa", "text": "Nhận trong 3,5 ngày làm việc, tại Phòng Cảnh sát giao thông, qua trường, trung tâm sát hạch hoặc bưu chính."},
+        {"label": "Thời hạn", "text": "Bằng B có thời hạn 10 năm."},
+        {"label": "12 điểm", "text": "Vi phạm bị trừ điểm. Còn điểm và 12 tháng không bị trừ thêm thì phục hồi đủ 12. Hết điểm thì không được lái, ít nhất 6 tháng sau mới được kiểm tra lại."}
+      ] }
+    ]
+  },
   "rules": [
     {
       "id": "tt12-2025",
@@ -42,7 +105,8 @@
       "minutes": 33,
       "passMark": 45,
       "criticalFails": false,
-      "draw": null
+      "provisional": true,
+      "draw": [{"chapter": 1, "count": 15}, {"chapter": 2, "count": 2}, {"chapter": 3, "count": 2}, {"chapter": 4, "count": 2}, {"chapter": 5, "count": 15}, {"chapter": 6, "count": 14}]
     }
   ],
   "day": {
@@ -53,7 +117,7 @@
       ["Đường trường", "Lái trên đường giao thông, có giám khảo."]
     ],
     "bring": [
-      "Căn cước, CCCD hoặc hộ chiếu (bản gốc); từ 01/01/2027 có thể phải xác thực bằng VNeID tại trung tâm, hỏi trung tâm",
+      "Căn cước, CCCD hoặc hộ chiếu (bản gốc); từ 01/01/2027 nhận diện bằng thiết bị định danh điện tử, hỏi trung tâm cần mang gì",
       "Giấy phép lái xe cũ, nếu bạn thi để cấp lại giấy phép quá hạn",
       "Giày đế mềm, ôm chân (không dép lê, không cao gót)",
       "Nước uống, ăn sáng nhẹ",

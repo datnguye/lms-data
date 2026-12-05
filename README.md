@@ -11,14 +11,15 @@ Dữ liệu module cho một nền tảng luyện thi lý thuyết: mỗi thư m
 
 ## Lược đồ
 
-- `module.json`: `order`, `art`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name }]`, `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, draw }`), `simulator`.
-- `questions.json`: `[{ id, chapter, text, options, answer, critical, image }]`; `id` liên tục từ 1, `answer` là số thứ tự (từ 1) của đáp án đúng, `image` là tên tệp trong `images/` hoặc `null`; hình xuất ở mật độ 2x.
+- `module.json`: `order`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name, groups }]`, `journey` (lộ trình lấy bằng), `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, provisional, draw }`), `day`, `simulator`.
+- `classes.json`: 15 hạng bằng của luật, `{ source, groups: [{ id, name }], classes: [{ id, name, group, covers, age, old, keywords }] }`; hạng có thư mục cùng `id` là học được.
+- `questions.json`: `[{ id, chapter, text, options, answer, critical, image, group, explain }]`; `group` và `explain` `{ why, tip, source }` do trang soạn, không thuộc bản chính thức; `id` liên tục từ 1, `answer` là số thứ tự (từ 1) của đáp án đúng, `image` là tên tệp trong `images/` hoặc `null`; hình xuất ở mật độ 2x.
 - `course.json` và `voice/` (khi `simulator` khác `null`): hình học sân, kịch bản lần thi tự động và một tệp MP3 cho mỗi câu máy chấm đọc. Lược đồ đầy đủ ở đặc tả của [lms-driver](https://github.com/datnguye/lms-driver) (mục *Sa hình của module*).
 
 ## Sửa dữ liệu
 
 - Câu hỏi và đáp án giữ **nguyên văn** bộ chính thức; sửa một câu phải dẫn văn bản chính thức trong commit hoặc PR.
-- Luật thi mới là một **bộ luật mới** có `effective` riêng trong `rules`, không sửa bộ đã ban hành. Chưa có cấu trúc đề thì `draw: null`, đừng tự đoán.
+- Luật thi mới là một **bộ luật mới** có `effective` riêng trong `rules`, không sửa bộ đã ban hành. Chưa có cấu trúc đề thì `draw` chia theo tỉ lệ đề hiện nay kèm `provisional: true`; có bản chính thức thì thay `draw` và bỏ `provisional`.
 
 ## Nguồn
 

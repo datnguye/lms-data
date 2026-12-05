@@ -1,0 +1,27 @@
+{
+  "source": "Luật Trật tự, an toàn giao thông đường bộ 2024 (văn bản hợp nhất 55/VBHN-VPQH), Điều 57, 59, 89",
+  "groups": [
+    {"id": "motorbike", "name": "Xe máy"},
+    {"id": "car", "name": "Ô tô con"},
+    {"id": "truck", "name": "Xe tải"},
+    {"id": "bus", "name": "Xe khách"},
+    {"id": "trailer", "name": "Xe kéo rơ moóc"}
+  ],
+  "classes": [
+    {"id": "a1", "name": "A1", "group": "motorbike", "covers": "Mô tô hai bánh đến 125 cm³ hoặc động cơ điện đến 11 kW", "age": 18, "old": [], "keywords": "moto xe gắn máy"},
+    {"id": "a", "name": "A", "group": "motorbike", "covers": "Mô tô hai bánh trên 125 cm³ hoặc động cơ điện trên 11 kW, và xe hạng A1", "age": 18, "old": ["A2"], "keywords": "moto xe gắn máy"},
+    {"id": "b1", "name": "B1", "group": "motorbike", "covers": "Mô tô ba bánh và xe hạng A1", "age": 18, "old": ["A3"], "keywords": "moto xe gắn máy"},
+    {"id": "b", "name": "B", "group": "car", "covers": "Ô tô số sàn hoặc số tự động đến 8 chỗ (không kể ghế lái), ô tô tải đến 3.500 kg", "age": 18, "old": ["B1", "B2"], "keywords": "xe con xe hơi oto 4 5 7 chỗ"},
+    {"id": "c1", "name": "C1", "group": "truck", "covers": "Ô tô tải trên 3.500 đến 7.500 kg, và xe hạng B", "age": 18, "old": [], "keywords": "oto ô tô"},
+    {"id": "c", "name": "C", "group": "truck", "covers": "Ô tô tải trên 7.500 kg, và xe hạng B, C1", "age": 21, "old": [], "keywords": "oto ô tô"},
+    {"id": "d1", "name": "D1", "group": "bus", "covers": "Ô tô khách trên 8 đến 16 chỗ (không kể ghế lái), và xe hạng B, C1, C", "age": 24, "old": [], "keywords": "oto xe buýt"},
+    {"id": "d2", "name": "D2", "group": "bus", "covers": "Ô tô khách, xe buýt trên 16 đến 29 chỗ (không kể ghế lái), và xe hạng B, C1, C, D1", "age": 24, "old": ["D"], "keywords": "oto xe buýt"},
+    {"id": "d", "name": "D", "group": "bus", "covers": "Ô tô khách, xe buýt trên 29 chỗ (không kể ghế lái), xe giường nằm, và xe hạng B, C1, C, D1, D2", "age": 27, "old": ["E"], "keywords": "oto xe buýt"},
+    {"id": "be", "name": "BE", "group": "trailer", "covers": "Xe hạng B kéo rơ moóc trên 750 kg", "age": 21, "old": ["FB2"], "keywords": "oto ô tô"},
+    {"id": "c1e", "name": "C1E", "group": "trailer", "covers": "Xe hạng C1 kéo rơ moóc trên 750 kg", "age": 24, "old": [], "keywords": "oto ô tô"},
+    {"id": "ce", "name": "CE", "group": "trailer", "covers": "Xe hạng C kéo rơ moóc trên 750 kg, và xe đầu kéo", "age": 24, "old": ["FC"], "keywords": "oto ô tô"},
+    {"id": "d1e", "name": "D1E", "group": "trailer", "covers": "Xe hạng D1 kéo rơ moóc trên 750 kg", "age": 27, "old": [], "keywords": "oto ô tô"},
+    {"id": "d2e", "name": "D2E", "group": "trailer", "covers": "Xe hạng D2 kéo rơ moóc trên 750 kg", "age": 27, "old": ["FD"], "keywords": "oto ô tô"},
+    {"id": "de", "name": "DE", "group": "trailer", "covers": "Xe hạng D kéo rơ moóc trên 750 kg, và xe khách nối toa", "age": 27, "old": ["FE"], "keywords": "oto ô tô"}
+  ]
+}
