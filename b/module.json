@@ -14,6 +14,16 @@
   ],
   "journey": {
     "checked": "2026-12-05",
+    "timeline": [
+      {"label": "Khai giảng", "text": "Trường gửi đăng ký khóa học của bạn lên Sở Xây dựng trong 7 ngày làm việc kể từ ngày khai giảng."},
+      {"label": "Học ở trường", "span": "Tối đa 90 ngày", "text": "Lý thuyết, mô phỏng, sa hình và lái trên đường; thiết bị DAT ghi đủ quãng đường và giờ lái."},
+      {"label": "Kiểm tra cuối khóa", "text": "Trường kiểm tra lý thuyết, mô phỏng, sa hình, tiến lùi hình chữ chi và lái trên đường. Quá 1 năm chưa đạt thì phải học lại."},
+      {"label": "Trường báo học xong", "span": "Trong 2 ngày làm việc", "text": "Trường cấp giấy xác nhận học xong và gửi danh sách lên Sở Xây dựng."},
+      {"label": "Sở Xây dựng kiểm dữ liệu DAT", "span": "Tới 7 ngày", "text": "Sở đối chiếu quãng đường và giờ lái trên đường rồi đưa lên hệ thống, nên ngày thi sớm nhất có thể lùi vài ngày."},
+      {"label": "Nộp hồ sơ dự thi", "span": "Ít nhất 7 ngày làm việc trước kỳ thi", "text": "Luật không bắt chờ 20 ngày sau khi học xong. Chờ bao lâu là tùy lịch kiểm tra cuối khóa của trường và lịch thi của Phòng CSGT, công bố trước ngày 20 của tháng trước."},
+      {"label": "Nhận lịch thi", "span": "Ít nhất 2 ngày làm việc trước kỳ thi", "text": "Phòng CSGT báo giờ và nơi thi. Đã báo lịch mà không đến thì mất phí."},
+      {"label": "Thi sát hạch", "text": "Lý thuyết, sa hình rồi đường trường. Đạt hết thì bằng điện tử được cấp trong 2 giờ sau khi kỳ thi kết thúc."}
+    ],
     "steps": [
       { "title": "Kiểm tra điều kiện", "summary": "Đủ 18 tuổi và đủ sức khỏe", "source": "Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 57, 59; Thông tư 36/2024/TT-BYT; Thông tư 108/2026/TT-BCA, Điều 16, 18", "items": [
         {"label": "Tuổi", "text": "Đủ 18 tuổi tính đến ngày thi."},
@@ -44,7 +54,9 @@
         {"label": "Hồ sơ", "text": "Giấy xác nhận học xong khóa và giấy khám sức khỏe còn hạn. Thi lại thì thêm biên bản kỳ trước."},
         {"label": "Phí thi", "text": "Lý thuyết 100.000, sa hình 350.000, đường trường 80.000 đồng, tính mỗi lần thi. Đủ ba phần là 530.000 đồng."},
         {"label": "Phạt nguội", "text": "Còn vi phạm giao thông chưa xử lý xong thì chưa được thi. Kiểm tra trước khi đăng ký."},
-        {"label": "Lịch thi", "text": "Bạn được báo giờ và nơi thi trước ít nhất 2 ngày làm việc. Đã báo lịch mà không đến thì mất phí."}
+        {"label": "Lịch thi", "text": "Bạn được báo giờ và nơi thi trước ít nhất 2 ngày làm việc. Đã báo lịch mà không đến thì mất phí."},
+        {"label": "Chờ bao lâu", "text": "Luật không bắt chờ 20 ngày sau khi học xong. Chờ bao lâu là tùy lịch kiểm tra cuối khóa của trường và lịch thi của Phòng CSGT, công bố trước ngày 20 của tháng trước."},
+        {"label": "Dữ liệu DAT", "text": "Sau khi trường gửi danh sách học xong, Sở Xây dựng có tới 7 ngày để kiểm dữ liệu DAT, nên ngày thi sớm nhất có thể lùi vài ngày."}
       ] },
       { "title": "Thi lý thuyết", "summary": "Phần 1/3, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 12", "items": [
         {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2026-12-31"},
