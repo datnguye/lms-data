@@ -103,7 +103,182 @@
           "chapter": 6,
           "count": 14
         }
-      ]
+      ],
+      "road": {
+        "source": "Thông tư 12/2025/TT-BCA Phụ lục IV mục C.II",
+        "start": 100,
+        "passMark": 80,
+        "commands": [
+          {
+            "id": "start",
+            "name": "Xuất phát",
+            "do": "Thắt dây an toàn, bật xi nhan trái, nhả phanh tay, trong 15 m tăng từ số 1 lên số 3",
+            "window": 15,
+            "gear": 3
+          },
+          {
+            "id": "gearUp",
+            "name": "Tăng số, tăng tốc độ",
+            "do": "Trong 100 m tăng lên 1 tay số và tốc độ tăng thêm ít nhất 5 km/h",
+            "window": 100,
+            "gears": 1,
+            "kmh": 5
+          },
+          {
+            "id": "gearDown",
+            "name": "Giảm số, giảm tốc độ",
+            "do": "Trong 100 m giảm xuống 1 tay số và tốc độ giảm ít nhất 5 km/h",
+            "window": 100,
+            "gears": 1,
+            "kmh": 5
+          },
+          {
+            "id": "finish",
+            "name": "Kết thúc",
+            "do": "Bật xi nhan phải trong 5 m, lái sát lề phải, dừng xe, về số không (số P), kéo phanh tay",
+            "window": null,
+            "signal": 5
+          }
+        ],
+        "situations": [
+          {
+            "id": "light",
+            "name": "Đèn tín hiệu giao thông",
+            "do": "Đèn đỏ: dừng trước vạch dừng, chờ đèn xanh rồi mới đi",
+            "window": null
+          },
+          {
+            "id": "pedestrian",
+            "name": "Người đi bộ qua đường",
+            "do": "Dừng trước vạch dành cho người đi bộ, chờ người đi bộ qua hết",
+            "window": null
+          },
+          {
+            "id": "oncoming",
+            "name": "Xe đi ngược chiều",
+            "do": "Giảm tốc độ (đạp phanh), đi về bên phải, không ở làn trái khi gặp xe",
+            "window": null
+          }
+        ],
+        "faults": [
+          {
+            "id": "start-belt",
+            "in": "start",
+            "check": "belt",
+            "text": "Không thắt dây an toàn, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "start-signal",
+            "in": "start",
+            "check": "signal",
+            "text": "Không bật đèn xi nhan trái khi xuất phát, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "start-handbrake",
+            "in": "start",
+            "check": "handbrake",
+            "text": "Không nhả hết phanh tay khi khởi hành, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "start-gears",
+            "in": "start",
+            "check": "gears",
+            "text": "Trong khoảng 15 m không tăng từ số 1 lên số 3, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "start-late",
+            "in": "start",
+            "check": "late",
+            "text": "Quá 30 giây kể từ khi có lệnh xuất phát, chưa khởi hành xe qua vị trí xuất phát, bị đình chỉ sát hạch",
+            "points": "stop",
+            "seconds": 30
+          },
+          {
+            "id": "gear-up",
+            "in": "gearUp",
+            "check": "change",
+            "text": "Trong khoảng 100 m không tăng được số, tốc độ bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "gear-down",
+            "in": "gearDown",
+            "check": "change",
+            "text": "Trong khoảng 100 m không giảm được số, tốc độ, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "finish-signal",
+            "in": "finish",
+            "check": "signal",
+            "text": "Không bật đèn xi nhan phải, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "finish-neutral",
+            "in": "finish",
+            "check": "neutral",
+            "text": "Khi xe dừng hẳn, không về được số \"không\" (đối với xe số sàn), số \"P\" (đối với xe chuyển số tự động (bao gồm cả xe ô tô điện)), bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "finish-handbrake",
+            "in": "finish",
+            "check": "handbrake",
+            "text": "Không kéo phanh tay khi xe dừng hẳn, bị trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "low-gear",
+            "in": "any",
+            "check": "lowGear",
+            "text": "Sử dụng từ tay số 3 trở lên khi tốc độ xe chạy dưới 20 km/h, cứ 03 giây trừ 02 điểm",
+            "points": 2,
+            "gear": 3,
+            "kmh": 20,
+            "every": 3
+          },
+          {
+            "id": "lane-signal",
+            "in": "any",
+            "check": "laneSignal",
+            "text": "Vi phạm quy tắc giao thông đường bộ, bị trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "red",
+            "in": "light",
+            "check": "red",
+            "text": "Vi phạm quy tắc giao thông đường bộ, bị trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "yield",
+            "in": "pedestrian",
+            "check": "yield",
+            "text": "Vi phạm quy tắc giao thông đường bộ, bị trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "ignored",
+            "in": "any",
+            "check": "ignored",
+            "text": "Không thực hiện theo hiệu lệnh của sát hạch viên, bị đình chỉ sát hạch",
+            "points": "stop"
+          },
+          {
+            "id": "accident",
+            "in": "any",
+            "check": "accident",
+            "text": "Xử lý tình huống không hợp lý gây tai nạn, bị đình chỉ sát hạch",
+            "points": "stop"
+          }
+        ]
+      }
     },
     {
       "id": "tt108-2026",
@@ -140,7 +315,311 @@
           "count": 24
         }
       ],
-      "provisional": true
+      "provisional": true,
+      "road": {
+        "source": "Thông tư 108/2026/TT-BCA Phụ lục III mục B.4.4, B.4.5, B.4.6",
+        "start": 100,
+        "passMark": 80,
+        "commands": [
+          {
+            "id": "start",
+            "name": "Kiểm tra an toàn xe và xuất phát",
+            "do": "Thắt dây an toàn, bật xi nhan trái, nhả phanh đỗ, trong 15 m tăng số",
+            "window": 15,
+            "gear": 2
+          },
+          {
+            "id": "overtake",
+            "name": "Tăng tốc vượt xe",
+            "do": "Bấm còi hoặc nháy đèn pha, bật xi nhan trái rồi sang làn trái để vượt",
+            "window": null
+          },
+          {
+            "id": "laneChange",
+            "name": "Tăng tốc, chuyển làn",
+            "do": "Bật xi nhan về phía được lệnh rồi chuyển sang làn bên cạnh, mỗi lần một làn",
+            "window": null
+          },
+          {
+            "id": "turnLeft",
+            "name": "Chuyển hướng rẽ trái",
+            "do": "Giảm tốc độ, bật xi nhan trái, chuyển dần sang làn trái ngoài cùng trước ngã tư",
+            "window": null
+          },
+          {
+            "id": "turnRight",
+            "name": "Chuyển hướng rẽ phải",
+            "do": "Giảm tốc độ, bật xi nhan phải, chuyển dần sang làn phải ngoài cùng trước ngã tư",
+            "window": null
+          },
+          {
+            "id": "hazard",
+            "name": "Dừng xe khi gặp tình huống nguy hiểm",
+            "do": "Bật xi nhan phải, dừng xe sát lề phải, về số N (số P), kéo phanh đỗ, bật đèn cảnh báo nguy hiểm, đặt biển cảnh báo sau xe",
+            "window": null
+          },
+          {
+            "id": "finish",
+            "name": "Mở cửa xe và kết thúc",
+            "do": "Giảm số, giảm tốc độ, bật xi nhan phải, dừng xe sát lề phải (cách lề không quá 0,25 m), về số không, kéo phanh tay",
+            "window": null,
+            "signal": null
+          }
+        ],
+        "situations": [
+          {
+            "id": "oncoming",
+            "name": "Tránh xe đi ngược chiều",
+            "do": "Giảm tốc độ (đạp phanh), đi về bên phải, không ở làn trái khi gặp xe",
+            "window": null
+          },
+          {
+            "id": "pedestrian",
+            "name": "Nhường đường cho người đi bộ",
+            "do": "Dừng trước vạch dành cho người đi bộ, chờ người đi bộ qua hết",
+            "window": null
+          },
+          {
+            "id": "minorRoad",
+            "name": "Từ đường nhánh ra đường chính",
+            "do": "Giảm tốc độ, dừng nhường xe trên đường chính rồi mới nhập vào",
+            "window": null
+          },
+          {
+            "id": "light",
+            "name": "Chấp hành tín hiệu đèn giao thông",
+            "do": "Đèn đỏ: dừng trước vạch dừng, chờ đèn xanh rồi mới đi",
+            "window": null
+          }
+        ],
+        "faults": [
+          {
+            "id": "start-belt",
+            "in": "start",
+            "check": "belt",
+            "text": "Không thắt dây an toàn, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "start-signal",
+            "in": "start",
+            "check": "signal",
+            "text": "Không bật đèn xi nhan trái khi xuất phát, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "start-handbrake",
+            "in": "start",
+            "check": "handbrake",
+            "text": "Không nhả hoặc nhả không hết phanh đỗ khi khởi hành, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "start-gears",
+            "in": "start",
+            "check": "gears",
+            "text": "Trong khoảng 15 m không tăng số, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "start-late",
+            "in": "start",
+            "check": "late",
+            "text": "Quá 30 giây kể từ khi có lệnh xuất phát, chưa khởi hành xe qua vị trí xuất phát, bị đình chỉ sát hạch",
+            "points": "stop",
+            "seconds": 30
+          },
+          {
+            "id": "overtake-warn",
+            "in": "overtake",
+            "check": "warn",
+            "text": "Không báo hiệu nhấp nháy bằng đèn chiếu sáng phía trước hoặc còi, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "overtake-signal",
+            "in": "overtake",
+            "check": "signal",
+            "text": "Không bật đèn xi nhan trái khi vượt, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "lane-signal",
+            "in": "any",
+            "check": "laneSignal",
+            "text": "Không có tín hiệu trước khi chuyển làn, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "two-lanes",
+            "in": "laneChange",
+            "check": "twoLanes",
+            "text": "Chuyển hai làn cùng một lúc, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "turn-left-signal",
+            "in": "turnLeft",
+            "check": "signal",
+            "text": "Không bật xi nhan trái, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "turn-left-slow",
+            "in": "turnLeft",
+            "check": "slow",
+            "text": "Không giảm tốc độ về mức an toàn trước khi chuyển hướng, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "turn-left-lane",
+            "in": "turnLeft",
+            "check": "lane",
+            "text": "Không thực hiện chuyển dần làn đường sang hướng cần chuyển, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "turn-right-signal",
+            "in": "turnRight",
+            "check": "signal",
+            "text": "Không bật xi nhan phải, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "turn-right-slow",
+            "in": "turnRight",
+            "check": "slow",
+            "text": "Không giảm tốc độ về mức an toàn trước khi chuyển hướng, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "turn-right-lane",
+            "in": "turnRight",
+            "check": "lane",
+            "text": "Không thực hiện chuyển dần làn đường sang hướng cần chuyển, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "oncoming-slow",
+            "in": "oncoming",
+            "check": "slow",
+            "text": "Không giảm tốc độ hoặc không có thao tác chuyển từ chân ga sang chân phanh, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "yield",
+            "in": "pedestrian",
+            "check": "yield",
+            "text": "Không nhường đường tại nơi có vạch kẻ đường hoặc báo hiệu khác dành cho người đi bộ hoặc tại nơi mà người đi bộ, xe lăn của người khuyết tật đang qua đường, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "hazard-signal",
+            "in": "hazard",
+            "check": "signal",
+            "text": "Không bật đèn xi nhan phải trước khi dừng xe, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "hazard-neutral",
+            "in": "hazard",
+            "check": "neutral",
+            "text": "Dừng xe nhưng không giảm hết số (đối với xe số), trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "hazard-handbrake",
+            "in": "hazard",
+            "check": "handbrake",
+            "text": "Khi dừng xe, không sử dụng phanh đỗ, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "hazard-no-stop",
+            "in": "hazard",
+            "check": "ignored",
+            "text": "Không dừng xe, bị đình chỉ sát hạch",
+            "points": "stop"
+          },
+          {
+            "id": "hazard-triangle",
+            "in": "hazard",
+            "check": "triangle",
+            "text": "Không đặt cảnh báo, bị đình chỉ sát hạch",
+            "points": "stop"
+          },
+          {
+            "id": "minor-slow",
+            "in": "minorRoad",
+            "check": "slow",
+            "text": "Không giảm tốc độ, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "minor-yield",
+            "in": "minorRoad",
+            "check": "yield",
+            "text": "Không nhường đường cho xe ưu tiên, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "past-line",
+            "in": "light",
+            "check": "pastLine",
+            "text": "Dừng xe quá vạch dừng quy định, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "red",
+            "in": "light",
+            "check": "red",
+            "text": "Vi phạm tín hiệu đèn điều khiển giao thông (đi qua ngã tư khi đèn tín hiệu màu đỏ), bị đình chỉ sát hạch",
+            "points": "stop"
+          },
+          {
+            "id": "finish-gear-down",
+            "in": "finish",
+            "check": "gearDown",
+            "text": "Không giảm số, giảm tốc độ, trừ 05 điểm",
+            "points": 5
+          },
+          {
+            "id": "finish-edge",
+            "in": "finish",
+            "check": "edge",
+            "text": "Dừng xe cách lề đường quá 0,25m, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "finish-signal",
+            "in": "finish",
+            "check": "signal",
+            "text": "Không bật xi nhan, trừ 10 điểm",
+            "points": 10
+          },
+          {
+            "id": "finish-ignored",
+            "in": "finish",
+            "check": "ignored",
+            "text": "Không chấp hành theo hiệu lệnh của sát hạch viên bị đình chỉ sát hạch",
+            "points": "stop"
+          },
+          {
+            "id": "ignored",
+            "in": "any",
+            "check": "ignored",
+            "text": "Không thực hiện theo hiệu lệnh của sát hạch viên, bị đình chỉ sát hạch",
+            "points": "stop"
+          },
+          {
+            "id": "accident",
+            "in": "any",
+            "check": "accident",
+            "text": "Xử lý tình huống không hợp lý gây tai nạn, bị đình chỉ sát hạch",
+            "points": "stop"
+          }
+        ]
+      }
     }
   ],
   "simulator": null,
