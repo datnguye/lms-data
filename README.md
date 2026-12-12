@@ -6,7 +6,7 @@ Dữ liệu module cho một nền tảng luyện thi lý thuyết: mỗi thư m
 
 | Thư mục | Nội dung |
 |---|---|
-| `b/` | Thi sát hạch bằng lái xe hạng B (số sàn và số tự động thi chung phần lý thuyết): bộ 600 câu (Công văn 2262/CSGT-P5, từ 01/06/2025), các bộ luật thi theo ngày hiệu lực; sa hình: bộ luật và bảng lỗi (`module.json` › `simulator`), sân mẫu loại 2 cùng lần thi tự động (`course.json`), khẩu lệnh máy chấm (`voice/*.mp3`) |
+| `b/` | Thi sát hạch bằng lái xe hạng B (số sàn và số tự động thi chung phần lý thuyết): bộ 600 câu (Công văn 2262/CSGT-P5, từ 01/06/2025), các bộ luật thi theo ngày hiệu lực; sa hình: bộ luật và bảng lỗi (`module.json` › `simulator`), hai sân: sân mẫu loại 2 cùng lần thi tự động (`course.json`) và sân miền Đông phỏng đoán (`mien-dong.json`), khẩu lệnh máy chấm (`voice/*.mp3`) |
 | `a1/` | Thi sát hạch bằng lái xe máy hạng A1: 250 câu chọn từ bộ 600 (Công văn 2262 Phụ lục 1), 20 câu điểm liệt; `source600` là số câu trong bộ 600 |
 
 ## Lược đồ
@@ -14,7 +14,8 @@ Dữ liệu module cho một nền tảng luyện thi lý thuyết: mỗi thư m
 - `module.json`: `order`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name, groups }]`, `journey` (lộ trình lấy bằng), `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, provisional, draw }`), `day`, `simulator`.
 - `classes.json`: 15 hạng bằng của luật, `{ source, groups: [{ id, name }], classes: [{ id, name, group, covers, age, old, keywords }] }`; hạng có thư mục cùng `id` là học được.
 - `questions.json`: `[{ id, chapter, text, options, answer, critical, image, group, explain }]`; `group` và `explain` `{ why, tip, source }` do trang soạn, không thuộc bản chính thức; `id` liên tục từ 1, `answer` là số thứ tự (từ 1) của đáp án đúng, `image` là tên tệp trong `images/` hoặc `null`; hình xuất ở mật độ 2x.
-- `course.json` và `voice/` (khi `simulator` khác `null`): hình học sân, kịch bản lần thi tự động và một tệp MP3 cho mỗi câu máy chấm đọc. Lược đồ đầy đủ ở đặc tả của [lms-driver](https://github.com/datnguye/lms-driver) (mục *Sa hình của module*).
+- `simulator.courses` `[{ id, file }]` (ít nhất một, sân đầu là mặc định): các tệp sân của module (`course.json`, `mien-dong.json`), mỗi tệp một sân với `name`, `note` riêng; mọi sân của một module dùng chung `voice/` nên giữ cùng `car.number`. `simulator.course` (tên tệp sân cũ) còn giữ tới khi bản trang đọc `courses` đã phát hành, rồi bỏ.
+- Tệp sân và `voice/` (khi `simulator` khác `null`): hình học sân, kịch bản lần thi tự động và một tệp MP3 cho mỗi câu máy chấm đọc. Lược đồ đầy đủ ở đặc tả của [lms-driver](https://github.com/datnguye/lms-driver) (mục *Sa hình của module*).
 
 ## Sửa dữ liệu
 
@@ -34,6 +35,8 @@ Nội dung giữ nguyên văn bản chính thức, kể cả vài lỗi gõ dấ
 - **Được** sao chép và chia sẻ lại, kể cả cho mục đích thương mại, miễn là **ghi nguồn**: `Dữ liệu: lms-data của datnguye (https://github.com/datnguye/lms-data), CC BY-ND 4.0`.
 - **Không được** phân phối bản đã chỉnh sửa, kể cả việc **gỡ hay che watermark `© datnguye`** trên hình.
 - Cần bản hình **không watermark**: liên hệ maintainer và ủng hộ **$39** qua [BuyMeACoffee](https://www.buymeacoffee.com/datnguye). Dê sẽ gửi bạn bản sạch sẽ, kèm một cái gật đầu biết ơn.
+
+Sân `b/mien-dong.json` là **phỏng đoán**, không phải bản vẽ của trung tâm: thứ tự bài và các mốc ghi «theo video hướng dẫn» lấy từ [video hướng dẫn sân sát hạch miền Đông](https://www.youtube.com/watch?v=Kw588RAV3As) (tháng 11/2026), trên OpenStreetMap (© OpenStreetMap contributors, dữ liệu theo giấy phép [ODbL](https://opendatacommons.org/licenses/odbl/)) chỉ xem ranh giới sân và đường quanh sân; vị trí, kích thước từng bài và cả khổ sân vẽ theo lưới QCVN 15:2026 như sân mẫu, không theo tỉ lệ OpenStreetMap (ranh giới trên đó cỡ 154 × 189 m, sơ đồ thì 174 × 132 m), sơ đồ vuông theo trục trong khi sân thật nằm xiên. Lời trong video chỉ nhắc tới hai điểm tình huống nguy hiểm; sân loại 2 cần ba, nên điểm thứ ba là đoán. Đoán có cơ sở, nhưng vẫn là đoán: đi thi thì tin thầy hơn tin sơ đồ.
 
 Khẩu lệnh trong `b/voice/` được tổng hợp bằng Piper với giọng `vi_VN-vais1000-medium`, học từ bộ dữ liệu VAIS-1000 theo giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.vi); không phải giọng máy chấm thật.
 

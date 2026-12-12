@@ -1,0 +1,1752 @@
+{
+  "name": "Sân miền Đông (phỏng đoán)",
+  "note": "Phỏng theo sân Trung tâm sát hạch lái xe miền Đông (TP.HCM). Thứ tự bài và hai điểm tình huống nguy hiểm theo video hướng dẫn tháng 11/2026, điểm thứ ba là đoán; vị trí, kích thước bài là ước lượng; sân thật xoay chéo so với hình. Đi thi, tin thầy hơn tin sơ đồ. Tham khảo OpenStreetMap (© OpenStreetMap contributors).",
+  "type": 2,
+  "size": [174, 132],
+  "car": {
+    "length": 4.4,
+    "width": 1.7,
+    "wheelbase": 2.6,
+    "track": 1.5,
+    "tyre": 0.185,
+    "turnRadius": 5.1,
+    "number": 17
+  },
+  "order": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+  "route": "M116.05 118 H15.95 A6 6 0 0 1 9.95 112 V110.8 A6 6 0 0 1 15.95 104.8 H97.9 V96 H119.95 A6 6 0 0 0 125.95 90 V15.95 A6 6 0 0 1 131.95 9.95 H136 A6 6 0 0 1 142 15.95 V26 C142 32.5 135 30.7 135 37.2 C135 45.1 149 42.9 149 50.8 C149 57.3 142 55.5 142 62 V68.05 A6 6 0 0 1 136 74.05 H86 C76 74.05 76 67 66 67 H15.95 A6 6 0 0 1 9.95 61 V15.95 A6 6 0 0 1 15.95 9.95 H116.05 A6 6 0 0 1 122.05 15.95 V71.95 A6 6 0 0 0 128.05 77.95 H160.5 A6 6 0 0 0 166.5 71.95 V12.05 A6 6 0 0 0 160.5 6.05 H15.95 A9.9 9.9 0 0 0 6.05 15.95 V71.95 A6 6 0 0 0 12.05 77.95 H116.05 A6 6 0 0 1 122.05 83.95 V112 A6 6 0 0 1 116.05 118",
+  "branches": [
+    "M122.05 11.7 V20"
+  ],
+  "lanes": {
+    "width": 3.9,
+    "line": 0.1,
+    "twoLane": [
+      {
+        "from": [122.05, 18],
+        "to": [122.05, 66],
+        "taperIn": 0,
+        "taperOut": 0
+      },
+      {
+        "from": [116, 74.05],
+        "to": [88, 74.05],
+        "taperIn": 0,
+        "taperOut": 0
+      },
+      {
+        "from": [136, 6.05],
+        "to": [18, 6.05],
+        "taperIn": 0,
+        "taperOut": 0
+      },
+      {
+        "from": [6.05, 18],
+        "to": [6.05, 58],
+        "taperIn": 0,
+        "taperOut": 0
+      },
+      {
+        "from": [122.05, 84],
+        "to": [122.05, 90],
+        "taperIn": 0,
+        "taperOut": 0
+      }
+    ]
+  },
+  "tubeWidth": 0.1,
+  "open": [
+    [19, 65.2, 62, 74.6],
+    [48.85, 59.8, 51.15, 65.7],
+    [36.85, 59.8, 39.15, 65.7],
+    [133.2, 79.45, 145.8, 82.55],
+    [147.8, 79.45, 160.4, 82.55],
+    [118, 70, 130, 82]
+  ],
+  "exercises": [
+    {
+      "no": 1,
+      "at": [112, 127.4],
+      "lines": {
+        "start": [109, 120, 109, 116]
+      },
+      "view": [90, 108, 34, 20],
+      "lesson": {
+        "goal": "Có lệnh xuất phát thì bật xi nhan trái và cho xe qua vạch xuất phát trong 20 giây.",
+        "steps": [
+          {
+            "text": "Chỉnh ghế, chỉnh gương, thắt dây an toàn",
+            "at": [114, 118]
+          },
+          {
+            "text": "Đạp hết côn và phanh, nổ máy (cần số ở N, phanh tay đang kéo)",
+            "auto": "Đạp phanh, nổ máy (cần số ở P, phanh tay đang kéo)",
+            "at": [114, 118]
+          },
+          {
+            "text": "Đạp côn, vào số 1, giữ côn và phanh, chờ lệnh",
+            "auto": "Giữ phanh, chuyển cần số sang D, chờ lệnh",
+            "at": [114, 118]
+          },
+          {
+            "text": "Nghe «Bắt đầu thi»: bật xi nhan trái, nhả phanh tay",
+            "at": [114, 118],
+            "say": "start"
+          },
+          {
+            "text": "Nhả côn từ từ tới khi xe rung nhẹ (nửa côn), xe bò qua vạch xuất phát, chưa cần ga",
+            "auto": "Nhả phanh từ từ, xe tự bò qua vạch xuất phát",
+            "at": [106.2, 118],
+            "mark": [109, 118]
+          },
+          {
+            "text": "Qua vạch xuất phát khoảng 5 m nghe «tính tong» thứ nhất: tắt xi nhan",
+            "at": [104.5, 118],
+            "sound": "chime"
+          }
+        ],
+        "look": [
+          "Không cần căn vạch: chỉ cần xe đi thẳng giữa làn.",
+          "Chân côn giữ ở điểm xe rung nhẹ; nhả nhanh là chết máy."
+        ],
+        "traps": [
+          [
+            "Hồi hộp ngồi chờ, quá 20 giây chưa qua vạch",
+            "Chỉnh ghế, gương, vào số trước khi máy đọc «Bắt đầu thi». Sau câu đó chỉ còn bật xi nhan, nhả phanh tay và nhả côn."
+          ],
+          [
+            "Quên tắt xi nhan sau tiếng «tính tong»",
+            "Đặt sẵn tay trái lên cần xi nhan, nghe «tính tong» là gạt về."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 2,
+      "at": [97, 127.4],
+      "yellow": true,
+      "lines": {
+        "start": [101.5, 119.95, 101.5, 116.05],
+        "stop": [
+          [98, 120, 98, 116]
+        ]
+      },
+      "crosswalk": [
+        [93.5, 119.25, 96.5, 119.75],
+        [93.5, 118.25, 96.5, 118.75],
+        [93.5, 117.25, 96.5, 117.75],
+        [93.5, 116.25, 96.5, 116.75]
+      ],
+      "view": [87, 108, 30, 20],
+      "lesson": {
+        "goal": "Dừng trước vạch người đi bộ, mũi xe cách vạch dừng không quá 50 cm, rồi đi tiếp.",
+        "steps": [
+          {
+            "text": "Vài mét sau, bánh trước qua vạch vàng nghe «tính tong» thứ hai: đã vào bài 2, chuẩn bị dừng",
+            "at": [102.6, 118],
+            "mark": [101.5, 118],
+            "sound": "chime"
+          },
+          {
+            "text": "Đạp côn, phanh từ từ; dừng hẳn khi bánh sau vừa qua vạch vàng",
+            "auto": "Phanh từ từ; dừng hẳn khi bánh sau vừa qua vạch vàng",
+            "at": [100.5, 118],
+            "mark": [101.5, 118]
+          },
+          {
+            "text": "Nghe «tút»: nhả phanh, nhả côn từ từ, đi tiếp",
+            "auto": "Nghe «tút»: nhả phanh, đi tiếp",
+            "at": [92, 118],
+            "sound": "tut"
+          }
+        ],
+        "look": [
+          "Ở sân miền Đông (theo video hướng dẫn): thầy dạy dừng khi bánh xe đè vạch vàng thứ hai. Sơ đồ này chỉ vẽ một vạch vàng; hỏi thầy vạch thứ hai nằm đâu trên sân thật.",
+          "Trên sơ đồ này: bánh sau vừa qua vạch vàng thì mũi xe sát vạch dừng (vạch vàng cách vạch dừng 3,5 m).",
+          "Ở sân thật, mỗi trường dạy một mốc riêng cho xe của mình, ví dụ chốt cửa xe ngang cột biển báo. Hỏi thầy mốc của đúng xe bạn thi."
+        ],
+        "traps": [
+          [
+            "Nghe «tính tong» là dừng ngay",
+            "«Tính tong» chỉ báo đã vào bài. Dừng ngay lúc đó thì mũi xe còn xa vạch, bị trừ 5 điểm."
+          ],
+          [
+            "Đạp phanh mà quên côn, xe chết máy",
+            "Xe đang bò số 1: đạp côn và phanh cùng lúc để dừng hẳn. Đi nhanh hơn thì phanh trước, gần dừng mới đạp côn (tham khảo)."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 3,
+      "at": [62, 127.4],
+      "yellow": true,
+      "lines": {
+        "start": [81.5, 119.95, 81.5, 116.05],
+        "stop": [
+          [78, 120, 78, 116]
+        ]
+      },
+      "slope": {
+        "foot": [86, 118],
+        "dir": [-1, 0],
+        "up": 15,
+        "top": 8,
+        "down": 15,
+        "grade": 0.1,
+        "width": 3.9
+      },
+      "view": [46, 107, 44, 21],
+      "lesson": {
+        "goal": "Dừng trên dốc đúng vạch, giữ xe không tụt, khởi hành trong 30 giây kể từ lúc dừng.",
+        "steps": [
+          {
+            "text": "Lên dốc bằng số 1, chậm đều",
+            "at": [85, 118]
+          },
+          {
+            "text": "Bánh sau vừa qua vạch vàng: đạp côn, phanh dừng hẳn, giữ chân phanh",
+            "auto": "Bánh sau vừa qua vạch vàng: phanh dừng hẳn, giữ chân phanh",
+            "at": [80.5, 118],
+            "mark": [81.5, 118]
+          },
+          {
+            "text": "Nghe «tút»: máy đã nhận xe dừng. Từ lúc dừng bạn có 30 giây để qua vạch, tụt quá 50 cm là bị đình chỉ",
+            "at": [80.5, 118],
+            "sound": "tut"
+          },
+          {
+            "text": "Cách dùng phanh tay (tham khảo, nhiều trường dạy): kéo phanh tay, nhả phanh chân, nhả côn tới khi xe rung nhẹ, thêm ga",
+            "auto": "Cách dùng phanh tay (tham khảo): kéo phanh tay, chuyển chân sang ga đạp nhẹ",
+            "at": [80.5, 118]
+          },
+          {
+            "text": "Nhả phanh tay; xe nhích lên thì nhả côn thêm. Không dùng phanh tay: giữ phanh chân, nhả côn tới khi xe rung, chuyển nhanh chân phanh sang ga",
+            "auto": "Nhả phanh tay, xe nhích lên dốc. Không dùng phanh tay: nhả phanh chân, đạp ga ngay",
+            "at": [74, 118]
+          },
+          {
+            "text": "Qua đỉnh dốc, xuống dốc chậm, chân sẵn trên phanh",
+            "at": [56, 118]
+          }
+        ],
+        "look": [
+          "Mốc dừng giống bài 2: bánh sau vừa qua vạch vàng.",
+          "Nửa côn: tiếng máy trầm xuống, thân xe rung nhẹ. Vòng tua bao nhiêu thì mỗi trường dạy một số (tham khảo)."
+        ],
+        "traps": [
+          [
+            "Nhả phanh tay khi chưa có nửa côn, xe tụt dốc",
+            "Tụt quá 50 cm là bị đình chỉ. Chưa thấy xe rung thì chưa nhả phanh tay."
+          ],
+          [
+            "Nhả côn quá nhanh, chết máy",
+            "Bị trừ 5 điểm, chưa trượt, nhưng 30 giây vẫn đang tính: đạp côn, phanh, kéo phanh tay, nổ máy lại rồi làm lại từ bước nửa côn."
+          ],
+          [
+            "Lúng túng quá 30 giây",
+            "Tập ở sân tập tới khi khởi hành ngang dốc thành phản xạ: phanh tay giữ xe, bạn có đủ thời gian."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 4,
+      "at": [89, 91.5],
+      "lines": {
+        "start": [79.1, 102.85, 79.1, 106.75],
+        "track": [
+          [87.5, 105.307, 83.1, 105.307],
+          [87.5, 105.793, 83.1, 105.793]
+        ]
+      },
+      "corners": [
+        [97.9, 104.8],
+        [97.9, 96]
+      ],
+      "view": [71.1, 80, 46, 31],
+      "lesson": {
+        "goal": "Cho bánh xe bên phải lăn trên vệt bánh xe, rồi qua hai góc vuông không đè vạch.",
+        "steps": [
+          {
+            "text": "Hết khúc vòng đầu đường, đi thẳng vào đường bài",
+            "at": [76.1, 104.8]
+          },
+          {
+            "text": "Bánh trước qua vạch cảm biến (không sơn): đã vào bài; đi số 1, thật chậm",
+            "at": [81.1, 104.8]
+          },
+          {
+            "text": "Căn mép phải nắp capo thẳng với vệt: bánh phải lăn lên vệt",
+            "at": [84.9, 104.8],
+            "mark": [85.3, 105.55]
+          },
+          {
+            "text": "Gương trái ngang góc vuông thứ nhất: đánh hết lái trái",
+            "at": [97.9, 102.8],
+            "mark": [99.85, 102.85]
+          },
+          {
+            "text": "Xe thẳng làn: trả lái. Gương phải ngang góc vuông thứ hai: đánh hết lái phải",
+            "at": [103.1, 96],
+            "mark": [99.85, 97.95]
+          },
+          {
+            "text": "Trả lái thẳng, ra khỏi bài (trong 2 phút)",
+            "at": [113.1, 96]
+          }
+        ],
+        "look": [
+          "Vệt bánh xe (tham khảo): nhìn mép phải nắp capo, cho nó «ăn» vào giữa vệt.",
+          "Đi chậm, có thể dừng lại chỉnh lái, miễn xong trong 2 phút (từ 01/03/2027 dừng sai chỗ có thể bị trừ 5 điểm).",
+          "Góc vuông: đợi gương ngang góc rồi mới đánh lái; đánh sớm thì bánh sau cắt góc, đè vạch.",
+          "Ở sân miền Đông (theo video hướng dẫn): có chai nước làm mốc."
+        ],
+        "traps": [
+          [
+            "Không lên vệt bánh xe",
+            "Bị loại. Vào bài thật chậm, căn từ xa, đừng chỉnh lái gấp sát vệt."
+          ],
+          [
+            "Đánh lái sớm ở góc vuông",
+            "Bánh sau đi trong bánh trước: phải chờ gương ngang góc."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 5,
+      "at": [112, 63.5],
+      "yellow": true,
+      "lines": {
+        "start": [124.05, 86.5, 127.85, 86.5],
+        "stop": [
+          [124, 83, 127.9, 83],
+          [131, 72.1, 131, 76],
+          [120.1, 69, 124, 69],
+          [117, 76, 117, 79.9]
+        ],
+        "exit": [124.05, 70, 127.85, 70]
+      },
+      "box": [118, 70, 130, 82],
+      "crosswalk": [
+        [120.35, 79.3, 120.85, 81.6],
+        [121.35, 79.3, 121.85, 81.6],
+        [122.35, 79.3, 122.85, 81.6],
+        [123.35, 79.3, 123.85, 81.6],
+        [124.35, 79.3, 124.85, 81.6],
+        [125.35, 79.3, 125.85, 81.6],
+        [126.35, 79.3, 126.85, 81.6],
+        [120.35, 70.4, 120.85, 72.7],
+        [121.35, 70.4, 121.85, 72.7],
+        [122.35, 70.4, 122.85, 72.7],
+        [123.35, 70.4, 123.85, 72.7],
+        [124.35, 70.4, 124.85, 72.7],
+        [125.35, 70.4, 125.85, 72.7],
+        [126.35, 70.4, 126.85, 72.7],
+        [127.3, 72.35, 129.6, 72.85],
+        [127.3, 73.35, 129.6, 73.85],
+        [127.3, 74.35, 129.6, 74.85],
+        [127.3, 75.35, 129.6, 75.85],
+        [127.3, 76.35, 129.6, 76.85],
+        [127.3, 77.35, 129.6, 77.85],
+        [127.3, 78.35, 129.6, 78.85],
+        [118.4, 72.35, 120.7, 72.85],
+        [118.4, 73.35, 120.7, 73.85],
+        [118.4, 74.35, 120.7, 74.85],
+        [118.4, 75.35, 120.7, 75.85],
+        [118.4, 76.35, 120.7, 76.85],
+        [118.4, 77.35, 120.7, 77.85],
+        [118.4, 78.35, 120.7, 78.85]
+      ],
+      "lights": [
+        {
+          "at": [129.4, 81.4],
+          "face": [0, 1]
+        },
+        {
+          "at": [129.4, 70.6],
+          "face": [1, 0]
+        },
+        {
+          "at": [118.6, 70.6],
+          "face": [0, -1]
+        },
+        {
+          "at": [118.6, 81.4],
+          "face": [-1, 0]
+        }
+      ],
+      "view": [108, 60, 36, 34],
+      "lesson": {
+        "goal": "Dừng đúng vạch khi đèn đỏ, đi khi đèn xanh và qua hết ngã tư trong 20 giây.",
+        "steps": [
+          {
+            "text": "Bánh trước qua vạch vàng: vào bài. Nhìn đèn sớm; đèn xanh thì đi luôn",
+            "at": [125.95, 89],
+            "mark": [125.95, 86.5],
+            "sound": "chime"
+          },
+          {
+            "text": "Đèn đỏ: đạp côn, phanh dừng, mũi xe cách vạch dừng dưới {tol} cm",
+            "auto": "Đèn đỏ: phanh dừng, mũi xe cách vạch dừng dưới {tol} cm",
+            "at": [125.95, 85.5],
+            "mark": [125.95, 86.5]
+          },
+          {
+            "text": "Nghe «tút», chờ đèn xanh",
+            "at": [125.95, 85.5],
+            "sound": "tut"
+          },
+          {
+            "text": "Đèn xanh: nhả côn đi thẳng, qua vạch cuối ngã tư trong 20 giây",
+            "auto": "Đèn xanh: nhả phanh đi thẳng, qua vạch cuối ngã tư trong 20 giây",
+            "at": [125.95, 69],
+            "light": "green"
+          }
+        ],
+        "look": [
+          "Mốc dừng như bài 2: bánh sau vừa qua vạch vàng.",
+          "Đèn xanh khi bạn tới vạch: đi luôn, không cần dừng. Đi chậm, nhìn đèn; đèn chuyển đỏ khi mũi xe chưa qua vạch dừng thì dừng. Từ 01/03/2027: đèn vàng mà chưa tới vạch dừng cũng phải dừng.",
+          "Ở sân miền Đông (theo video hướng dẫn): xe qua ngã tư bốn lần: đi thẳng (bài 5), chờ đèn sau quanh co, rẽ trái trước ghép ngang, rẽ phải trước khi kết thúc. Lần chờ đèn (sau quanh co), thầy nhắc «một xe một đèn»."
+        ],
+        "traps": [
+          [
+            "Đèn đỏ mà vẫn đi",
+            "Trừ 10 điểm. Đèn đỏ thì dừng, không vội."
+          ],
+          [
+            "Đèn xanh rồi mà còn ngập ngừng",
+            "Quá 20 giây trừ 5 điểm, quá 30 giây bị đình chỉ. Xanh là đi."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 6,
+      "at": [135.5, 51],
+      "yellow": true,
+      "lines": {
+        "start": [140.05, 18, 143.95, 18]
+      },
+      "view": [122, 12, 34, 56],
+      "lesson": {
+        "goal": "Qua đường cong chữ S không để bánh xe đè vạch.",
+        "steps": [
+          {
+            "text": "Bánh trước qua vạch vàng: vào bài; đi số 1, chậm đều, không đạp ga",
+            "at": [142, 24],
+            "sound": "chime"
+          },
+          {
+            "text": "Cung thứ nhất: đánh lái theo cung, bám phía ngoài cua",
+            "at": [135.1, 36]
+          },
+          {
+            "text": "Tới chỗ đổi chiều: trả lái từ từ sang phía bên kia",
+            "at": [142, 44]
+          },
+          {
+            "text": "Ra khỏi cung: trả lái thẳng (trong 2 phút)",
+            "at": [142, 66]
+          }
+        ],
+        "look": [
+          "Đi tới qua cua thì bám phía ngoài cua (lưng cua), vì bánh sau đi phía trong bánh trước: cua trái giữ xe sát vạch bên phải, cua phải sát vạch bên trái (tham khảo; mốc trên nắp capo hỏi thầy theo xe thi).",
+          "Đi thật chậm thì đánh lái kịp.",
+          "Ở sân miền Đông (theo video hướng dẫn): vào đúng làn của hạng B."
+        ],
+        "traps": [
+          [
+            "Đi nhanh, đánh lái không kịp",
+            "Đè vạch trừ 5 điểm, còn đè thêm 5 giây lại trừ 5 điểm."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 7,
+      "at": [28, 57.6],
+      "yellow": true,
+      "lines": {
+        "start": [61, 74.6, 61, 65.2],
+        "finish": [22, 74.6, 22, 65.2],
+        "park": [
+          [51.15, 61.6, 48.85, 61.6],
+          [39.15, 61.6, 36.85, 61.6]
+        ]
+      },
+      "backup": [19, 65.2, 62, 74.6],
+      "bays": [
+        [48.85, 59.8, 51.15, 65.2],
+        [36.85, 59.8, 39.15, 65.2]
+      ],
+      "examBay": 1,
+      "tubes": [
+        [51.1, 64.4, 51.1, 59.85],
+        [48.9, 64.4, 48.9, 59.85],
+        [51.1, 59.85, 48.9, 59.85],
+        [39.1, 64.4, 39.1, 59.85],
+        [36.9, 64.4, 36.9, 59.85],
+        [39.1, 59.85, 36.9, 59.85]
+      ],
+      "zone": [
+        [19, 65.2, 62, 74.6],
+        [48.85, 59.8, 51.15, 65.2],
+        [36.85, 59.8, 39.15, 65.2]
+      ],
+      "view": [16, 54, 56, 26],
+      "lesson": {
+        "goal": "Lùi xe vào chuồng dọc, cả xe nằm trong chuồng, nghe «tút» rồi tiến ra.",
+        "steps": [
+          {
+            "text": "Đi thẳng vào khu ghép dọc",
+            "at": [65, 67]
+          },
+          {
+            "text": "Bánh trước qua vạch vàng: vào bài. Chạy sát chuồng, cách khoảng 1 m",
+            "at": [44, 67],
+            "sound": "chime"
+          },
+          {
+            "text": "Vai ngang vạch cuối chuồng thi (trên sơ đồ này; thầy ở sân miền Đông dạy mốc vạch trắng đỏ, xem Mốc căn): đánh hết lái trái, tiến cho đầu xe chếch ra",
+            "at": {
+              "segment": 1
+            },
+            "mark": [36.85, 65.2]
+          },
+          {
+            "text": "Đạp côn, phanh dừng, vào số lùi",
+            "auto": "Phanh dừng, chuyển cần số sang R",
+            "at": {
+              "segment": 1
+            }
+          },
+          {
+            "text": "Đánh hết lái phải, lùi thật chậm; nhìn gương phải canh đuôi xe vào giữa chuồng",
+            "at": {
+              "segment": 1,
+              "frac": 0.55
+            },
+            "mark": [39.15, 65.2]
+          },
+          {
+            "text": "Xe thẳng chuồng: trả lái, lùi tới khi nghe «tút» (bánh sau qua vạch vàng trong chuồng)",
+            "at": {
+              "segment": 2,
+              "back": 1
+            },
+            "mark": [38, 61.6],
+            "sound": "tut"
+          },
+          {
+            "text": "Vào số 1, tiến ra, qua vạch kết thúc bài",
+            "auto": "Chuyển cần số sang D, tiến ra, qua vạch kết thúc bài",
+            "at": {
+              "segment": 3,
+              "back": 1
+            }
+          }
+        ],
+        "look": [
+          "Ở sân miền Đông (theo video hướng dẫn): khu ghép dọc có hai chuồng; đi làn ngoài, dưới 20 km/h. Mốc đánh lái là vai ngang vạch trắng đỏ, góc gương ngang chữ B; sơ đồ không vẽ hai mốc này.",
+          "Trên sơ đồ này: mốc đánh lái là vai bạn ngang vạch cuối chuồng thi.",
+          "Lùi: hai gương thấy hai vạch chuồng cách đều thân xe là xe đã thẳng."
+        ],
+        "traps": [
+          [
+            "Lùi tiếp khi đã nghe «tút»",
+            "Đuôi xe cán ống hơi cuối chuồng: đè vạch, trừ 5 điểm."
+          ],
+          [
+            "Tiến ra khi chưa nghe «tút»",
+            "Trừ 5 điểm, hoặc bị đình chỉ nếu chưa lần nào cả xe nằm trong khu ghép."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 8,
+      "at": [139.5, 91],
+      "yellow": true,
+      "lines": {
+        "start": [132.5, 76, 132.5, 79.9],
+        "park": [
+          [138.1, 79.95, 138.1, 82.075],
+          [152.7, 79.95, 152.7, 82.075]
+        ]
+      },
+      "pockets": [
+        [133.2, 79.95, 145.8, 82.55],
+        [147.8, 79.95, 160.4, 82.55]
+      ],
+      "bays": [
+        [136.2, 79.95, 142.8, 82.075],
+        [150.8, 79.95, 157.4, 82.075]
+      ],
+      "examBay": 0,
+      "tubes": [
+        [133.25, 80.75, 133.25, 82.5],
+        [145.75, 80.75, 145.75, 82.5],
+        [133.25, 82.5, 145.75, 82.5],
+        [147.85, 80.75, 147.85, 82.5],
+        [160.35, 80.75, 160.35, 82.5],
+        [147.85, 82.5, 160.35, 82.5]
+      ],
+      "zone": [
+        [133.2, 79.95, 145.8, 82.55]
+      ],
+      "view": [111.9, 66.95, 46, 22],
+      "lesson": {
+        "goal": "Lùi xe vào chuồng ngang bên phải, xe song song lề, nghe «tút» rồi tiến ra.",
+        "steps": [
+          {
+            "text": "Bánh trước qua vạch vàng: vào bài. Chạy sát hốc, cách khoảng 1 m",
+            "at": [136.9, 77.95],
+            "sound": "chime"
+          },
+          {
+            "text": "Đuôi xe qua chuồng thi khoảng 1 m: dừng",
+            "at": {
+              "segment": 4
+            },
+            "mark": [142.8, 79.95]
+          },
+          {
+            "text": "Vào số lùi, đánh hết lái phải, lùi chậm; xe chếch khoảng 45° thì trả lái thẳng",
+            "auto": "Chuyển cần số sang R, đánh hết lái phải, lùi chậm; xe chếch khoảng 45° thì trả lái thẳng",
+            "at": {
+              "segment": 4,
+              "frac": 0.5
+            },
+            "mark": [136.2, 79.95]
+          },
+          {
+            "text": "Bánh sau gần vạch vàng trong chuồng: đánh hết lái trái cho xe song song, nghe «tút» thì dừng",
+            "at": {
+              "segment": 5,
+              "back": 1
+            },
+            "mark": [138.1, 82.075],
+            "sound": "tut"
+          },
+          {
+            "text": "Vào số 1, tiến ra, đánh lái trái về làn",
+            "auto": "Chuyển cần số sang D, tiến ra, đánh lái trái về làn",
+            "at": {
+              "segment": 6,
+              "back": 1
+            }
+          }
+        ],
+        "look": [
+          "Dừng khi gương phải ngang vạch đầu chuồng phía sau xe (đuôi xe qua chuồng khoảng 1 m).",
+          "Xe chếch 45°: nhìn gương trái thấy góc chuồng phía trước.",
+          "Ở sân miền Đông (theo video hướng dẫn): chuồng ghép ngang nằm bên phải, sau lần rẽ trái qua ngã tư. Mốc: tâm vô lăng ngang cọc tiêu, hông xe cách khoảng 40–50 cm."
+        ],
+        "traps": [
+          [
+            "Đánh lái trái quá sớm",
+            "Đầu xe quét vào ống hơi đầu chuồng: trừ 5 điểm."
+          ],
+          [
+            "Quá 2 phút",
+            "Trừ 5 điểm mỗi 2 phút. Sai một nhịp thì tiến lên một chút, làm lại bình tĩnh."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 9,
+      "at": [155, 64],
+      "yellow": true,
+      "lines": {
+        "start": [168.45, 64.5, 164.55, 64.5],
+        "stop": [
+          [168.45, 61, 164.55, 61]
+        ]
+      },
+      "rails": [
+        [152, 55.7, 174, 55.7],
+        [152, 54.3, 174, 54.3]
+      ],
+      "deck": [164.35, 53.6, 168.65, 56.4],
+      "view": [140, 47, 30, 28],
+      "lesson": {
+        "goal": "Dừng trước đường sắt đúng vạch, rồi đi qua.",
+        "steps": [
+          {
+            "text": "Bật xi nhan trái, rẽ trái ra đường dọc; tắt xi nhan",
+            "at": [166.5, 70]
+          },
+          {
+            "text": "Bánh trước qua vạch vàng: vào bài. Bánh sau vừa qua vạch vàng: đạp côn, phanh dừng",
+            "auto": "Bánh trước qua vạch vàng: vào bài. Bánh sau vừa qua vạch vàng: phanh dừng",
+            "at": [166.5, 63.5],
+            "mark": [166.5, 64.5]
+          },
+          {
+            "text": "Nghe «tút», nhìn hai phía rồi đi qua đường sắt",
+            "at": [166.5, 51],
+            "sound": "tut"
+          }
+        ],
+        "look": [
+          "Ở sân miền Đông (theo video hướng dẫn): thầy dạy dừng khi bánh xe đè vạch vàng thứ hai. Sơ đồ này chỉ vẽ một vạch vàng; hỏi thầy vạch thứ hai nằm đâu trên sân thật.",
+          "Trên sơ đồ này: mốc dừng như bài 2."
+        ],
+        "traps": [
+          [
+            "Không dừng vì không thấy tàu",
+            "Bài này luôn phải dừng: không dừng trừ 5 điểm."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 10,
+      "at": [64, 88],
+      "lines": {
+        "start": [13.05, 76.05, 13.05, 79.85]
+      },
+      "straight": [12.05, 77.95, 116.05, 77.95],
+      "view": [17.05, 66.95, 70, 24],
+      "lesson": {
+        "goal": "Trong 25 m đầu: lên số 2 và trên 24 km/h; 25 m sau: về số 1 và dưới 24 km/h.",
+        "steps": [
+          {
+            "text": "Tới biển «Bắt đầu tăng số» nghe «tính tong»: đạp côn, lên số 2, tăng tốc quá 24 km/h",
+            "auto": "Tới biển «Bắt đầu tăng số»: tăng tốc quá 24 km/h",
+            "at": [31.05, 77.95],
+            "sound": "chime"
+          },
+          {
+            "text": "Tới biển «Bắt đầu giảm số»: nhả ga, phanh cho xe dưới 24 km/h, rồi đạp côn về số 1",
+            "auto": "Tới biển «Bắt đầu giảm số»: nhả ga, phanh cho xe dưới 24 km/h",
+            "at": [55.05, 77.95]
+          },
+          {
+            "text": "Giữ số 1 tới biển «Kết thúc giảm số»",
+            "auto": "Giữ dưới 24 km/h tới biển «Kết thúc giảm số»",
+            "at": [80.05, 77.95]
+          }
+        ],
+        "look": [
+          "Lên số 2 xong mới đạp ga mạnh; nhìn đồng hồ tốc độ vượt vạch 24.",
+          "Ở sân miền Đông (theo video hướng dẫn): thầy nói bài thay đổi số nằm ở phía bên kia khu ghép dọc."
+        ],
+        "traps": [
+          [
+            "Tăng ga mà quên lên số",
+            "Không thay đổi số đúng quy định: trừ 5 điểm; vòng tua quá 4000 lại trừ thêm 5."
+          ],
+          [
+            "Về số 1 khi xe còn nhanh",
+            "Xe giật, dễ chết máy. Nhả ga, phanh nhẹ cho xe chậm rồi mới về số 1."
+          ]
+        ]
+      }
+    },
+    {
+      "no": 11,
+      "at": [132.5, 109],
+      "lines": {
+        "finish": [120.05, 108, 124.05, 108]
+      },
+      "view": [110.05, 90, 30, 28],
+      "lesson": {
+        "goal": "Bật xi nhan phải, qua vạch kết thúc.",
+        "steps": [
+          {
+            "text": "Bật xi nhan phải trước vạch kết thúc",
+            "at": [122.05, 101]
+          },
+          {
+            "text": "Qua vạch kết thúc, dừng, kéo phanh tay",
+            "at": "end"
+          },
+          {
+            "text": "Nghe máy đọc kết quả",
+            "at": "end",
+            "say": "pass"
+          }
+        ],
+        "look": [
+          "Đừng thả lỏng khi gần xong: quên xi nhan vẫn bị trừ 5 điểm.",
+          "Ở sân miền Đông (theo video hướng dẫn): vạch kết thúc ở sau lần rẽ phải cuối cùng qua ngã tư."
+        ],
+        "traps": [
+          [
+            "Quên xi nhan phải",
+            "Trừ 5 điểm; nếu đang 80 điểm là trượt ngay ở bài cuối."
+          ]
+        ]
+      }
+    }
+  ],
+  "signs": [
+    {
+      "no": 2,
+      "kind": "pedestrian",
+      "x": 102.6,
+      "y": 114.4
+    },
+    {
+      "no": 2,
+      "kind": "stop",
+      "x": 99.2,
+      "y": 114.4
+    },
+    {
+      "no": 3,
+      "kind": "slopeUp",
+      "x": 88,
+      "y": 114.4
+    },
+    {
+      "no": 3,
+      "kind": "stop",
+      "x": 79.5,
+      "y": 114.4
+    },
+    {
+      "no": 3,
+      "kind": "slopeDown",
+      "x": 64.5,
+      "y": 114.4
+    },
+    {
+      "no": 5,
+      "kind": "junction",
+      "x": 129.6,
+      "y": 96
+    },
+    {
+      "no": 5,
+      "kind": "signals",
+      "x": 129.6,
+      "y": 92.8
+    },
+    {
+      "no": 5,
+      "kind": "straight",
+      "x": 129.6,
+      "y": 89.6
+    },
+    {
+      "no": 7,
+      "kind": "parking",
+      "x": 68,
+      "y": 63
+    },
+    {
+      "no": 8,
+      "kind": "parking",
+      "x": 131.6,
+      "y": 83.4
+    },
+    {
+      "no": 9,
+      "kind": "railNoBarrier",
+      "x": 170.3,
+      "y": 68
+    },
+    {
+      "no": 9,
+      "kind": "stop",
+      "x": 170.3,
+      "y": 63
+    },
+    {
+      "no": 9,
+      "kind": "railCross",
+      "x": 170.3,
+      "y": 58.5
+    },
+    {
+      "no": 10,
+      "kind": "gearUp",
+      "x": 32.05,
+      "y": 81.55
+    },
+    {
+      "no": 10,
+      "kind": "gearDown",
+      "x": 57.05,
+      "y": 81.55
+    },
+    {
+      "no": 10,
+      "kind": "gearEnd",
+      "x": 82.05,
+      "y": 81.55
+    }
+  ],
+  "hazards": [
+    {
+      "at": [125.95, 58],
+      "line": [124, 58, 127.9, 58]
+    },
+    {
+      "at": [6.05, 52],
+      "line": [4.1, 52, 8, 52]
+    },
+    {
+      "at": [47.5, 9.95],
+      "line": [47.5, 8, 47.5, 11.9]
+    }
+  ],
+  "texts": [
+    {
+      "text": "XUẤT PHÁT",
+      "at": [111.2, 118],
+      "size": 0.8,
+      "deg": 90
+    },
+    {
+      "text": "KẾT THÚC",
+      "at": [122.05, 105.8],
+      "size": 0.8,
+      "deg": 180
+    },
+    {
+      "text": "7",
+      "at": [38, 61.4],
+      "size": 1,
+      "deg": -90
+    },
+    {
+      "text": "8",
+      "at": [139.5, 81.15],
+      "size": 0.9,
+      "deg": 0
+    }
+  ],
+  "scenery": {
+    "trees": [
+      [30, 22],
+      [96, 22],
+      [104, 46],
+      [30, 48],
+      [150, 24],
+      [156, 64],
+      [150, 100],
+      [165, 112],
+      [40, 92],
+      [90, 90],
+      [100, 124.5],
+      [60, 124.5],
+      [2, 90],
+      [2, 120],
+      [171, 90],
+      [134, 108]
+    ],
+    "buildings": [
+      {
+        "at": [62, 34],
+        "size": [30, 18, 6]
+      }
+    ]
+  },
+  "path": {
+    "fillet": 4.1,
+    "segments": [
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "route": [
+              [114, 118],
+              "ex4"
+            ]
+          },
+          {
+            "traj": "ex4"
+          },
+          {
+            "route": [
+              "ex4",
+              "docApproach"
+            ]
+          },
+          {
+            "traj": "docApproach"
+          }
+        ]
+      },
+      {
+        "dir": -1,
+        "pieces": [
+          {
+            "traj": "docIn"
+          }
+        ]
+      },
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "traj": "docOut"
+          }
+        ]
+      },
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "route": [
+              "docOut",
+              "ngIn"
+            ]
+          }
+        ]
+      },
+      {
+        "dir": -1,
+        "pieces": [
+          {
+            "traj": "ngIn"
+          }
+        ]
+      },
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "traj": "ngOut"
+          }
+        ]
+      },
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "route": [
+              "ngOut",
+              [122.05, 106]
+            ]
+          }
+        ]
+      },
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "line": [
+              [122.05, 106],
+              [122.05, 112]
+            ]
+          }
+        ]
+      }
+    ],
+    "trajectories": {
+      "ex4": [
+        [83.9, 104.8, 0, 0],
+        [84.1, 104.8, 0, 0],
+        [84.3, 104.8, 0, 0],
+        [84.5, 104.8, 0, 0],
+        [84.7, 104.8, 0, 0],
+        [84.9, 104.8, -0.007, -0.128],
+        [85.1, 104.8, -0.025, -0.256],
+        [85.3, 104.79, -0.053, -0.384],
+        [85.5, 104.77, -0.087, -0.384],
+        [85.7, 104.75, -0.11, -0.256],
+        [85.9, 104.72, -0.123, -0.128],
+        [86.09, 104.7, -0.125, 0],
+        [86.29, 104.68, -0.118, 0.128],
+        [86.49, 104.66, -0.1, 0.256],
+        [86.69, 104.64, -0.075, 0.32],
+        [86.89, 104.63, -0.057, 0.192],
+        [87.09, 104.62, -0.05, 0.064],
+        [87.29, 104.61, -0.052, -0.064],
+        [87.49, 104.6, -0.064, -0.192],
+        [87.69, 104.58, -0.082, -0.192],
+        [87.89, 104.56, -0.089, -0.064],
+        [88.09, 104.54, -0.094, -0.064],
+        [88.29, 104.52, -0.099, -0.064],
+        [88.49, 104.5, -0.104, -0.064],
+        [88.68, 104.48, -0.102, 0.064],
+        [88.88, 104.46, -0.089, 0.192],
+        [89.08, 104.45, -0.067, 0.32],
+        [89.28, 104.44, -0.044, 0.256],
+        [89.48, 104.43, -0.031, 0.128],
+        [89.68, 104.43, -0.029, 0],
+        [89.88, 104.42, -0.036, -0.128],
+        [90.08, 104.41, -0.054, -0.256],
+        [90.28, 104.39, -0.082, -0.384],
+        [90.48, 104.37, -0.122, -0.512],
+        [90.68, 104.34, -0.156, -0.384],
+        [90.88, 104.31, -0.179, -0.256],
+        [91.07, 104.27, -0.191, -0.128],
+        [91.27, 104.23, -0.194, 0],
+        [91.46, 104.19, -0.186, 0.128],
+        [91.66, 104.16, -0.169, 0.256],
+        [91.86, 104.13, -0.141, 0.384],
+        [92.06, 104.11, -0.101, 0.512],
+        [92.26, 104.1, -0.054, 0.512],
+        [92.46, 104.09, -0.02, 0.384],
+        [92.66, 104.09, 0.003, 0.256],
+        [92.86, 104.09, 0.015, 0.128],
+        [93.06, 104.1, 0.018, 0],
+        [93.26, 104.1, 0.01, -0.128],
+        [93.46, 104.1, 0.003, -0.064],
+        [93.66, 104.1, 0.001, -0.064],
+        [93.86, 104.1, 0.001, 0],
+        [94.06, 104.1, -0.007, -0.128],
+        [94.26, 104.1, -0.024, -0.256],
+        [94.46, 104.09, -0.053, -0.384],
+        [94.66, 104.07, -0.093, -0.512],
+        [94.85, 104.04, -0.139, -0.512],
+        [95.05, 104.01, -0.18, -0.512],
+        [95.25, 103.97, -0.226, -0.512],
+        [95.44, 103.92, -0.26, -0.384],
+        [95.63, 103.86, -0.3, -0.512],
+        [95.82, 103.8, -0.347, -0.512],
+        [96.01, 103.72, -0.381, -0.384],
+        [96.19, 103.64, -0.415, -0.448],
+        [96.37, 103.56, -0.443, -0.32],
+        [96.55, 103.47, -0.466, -0.32],
+        [96.73, 103.38, -0.5, -0.448],
+        [96.9, 103.27, -0.547, -0.576],
+        [97.07, 103.16, -0.602, -0.62],
+        [97.23, 103.04, -0.656, -0.62],
+        [97.38, 102.91, -0.711, -0.62],
+        [97.53, 102.78, -0.766, -0.62],
+        [97.67, 102.63, -0.821, -0.62],
+        [97.79, 102.48, -0.876, -0.62],
+        [97.92, 102.32, -0.931, -0.62],
+        [98.03, 102.16, -0.986, -0.62],
+        [98.13, 101.99, -1.041, -0.62],
+        [98.23, 101.81, -1.096, -0.62],
+        [98.31, 101.63, -1.151, -0.62],
+        [98.38, 101.44, -1.206, -0.62],
+        [98.45, 101.25, -1.261, -0.62],
+        [98.5, 101.06, -1.315, -0.62],
+        [98.54, 100.86, -1.37, -0.62],
+        [98.58, 100.67, -1.425, -0.62],
+        [98.6, 100.47, -1.47, -0.492],
+        [98.61, 100.27, -1.502, -0.364],
+        [98.62, 100.07, -1.523, -0.236],
+        [98.63, 99.87, -1.534, -0.108],
+        [98.64, 99.67, -1.535, 0.02],
+        [98.65, 99.47, -1.526, 0.148],
+        [98.66, 99.27, -1.507, 0.276],
+        [98.68, 99.07, -1.477, 0.404],
+        [98.7, 98.87, -1.441, 0.468],
+        [98.73, 98.68, -1.392, 0.596],
+        [98.78, 98.48, -1.35, 0.468],
+        [98.82, 98.28, -1.32, 0.34],
+        [98.88, 98.09, -1.29, 0.404],
+        [98.94, 97.9, -1.248, 0.532],
+        [99.01, 97.72, -1.199, 0.532],
+        [99.09, 97.53, -1.15, 0.596],
+        [99.18, 97.35, -1.098, 0.596],
+        [99.28, 97.18, -1.043, 0.62],
+        [99.38, 97.01, -0.988, 0.62],
+        [99.5, 96.85, -0.933, 0.62],
+        [99.62, 96.69, -0.879, 0.62],
+        [99.76, 96.54, -0.824, 0.62],
+        [99.9, 96.4, -0.769, 0.62],
+        [100.05, 96.27, -0.714, 0.62],
+        [100.21, 96.14, -0.659, 0.62],
+        [100.37, 96.03, -0.604, 0.62],
+        [100.54, 95.92, -0.549, 0.62],
+        [100.71, 95.83, -0.494, 0.62],
+        [100.89, 95.74, -0.439, 0.62],
+        [101.08, 95.66, -0.384, 0.62],
+        [101.27, 95.59, -0.329, 0.62],
+        [101.46, 95.54, -0.274, 0.62],
+        [101.65, 95.49, -0.22, 0.62],
+        [101.85, 95.45, -0.165, 0.62],
+        [102.05, 95.43, -0.11, 0.62],
+        [102.25, 95.41, -0.058, 0.556],
+        [102.45, 95.41, -0.02, 0.428],
+        [102.65, 95.41, 0.006, 0.3],
+        [102.85, 95.41, 0.022, 0.172],
+        [103.05, 95.42, 0.043, 0.3],
+        [103.25, 95.43, 0.076, 0.428],
+        [103.45, 95.46, 0.12, 0.556],
+        [103.64, 95.49, 0.158, 0.428],
+        [103.84, 95.52, 0.185, 0.3],
+        [104.04, 95.56, 0.201, 0.172],
+        [104.23, 95.6, 0.207, 0.044],
+        [104.43, 95.64, 0.203, -0.084],
+        [104.62, 95.68, 0.189, -0.212],
+        [104.82, 95.72, 0.169, -0.212],
+        [105.02, 95.75, 0.16, -0.084],
+        [105.21, 95.78, 0.161, 0.044],
+        [105.41, 95.81, 0.172, 0.172],
+        [105.61, 95.85, 0.178, 0.044],
+        [105.81, 95.88, 0.177, -0.02],
+        [106, 95.92, 0.168, -0.148],
+        [106.2, 95.95, 0.148, -0.276],
+        [106.4, 95.97, 0.118, -0.404],
+        [106.6, 95.99, 0.076, -0.532],
+        [106.8, 96, 0.04, -0.404],
+        [107, 96, 0.016, -0.276],
+        [107.2, 96, 0.002, -0.148],
+        [107.4, 96, -0.002, -0.02],
+        [107.6, 96, -0.001, -0.02],
+        [107.8, 96, 0, -0.02],
+        [108, 96, 0.001, 0.044],
+        [108.2, 96, -0.001, -0.02],
+        [108.4, 96, 0, -0.02],
+        [108.6, 96, 0.001, 0.044],
+        [108.8, 96, -0.001, -0.02],
+        [109, 96, 0, -0.02],
+        [109.2, 96, -0.001, -0.02],
+        [109.4, 96, 0, -0.02],
+        [109.6, 96, 0.001, 0.044],
+        [109.8, 96, -0.001, -0.02],
+        [110, 96, 0, -0.02],
+        [110.2, 96, 0.001, 0.044],
+        [110.4, 96, -0.001, -0.02],
+        [110.6, 96, 0, -0.02],
+        [110.8, 96, -0.001, -0.02],
+        [111, 96, 0, -0.02],
+        [111.2, 96, 0.001, 0.044],
+        [111.4, 96, -0.001, -0.02],
+        [111.6, 96, 0, -0.02],
+        [111.8, 96, 0.001, 0.044],
+        [112, 96, -0.001, -0.02]
+      ],
+      "docApproach": [
+        [43.94, 67, 3.142, 0],
+        [43.67, 67, 3.142, 0],
+        [43.4, 67, 3.142, 0],
+        [43.13, 67, 3.142, 0],
+        [42.86, 67, 3.142, 0],
+        [42.59, 67, 3.142, 0],
+        [42.32, 67, 3.142, 0],
+        [42.05, 67, 3.142, 0],
+        [41.78, 67, 3.142, 0],
+        [41.51, 67, 3.142, 0],
+        [41.24, 67, 3.142, 0],
+        [40.97, 67, 3.142, 0],
+        [40.7, 67, 3.142, 0],
+        [40.43, 67, 3.142, 0],
+        [40.16, 67, 3.142, 0],
+        [39.89, 67, 3.14, -0.064],
+        [39.62, 67.004, 3.12, -0.256],
+        [39.35, 67.017, 3.077, -0.448],
+        [39.082, 67.046, 3.011, -0.62],
+        [38.816, 67.095, 2.937, -0.62],
+        [38.555, 67.163, 2.863, -0.62],
+        [38.3, 67.25, 2.788, -0.62],
+        [38.051, 67.356, 2.714, -0.62],
+        [37.812, 67.48, 2.64, -0.62],
+        [37.582, 67.621, 2.566, -0.62],
+        [37.363, 67.779, 2.492, -0.62],
+        [37.156, 67.953, 2.418, -0.62],
+        [36.963, 68.142, 2.344, -0.62],
+        [36.842, 68.275, 2.294, -0.556],
+        [36.842, 68.275, 2.294, -0.364],
+        [36.842, 68.275, 2.294, -0.172],
+        [36.842, 68.275, 2.294, 0]
+      ],
+      "docIn": [
+        [36.842, 68.275, 2.294, 0],
+        [37, 68.094, 2.282, 0.192],
+        [37.153, 67.909, 2.251, 0.384],
+        [37.297, 67.718, 2.199, 0.576],
+        [37.43, 67.518, 2.133, 0.62],
+        [37.549, 67.309, 2.068, 0.62],
+        [37.653, 67.093, 2.002, 0.62],
+        [37.744, 66.871, 1.936, 0.62],
+        [37.82, 66.643, 1.87, 0.62],
+        [37.88, 66.411, 1.804, 0.62],
+        [37.925, 66.175, 1.738, 0.62],
+        [37.954, 65.937, 1.672, 0.62],
+        [37.969, 65.698, 1.615, 0.492],
+        [37.973, 65.458, 1.579, 0.3],
+        [37.972, 65.218, 1.563, 0.108],
+        [37.971, 64.978, 1.565, -0.084],
+        [37.97, 64.738, 1.571, -0.02],
+        [37.97, 64.498, 1.571, 0.044],
+        [37.97, 64.258, 1.571, 0.044],
+        [37.97, 64.018, 1.57, 0.044],
+        [37.97, 63.778, 1.57, 0.044],
+        [37.97, 63.538, 1.57, 0.044],
+        [37.97, 63.298, 1.572, -0.02],
+        [37.97, 63.058, 1.572, -0.02],
+        [37.97, 62.818, 1.572, -0.02],
+        [37.97, 62.658, 1.571, -0.02]
+      ],
+      "docOut": [
+        [37.97, 62.658, 1.571, 0],
+        [37.968, 62.928, 1.584, 0.192],
+        [37.962, 63.198, 1.598, 0.064],
+        [37.952, 63.468, 1.611, 0.192],
+        [37.936, 63.737, 1.646, 0.384],
+        [37.906, 64.006, 1.701, 0.512],
+        [37.863, 64.272, 1.746, 0.384],
+        [37.807, 64.536, 1.796, 0.448],
+        [37.736, 64.797, 1.862, 0.62],
+        [37.646, 65.051, 1.937, 0.62],
+        [37.537, 65.298, 2.011, 0.62],
+        [37.41, 65.536, 2.085, 0.62],
+        [37.266, 65.765, 2.159, 0.62],
+        [37.105, 65.982, 2.233, 0.62],
+        [36.929, 66.186, 2.307, 0.62],
+        [36.738, 66.377, 2.381, 0.62],
+        [36.534, 66.553, 2.456, 0.62],
+        [36.317, 66.714, 2.53, 0.62],
+        [36.089, 66.858, 2.604, 0.62],
+        [35.85, 66.985, 2.678, 0.62],
+        [35.603, 67.093, 2.752, 0.62],
+        [35.349, 67.183, 2.826, 0.62],
+        [35.088, 67.255, 2.9, 0.62],
+        [34.823, 67.306, 2.974, 0.62],
+        [34.555, 67.338, 3.049, 0.62],
+        [34.286, 67.351, 3.113, 0.492],
+        [34.016, 67.35, -3.12, 0.492],
+        [33.746, 67.333, -3.065, 0.428],
+        [33.477, 67.306, -3.032, 0.236],
+        [33.209, 67.274, -3.017, 0.172],
+        [32.942, 67.237, -2.999, 0.108],
+        [32.675, 67.198, -2.998, -0.02],
+        [32.407, 67.16, -3, 0.044],
+        [32.14, 67.122, -3, -0.02],
+        [31.873, 67.085, -3.009, -0.148],
+        [31.605, 67.054, -3.039, -0.34],
+        [31.335, 67.034, -3.08, -0.34],
+        [31.066, 67.022, -3.103, -0.148],
+        [30.796, 67.014, -3.118, -0.084],
+        [30.526, 67.008, -3.118, -0.02],
+        [30.256, 67.004, -3.131, -0.148],
+        [29.986, 67.003, 3.142, -0.084],
+        [29.716, 67.003, -3.14, 0.044],
+        [29.446, 67.002, -3.14, 0.044],
+        [29.176, 67.002, 3.142, -0.02],
+        [28.996, 67.002, -3.141, -0.02]
+      ],
+      "ngIn": [
+        [146.5, 77.95, 0, 0],
+        [146.29, 77.95, -0.005, 0.128],
+        [146.08, 77.95, -0.026, 0.32],
+        [145.87, 77.97, -0.065, 0.512],
+        [145.66, 77.99, -0.115, 0.512],
+        [145.45, 78.02, -0.161, 0.576],
+        [145.25, 78.06, -0.211, 0.492],
+        [145.04, 78.11, -0.264, 0.556],
+        [144.84, 78.17, -0.301, 0.364],
+        [144.64, 78.23, -0.328, 0.364],
+        [144.45, 78.31, -0.371, 0.556],
+        [144.25, 78.39, -0.408, 0.364],
+        [144.06, 78.48, -0.447, 0.492],
+        [143.88, 78.57, -0.5, 0.556],
+        [143.7, 78.68, -0.548, 0.556],
+        [143.52, 78.8, -0.603, 0.62],
+        [143.35, 78.92, -0.653, 0.492],
+        [143.19, 79.05, -0.684, 0.3],
+        [143.03, 79.19, -0.698, 0.108],
+        [142.87, 79.32, -0.697, -0.084],
+        [142.7, 79.46, -0.679, -0.276],
+        [142.54, 79.58, -0.645, -0.468],
+        [142.37, 79.71, -0.61, -0.34],
+        [142.19, 79.82, -0.593, -0.148],
+        [142.02, 79.94, -0.575, -0.276],
+        [141.84, 80.05, -0.552, -0.212],
+        [141.66, 80.16, -0.545, -0.02],
+        [141.48, 80.27, -0.533, -0.212],
+        [141.3, 80.37, -0.505, -0.404],
+        [141.11, 80.47, -0.457, -0.596],
+        [140.92, 80.55, -0.416, -0.404],
+        [140.73, 80.63, -0.379, -0.404],
+        [140.53, 80.71, -0.332, -0.596],
+        [140.33, 80.77, -0.277, -0.556],
+        [140.12, 80.82, -0.238, -0.428],
+        [139.92, 80.86, -0.196, -0.492],
+        [139.71, 80.9, -0.141, -0.62],
+        [139.5, 80.92, -0.084, -0.62],
+        [139.29, 80.93, -0.028, -0.62],
+        [139.22, 80.93, -0.009, -0.62]
+      ],
+      "ngOut": [
+        [139.22, 80.93, -0.009, 0],
+        [139.49, 80.92, -0.022, -0.192],
+        [139.76, 80.91, -0.057, -0.384],
+        [140.03, 80.89, -0.115, -0.576],
+        [140.3, 80.84, -0.18, -0.492],
+        [140.56, 80.79, -0.23, -0.492],
+        [140.82, 80.71, -0.301, -0.62],
+        [141.07, 80.62, -0.357, -0.428],
+        [141.33, 80.52, -0.389, -0.236],
+        [141.57, 80.42, -0.401, -0.044],
+        [141.82, 80.31, -0.392, 0.148],
+        [142.07, 80.22, -0.362, 0.34],
+        [142.33, 80.13, -0.321, 0.34],
+        [142.59, 80.05, -0.298, 0.148],
+        [142.85, 79.97, -0.296, -0.044],
+        [143.1, 79.89, -0.314, -0.236],
+        [143.36, 79.8, -0.354, -0.428],
+        [143.61, 79.69, -0.412, -0.556],
+        [143.85, 79.58, -0.46, -0.364],
+        [144.09, 79.45, -0.485, -0.172],
+        [144.33, 79.33, -0.49, 0.02],
+        [144.57, 79.2, -0.481, 0.148],
+        [144.81, 79.08, -0.451, 0.34],
+        [145.06, 78.97, -0.417, 0.34],
+        [145.3, 78.86, -0.385, 0.276],
+        [145.56, 78.77, -0.343, 0.404],
+        [145.81, 78.68, -0.314, 0.212],
+        [146.07, 78.6, -0.289, 0.212],
+        [146.33, 78.53, -0.255, 0.34],
+        [146.59, 78.47, -0.223, 0.276],
+        [146.86, 78.41, -0.194, 0.276],
+        [147.12, 78.37, -0.171, 0.148],
+        [147.39, 78.32, -0.169, -0.044],
+        [147.66, 78.27, -0.183, -0.108],
+        [147.92, 78.22, -0.183, 0.02],
+        [148.19, 78.18, -0.181, 0.02],
+        [148.45, 78.13, -0.176, 0.084],
+        [148.72, 78.08, -0.154, 0.276],
+        [148.99, 78.05, -0.109, 0.468],
+        [149.26, 78.03, -0.051, 0.468],
+        [149.53, 78.03, -0.001, 0.468]
+      ]
+    }
+  },
+  "rehearsal": [
+    {
+      "no": 1,
+      "at": [114, 118],
+      "hear": "start",
+      "scene": "Bạn đã thắt dây, nổ máy, vào số. Loa đọc «Bắt đầu thi.»",
+      "options": [
+        {
+          "text": "Chỉnh lại ghế và gương cho chắc rồi mới đi",
+          "fault": "startTimeout"
+        },
+        {
+          "text": "Bật xi nhan trái, nhả phanh tay, nhả côn từ từ tới nửa côn cho xe bò qua vạch",
+          "auto": "Bật xi nhan trái, nhả phanh tay, nhả phanh chân từ từ cho xe bò qua vạch",
+          "fault": null
+        },
+        {
+          "text": "Nhả phanh tay đi luôn, quên xi nhan",
+          "fault": "signalOn"
+        }
+      ],
+      "why": "Sau «Bắt đầu thi» bạn có 20 giây để qua vạch: quá 20 giây trừ 5 điểm, quá 30 giây bị đình chỉ. Ghế, gương chỉnh trước khi máy đọc."
+    },
+    {
+      "no": 1,
+      "at": [106.2, 118],
+      "hear": "chime",
+      "scene": "Xe vừa qua vạch xuất phát khoảng 5 m, nghe «tính tong» thứ nhất.",
+      "options": [
+        {
+          "text": "Giữ xi nhan trái tới bài sau",
+          "fault": "signalOff"
+        },
+        {
+          "text": "Tắt xi nhan trái",
+          "fault": null
+        }
+      ],
+      "why": "«Tính tong» lúc này nhắc tắt xi nhan. Gạt về ngay."
+    },
+    {
+      "no": 2,
+      "at": [102.6, 118],
+      "hear": "chime",
+      "scene": "Bài 2. Vài mét sau, bánh trước qua vạch vàng, nghe «tính tong» thứ hai.",
+      "options": [
+        {
+          "text": "Phanh dừng ngay",
+          "fault": "stopShort"
+        },
+        {
+          "text": "Không thấy người đi bộ nên đi qua luôn",
+          "fault": "noStop"
+        },
+        {
+          "text": "Đi tiếp chậm, đạp côn và phanh để dừng khi bánh sau vừa qua vạch vàng",
+          "auto": "Đi tiếp chậm, phanh để dừng khi bánh sau vừa qua vạch vàng",
+          "fault": null
+        }
+      ],
+      "why": "«Tính tong» chỉ báo đã vào bài. Mốc dừng là bánh sau qua vạch vàng, khi đó mũi xe sát vạch dừng. Sân miền Đông: thầy dạy mốc khác, xem thẻ bài."
+    },
+    {
+      "no": 3,
+      "at": [80.5, 118],
+      "hear": "tut",
+      "scene": "Bài 3. Xe đã dừng đúng vạch trên dốc, nghe «tút».",
+      "options": [
+        {
+          "text": "Giữ xe bằng phanh tay (hoặc phanh chân), nhả côn tới khi xe rung nhẹ, thêm ga rồi mới nhả phanh",
+          "auto": "Giữ xe bằng phanh, đặt chân lên ga rồi mới nhả phanh",
+          "fault": null
+        },
+        {
+          "text": "Nhả hết phanh trước, rồi mới tìm nửa côn",
+          "auto": "Nhả hết phanh khi chân chưa đặt lên ga",
+          "fault": "rollback"
+        },
+        {
+          "text": "Ngồi chờ máy báo được đi",
+          "fault": "slopeTimeout"
+        }
+      ],
+      "why": "Xe phải được giữ bằng phanh trong lúc bạn tìm nửa côn; nhả hết phanh trước thì dễ tụt dốc, quá 50 cm là đình chỉ. Kéo phanh tay hay chỉ dùng phanh chân đều được, tùy trường dạy.",
+      "whyAuto": "Giữ xe bằng phanh cho tới khi chân đã đặt lên ga, rồi mới nhả."
+    },
+    {
+      "no": 3,
+      "manual": true,
+      "at": [80, 118],
+      "hear": null,
+      "scene": "Bạn nhả côn hơi nhanh, xe giật rồi chết máy giữa dốc. Máy trừ 5 điểm.",
+      "options": [
+        {
+          "text": "Hoảng, nhả phanh tay để xe trôi xuống làm lại",
+          "fault": "rollback"
+        },
+        {
+          "text": "Đạp côn, đạp phanh, kéo phanh tay, về số 0 nổ lại; vào số 1 làm lại nửa côn",
+          "auto": "Đạp phanh, kéo phanh tay, cần số về P nổ lại; chuyển D rồi làm lại",
+          "fault": null
+        },
+        {
+          "text": "Nổ máy lại ngay khi còn đang ở số 1, chưa đạp côn",
+          "fault": "slopeTimeout"
+        }
+      ],
+      "why": "Chết máy chỉ trừ 5 điểm. Nhiều xe thi không đề được khi chưa đạp côn, hoặc xe giật mạnh; mất thời gian mà 30 giây vẫn đang chạy. Bình tĩnh giữ xe bằng phanh, đạp côn, nổ lại rồi làm lại."
+    },
+    {
+      "no": 4,
+      "at": [83, 104.8],
+      "hear": null,
+      "scene": "Bài 4. Xe vừa vào bài, vệt bánh xe ở phía trước bên phải.",
+      "options": [
+        {
+          "text": "Đi giữa làn như bình thường",
+          "fault": "offTrack"
+        },
+        {
+          "text": "Đi thật chậm, căn mép phải nắp capo thẳng vệt cho bánh phải lăn lên vệt",
+          "fault": null
+        },
+        {
+          "text": "Tăng ga cho qua nhanh",
+          "fault": "offTrack"
+        }
+      ],
+      "why": "Bánh trước và sau bên phải phải lăn trên vệt. Căn từ xa, đi chậm."
+    },
+    {
+      "no": 4,
+      "at": [96.2, 103.6],
+      "hear": null,
+      "scene": "Đầu xe vừa tới ngang góc vuông thứ nhất.",
+      "options": [
+        {
+          "text": "Đánh hết lái trái ngay",
+          "fault": "line"
+        },
+        {
+          "text": "Đi thêm tới khi gương trái ngang góc vuông, rồi đánh hết lái trái",
+          "fault": null
+        }
+      ],
+      "why": "Bánh sau đi phía trong bánh trước. Đánh lái sớm thì bánh sau cắt góc, đè vạch."
+    },
+    {
+      "no": 5,
+      "at": [125.95, 89],
+      "hear": "chime",
+      "scene": "Bài 5. Bánh trước qua vạch vàng, đèn đang đỏ.",
+      "options": [
+        {
+          "text": "Dừng khi bánh sau qua vạch vàng, mũi xe cách vạch dừng dưới {tol} cm, chờ xanh",
+          "fault": null
+        },
+        {
+          "text": "Đã vào bài rồi nên đi qua luôn",
+          "fault": "redLight"
+        },
+        {
+          "text": "Phanh muộn, mũi xe qua vạch dừng một chút",
+          "fault": "stopOver"
+        }
+      ],
+      "why": "Đèn đỏ: dừng trước vạch. Vượt đèn đỏ trừ 10 điểm."
+    },
+    {
+      "no": 5,
+      "at": [125.95, 85.5],
+      "light": "green",
+      "hear": null,
+      "scene": "Đèn vừa chuyển xanh.",
+      "options": [
+        {
+          "text": "Chờ thêm cho chắc, tới gần hết đèn xanh mới đi",
+          "fault": "lightTimeout"
+        },
+        {
+          "text": "Nhả côn đi thẳng, qua vạch cuối ngã tư",
+          "auto": "Nhả phanh đi thẳng, qua vạch cuối ngã tư",
+          "fault": null
+        }
+      ],
+      "why": "Từ lúc đèn xanh bạn có 20 giây để qua hết ngã tư. Đèn xanh ngay khi bạn tới thì cũng đi luôn, không cần dừng."
+    },
+    {
+      "no": 0,
+      "at": [125.95, 61],
+      "hear": "siren",
+      "scene": "Đang đi, loa báo tín hiệu nguy hiểm và đèn đỏ trên xe bật sáng: tình huống nguy hiểm.",
+      "options": [
+        {
+          "text": "Đi chậm lại, quan sát",
+          "fault": "hazardBrake"
+        },
+        {
+          "text": "Phanh dừng ngay, bật đèn khẩn cấp; hết còi nghe «tút» thì tắt đèn khẩn cấp rồi đi",
+          "fault": null
+        },
+        {
+          "text": "Phanh dừng, bật đèn khẩn cấp; hết còi đi tiếp luôn",
+          "fault": "hazardOff"
+        }
+      ],
+      "why": "Phanh trong 3 giây, bật đèn khẩn cấp trong 5 giây, chờ «tút», tắt rồi mới đi. Thiếu mỗi việc trừ 10 điểm. Ở sân miền Đông (theo video hướng dẫn): điểm tình huống đầu nằm cạnh một tấm bảng, ngay sau ngã tư."
+    },
+    {
+      "no": 6,
+      "at": [142, 24],
+      "hear": "chime",
+      "scene": "Bài 6. Xe vào đường quanh co.",
+      "options": [
+        {
+          "text": "Lên số 2 cho xe đi nhanh hơn",
+          "auto": "Tăng ga cho xe đi nhanh hơn",
+          "fault": "line"
+        },
+        {
+          "text": "Đi số 1 thật chậm, đánh lái theo cung, tới chỗ đổi chiều thì trả lái từ từ",
+          "auto": "Đi thật chậm, đánh lái theo cung, tới chỗ đổi chiều thì trả lái từ từ",
+          "fault": null
+        }
+      ],
+      "why": "Lên số không bị trừ, nhưng xe nhanh thì đánh lái không kịp, dễ đè vạch (trừ 5 điểm, còn đè 5 giây lại trừ thêm). Đi chậm, bám phía ngoài cua."
+    },
+    {
+      "no": 7,
+      "at": {
+        "segment": 1
+      },
+      "hear": null,
+      "scene": "Bài 7. Bạn đã tới mốc đánh lái, đầu xe chếch ra.",
+      "options": [
+        {
+          "text": "Vào số lùi, đánh hết lái phải, lùi chậm canh gương",
+          "auto": "Chuyển cần số sang R, đánh hết lái phải, lùi chậm canh gương",
+          "fault": null
+        },
+        {
+          "text": "Lùi thẳng rồi mới đánh lái",
+          "fault": "line"
+        }
+      ],
+      "why": "Đánh hết lái về phía chuồng ngay từ đầu, xe thẳng chuồng mới trả lái. Sân miền Đông: thầy dạy mốc khác, xem thẻ bài."
+    },
+    {
+      "no": 7,
+      "at": {
+        "segment": 2,
+        "back": 1
+      },
+      "hear": "tut",
+      "scene": "Xe đang lùi trong chuồng, nghe «tút».",
+      "options": [
+        {
+          "text": "Lùi thêm cho chắc",
+          "fault": "line"
+        },
+        {
+          "text": "Dừng, vào số 1 rồi tiến ra",
+          "auto": "Dừng, chuyển D rồi tiến ra",
+          "fault": null
+        }
+      ],
+      "why": "«Tút» là máy đã nhận xe vào chuồng. Lùi thêm là cán ống hơi cuối chuồng."
+    },
+    {
+      "no": 8,
+      "at": {
+        "segment": 4
+      },
+      "hear": null,
+      "scene": "Bài 8. Đuôi xe đã qua chuồng thi khoảng 1 m, xe dừng.",
+      "options": [
+        {
+          "text": "Vào số lùi, đánh hết lái phải, lùi; xe chếch 45° thì trả lái",
+          "auto": "Chuyển R, đánh hết lái phải, lùi; xe chếch 45° thì trả lái",
+          "fault": null
+        },
+        {
+          "text": "Đánh hết lái trái rồi lùi",
+          "fault": "line"
+        }
+      ],
+      "why": "Lái trái thì đuôi xe văng ra ngoài, không vào được chuồng. Ghép ngang: lái phải đưa đuôi vào hốc, rồi lái trái cho xe song song. Sân miền Đông: thầy dạy mốc khác, xem thẻ bài."
+    },
+    {
+      "no": 9,
+      "at": [166.5, 63.5],
+      "hear": "tut",
+      "scene": "Bài 9. Xe dừng đúng vạch trước đường sắt, nghe «tút».",
+      "options": [
+        {
+          "text": "Nhìn hai phía rồi đi qua",
+          "fault": null
+        },
+        {
+          "text": "Nhích thêm cho sát đường ray rồi mới nhìn",
+          "fault": "stopOver"
+        }
+      ],
+      "why": "Nghe «tút» là dừng đã được chấp nhận, đi tiếp. Sân miền Đông: thầy dạy mốc khác, xem thẻ bài."
+    },
+    {
+      "no": 10,
+      "manual": true,
+      "at": [31.05, 77.95],
+      "hear": "chime",
+      "scene": "Bài 10. Tới biển «Bắt đầu tăng số», nghe «tính tong».",
+      "options": [
+        {
+          "text": "Giữ số 1, đạp ga cho nhanh",
+          "fault": "gear"
+        },
+        {
+          "text": "Đạp côn, lên số 2, tăng tốc quá 24 km/h",
+          "auto": "Số tự động: bài này không chấm, cứ đi bình thường",
+          "fault": null
+        }
+      ],
+      "why": "Phải đủ cả hai: lên số 2 và vượt 24 km/h trong đoạn tăng số."
+    },
+    {
+      "no": 11,
+      "at": [122.05, 101],
+      "hear": null,
+      "scene": "Bài 11. Vạch kết thúc ở phía trước.",
+      "options": [
+        {
+          "text": "Bật xi nhan phải rồi qua vạch kết thúc",
+          "fault": null
+        },
+        {
+          "text": "Qua vạch luôn cho nhanh",
+          "fault": "finishSignal"
+        }
+      ],
+      "why": "Bài cuối vẫn chấm xi nhan. Đang 80 điểm mà mất 5 là trượt."
+    }
+  ]
+}

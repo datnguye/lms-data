@@ -634,6 +634,7 @@
     "name": "Sa hình hạng B",
     "beta": true,
     "course": "course.json",
+    "courses": [{ "id": "mau", "file": "course.json" }, { "id": "mien-dong", "file": "mien-dong.json" }],
     "voice": {
       "welcome": "Xe số {number}, xin chào mừng bạn đến với hệ thống sát hạch lái xe tự động. Xin mời bạn đưa xe ra vạch xuất phát.",
       "start": "Bắt đầu thi.",

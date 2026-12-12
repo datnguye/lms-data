@@ -134,6 +134,7 @@
     "name": "Sân sát hạch xe mô tô hạng A",
     "beta": true,
     "course": "course.json",
+    "courses": [{ "id": "mau", "file": "course.json" }],
     "voice": null,
     "rules": [
       {
