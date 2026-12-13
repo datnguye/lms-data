@@ -1,0 +1,168 @@
+{
+  "kind": "figure",
+  "name": "Sân mẫu hạng B1",
+  "note": "Sơ đồ vẽ theo QCVN 15:2026/BCA 2.1.14: bốn hình bình hành nối tiếp, mỗi hình dài 1,5a theo phương nằm ngang, đỉnh rộng b + 0,6 m đo theo phương đứng (cách hiểu của trang: QCVN chỉ ghi chiều rộng ở đỉnh), với xe ba bánh minh họa dài 2,5 m, rộng 1,4 m (QCVN 2.2.4: xe thi dài tối đa 3,0 m, rộng tối đa 1,5 m). Góc gấp 30° là cách hiểu của trang (QCVN không ghi); không phải sân của một trung tâm cụ thể.",
+  "size": [24.63, 10.57],
+  "vehicle": { "type": "trike", "length": 2.5, "width": 1.4, "illustrative": true },
+  "marks": [
+    { "kind": "line", "d": "M4 4.57 L7.75 2.4 L11.5 4.57 L15.25 2.4 L19 4.57" },
+    { "kind": "line", "d": "M4 6.57 L7.75 4.4 L11.5 6.57 L15.25 4.4 L19 6.57" },
+    { "kind": "gate", "d": "M4 4.57 L4 6.57" },
+    { "kind": "gate", "d": "M19 4.57 L19 6.57" }
+  ],
+  "texts": [
+    { "text": "XUẤT PHÁT", "at": [4, 7.77], "size": 0.7 },
+    { "text": "KẾT THÚC", "at": [19, 7.77], "size": 0.7 },
+    { "text": "Hình chữ chi", "at": [11.5, 9.27], "size": 1 }
+  ],
+  "path": {
+    "segments": [
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "d": "M2.63 5.57 L2.63 5.57 Q4 5.57 5.19 4.88 L6.54 4.1 Q7.75 3.4 8.96 4.1 L10.29 4.87 Q11.5 5.57 12.71 4.87 L14.04 4.1 Q15.25 3.4 16.46 4.1 L17.79 4.87 Q19 5.57 20.4 5.57 L20.88 5.57"
+          }
+        ]
+      },
+      {
+        "dir": -1,
+        "pieces": [
+          {
+            "d": "M20.88 5.57 L20.4 5.57 Q19 5.57 17.79 4.87 L16.46 4.1 Q15.25 3.4 14.04 4.1 L12.71 4.87 Q11.5 5.57 10.29 4.87 L8.96 4.1 Q7.75 3.4 6.54 4.1 L5.21 4.87 Q4 5.57 2.6 5.57 L2.33 5.57"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "no": 1,
+      "at": [1.4, 3.77],
+      "view": [0, 0, 24.63, 10.57],
+      "lesson": {
+        "goal": "Tiến qua hình chữ chi tới khi bánh sau qua vạch kết thúc 1 m, rồi lùi theo hướng ngược lại tới khi bánh trước qua vạch bắt đầu; bánh xe không đè vạch giới hạn.",
+        "steps": [
+          {
+            "text": "Dừng xe trước vạch xuất phát, chờ hiệu lệnh của sát hạch viên.",
+            "at": { "segment": 0, "frac": 0 },
+            "mark": [4, 5.57],
+            "rule": "tt12-2025",
+            "view": [0, 0, 14.65, 8.62]
+          },
+          {
+            "text": "Đội mũ bảo hiểm, cài quai đúng quy cách; quan sát phía trước, phía sau và hai bên; dừng xe trước vạch xuất phát, chờ hiệu lệnh của sát hạch viên.",
+            "at": { "segment": 0, "frac": 0 },
+            "mark": [4, 5.57],
+            "rule": "tt108-2026",
+            "view": [0, 0, 14.65, 8.62]
+          },
+          {
+            "text": "Có hiệu lệnh: tiến vào hình, giữ cả ba bánh giữa hai vạch giới hạn.",
+            "at": { "segment": 0, "frac": 0.0874 },
+            "mark": [4, 5.57],
+            "view": [0, 0, 14.65, 8.62]
+          },
+          {
+            "text": "Tới mỗi khúc gấp, đánh lái sớm và nhẹ theo làn.",
+            "at": { "segment": 0, "frac": 0.2524 },
+            "mark": [7.75, 3.4],
+            "view": [0.22, 0, 14.65, 8.62]
+          },
+          {
+            "text": "Tiến tới khi bánh sau qua vạch kết thúc 1 m thì dừng.",
+            "at": { "segment": 0, "frac": 1, "back": 1 },
+            "mark": [19, 5.57],
+            "view": [9.98, 0, 14.65, 8.62]
+          },
+          {
+            "text": "Lùi theo hướng ngược lại, chậm và đều, bánh xe vẫn giữa hai vạch.",
+            "at": { "segment": 1, "frac": 0.4808 },
+            "mark": [11.5, 5.57],
+            "view": [6.83, 0, 14.65, 8.62]
+          },
+          {
+            "text": "Lùi tới khi bánh trước qua vạch bắt đầu thì dừng: xong bài.",
+            "at": "end",
+            "mark": [4, 5.57],
+            "view": [0, 0, 14.65, 8.62]
+          }
+        ],
+        "look": [
+          "Đi chậm đều từ đầu tới cuối hình; ở khúc gấp, bánh sau phía trong đi cắt góc hơn bánh trước.",
+          "Lúc lùi, quay người nhìn về phía sau theo làn, chỉnh lái từng chút."
+        ],
+        "traps": [
+          [
+            "Đánh lái muộn ở khúc gấp, bánh sau phía trong đè vạch",
+            "Đánh lái sớm hơn một chút, đi hơi rộng ra phía ngoài trước góc."
+          ],
+          [
+            "Lùi nhanh nên xe lệch, bánh ra ngoài vạch",
+            "Lùi thật chậm, sửa lái ngay khi xe bắt đầu lệch."
+          ]
+        ]
+      }
+    }
+  ],
+  "rehearsal": [
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0 },
+      "rule": "tt108-2026",
+      "scene": "Bạn ngồi lên xe chờ hiệu lệnh xuất phát; mũ bảo hiểm đã đội nhưng quai chưa cài.",
+      "why": "Không đội mũ bảo hiểm hoặc đội mũ nhưng không cài quai đúng quy cách là đình chỉ (Thông tư 108/2026, áp dụng từ 01/03/2027). Cài quai trước khi xuất phát.",
+      "options": [
+        { "text": "Cài quai mũ cho chắc rồi mới chờ hiệu lệnh.", "fault": null },
+        { "text": "Bài ngắn, để quai lỏng cũng được.", "fault": "helmet" }
+      ],
+      "view": [0, 0, 14.65, 8.62]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0 },
+      "rule": "tt108-2026",
+      "scene": "Sát hạch viên sắp phát hiệu lệnh xuất phát.",
+      "why": "Không quan sát phía trước, phía sau và hai bên trước khi xuất phát là đình chỉ (Thông tư 108/2026, áp dụng từ 01/03/2027).",
+      "options": [
+        { "text": "Quan sát phía trước, phía sau và hai bên rồi mới cho xe chạy.", "fault": null },
+        { "text": "Nhìn thẳng phía trước là đủ, trong sân không có xe khác.", "fault": "observe" }
+      ],
+      "view": [0, 0, 14.65, 8.62]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0.0874 },
+      "scene": "Có hiệu lệnh xuất phát. Bạn muốn đi nhanh cho kịp giờ.",
+      "why": "Điều khiển xe bị rung giật mạnh bị trừ 5 điểm mỗi lần. Tăng ga từ từ cho xe lăn bánh êm.",
+      "options": [
+        { "text": "Tăng ga từ từ, cho xe lăn bánh êm vào hình.", "fault": null },
+        { "text": "Rồ ga rồi buông phanh thật nhanh.", "fault": "jerk" }
+      ],
+      "view": [0, 0, 14.65, 8.62]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0.2524 },
+      "scene": "Tới khúc gấp đầu tiên, bánh sau phía trong đang sát vạch giới hạn.",
+      "why": "Bánh xe đè vào vạch giới hạn hình sát hạch bị trừ 10 điểm mỗi lần. Đánh lái sớm và đi hơi rộng để bánh sau không cắt góc.",
+      "options": [
+        { "text": "Đi hơi rộng ra phía ngoài, đánh lái sớm và nhẹ.", "fault": null },
+        { "text": "Giữ thẳng tới sát góc rồi đánh lái gấp.", "fault": "line" }
+      ],
+      "view": [0, 0, 14.65, 8.62]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 1, "frac": 0.4808 },
+      "scene": "Đang lùi qua khúc giữa, đuôi xe lệch dần về một bên.",
+      "why": "Bánh xe đè vào vạch giới hạn hình sát hạch bị trừ 10 điểm mỗi lần; bánh xe đi ra ngoài vạch giới hạn là đình chỉ. Lùi chậm và sửa lái ngay khi xe bắt đầu lệch.",
+      "options": [
+        { "text": "Lùi chậm lại, chỉnh lái nhẹ đưa xe về giữa làn.", "fault": null },
+        { "text": "Lùi nhanh cho qua đoạn khó.", "fault": "out" },
+        { "text": "Kệ xe lệch, miễn chưa ra khỏi hình.", "fault": "line" }
+      ],
+      "view": [6.83, 0, 14.65, 8.62]
+    }
+  ]
+}

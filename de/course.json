@@ -1,0 +1,197 @@
+{
+  "kind": "figure",
+  "name": "Sân mẫu hạng DE",
+  "note": "Sơ đồ vẽ theo QCVN 15:2026/BCA 2.1.15.13: 05 cọc chuẩn cách nhau 1,4aE (aE: chiều dài đoàn xe); vạch xuất phát và kết thúc cách cọc đầu cũng 1,4aE (LCF, phỏng đoán: chưa xem được Hình 18). Đoàn xe minh họa: xe kéo rơ moóc (QCVN 2.2.12: rơ moóc từ 5000 kg), dài 15,1 m. Cọc chuẩn vẽ phóng to (cọc thật Ø 20–25 mm). Đường lượn và vòng trở lại là cách hiểu của trang, không phải sân của một trung tâm cụ thể.",
+  "size": [147.75, 31.22],
+  "vehicle": {
+    "type": "trailer",
+    "length": 8.9,
+    "width": 2.4,
+    "trailer": { "length": 5, "width": 2.2, "hitch": 4.45, "tow": 3.7, "axle": 0 },
+    "illustrative": true
+  },
+  "marks": [
+    { "kind": "pole", "d": "M38.74 14.46 A0.5 0.5 0 1 1 37.74 14.46 A0.5 0.5 0 1 1 38.74 14.46 Z" },
+    { "kind": "pole", "d": "M59.88 14.46 A0.5 0.5 0 1 1 58.88 14.46 A0.5 0.5 0 1 1 59.88 14.46 Z" },
+    { "kind": "pole", "d": "M81.02 14.46 A0.5 0.5 0 1 1 80.02 14.46 A0.5 0.5 0 1 1 81.02 14.46 Z" },
+    {
+      "kind": "pole",
+      "d": "M102.16 14.46 A0.5 0.5 0 1 1 101.16 14.46 A0.5 0.5 0 1 1 102.16 14.46 Z"
+    },
+    { "kind": "pole", "d": "M123.3 14.46 A0.5 0.5 0 1 1 122.3 14.46 A0.5 0.5 0 1 1 123.3 14.46 Z" },
+    { "kind": "gate", "d": "M17.1 9.06 L17.1 14.16" },
+    { "kind": "gate", "d": "M17.1 14.76 L17.1 19.86" }
+  ],
+  "texts": [
+    { "text": "XUẤT PHÁT", "at": [17.1, 7.86], "size": 1.6 },
+    { "text": "KẾT THÚC", "at": [17.1, 21.06], "size": 1.6 },
+    { "text": "Hình 05 cọc chuẩn", "at": [80.52, 25.36], "size": 2.4 },
+    { "text": "1", "at": [41.79, 13.84], "size": 1.6 },
+    { "text": "2", "at": [62.93, 13.84], "size": 1.6 },
+    { "text": "3", "at": [84.07, 13.84], "size": 1.6 },
+    { "text": "4", "at": [105.21, 13.84], "size": 1.6 },
+    { "text": "5", "at": [126.35, 13.84], "size": 1.6 }
+  ],
+  "path": {
+    "segments": [
+      {
+        "dir": 1,
+        "pieces": [
+          {
+            "d": "M12.15 11.26 L38.24 11.26 C47.75 11.26 49.87 17.66 59.38 17.66 C68.89 17.66 71.01 11.26 80.52 11.26 C90.03 11.26 92.15 17.66 101.66 17.66 C111.17 17.66 113.29 11.26 122.8 11.26 A8.9 8.9 0 0 0 129.33 8.41 A8.9 8.9 0 1 1 129.33 20.51 A8.9 8.9 0 0 0 122.8 17.66 C113.29 17.66 111.17 11.26 101.66 11.26 C92.15 11.26 90.03 17.66 80.52 17.66 C71.01 17.66 68.89 11.26 59.38 11.26 C49.87 11.26 47.75 17.66 38.24 17.66 L5.95 17.66"
+          }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "no": 1,
+      "at": [9.29, 14.66],
+      "view": [0, 0, 147.75, 31.22],
+      "lesson": {
+        "goal": "Tiến qua hình có 05 cọc chuẩn và vòng trở lại, đi qua hết vạch kết thúc bài; thân xe, bánh xe và rơ moóc không chạm cọc chuẩn.",
+        "steps": [
+          {
+            "text": "Dừng xe trước vạch xuất phát, chờ hiệu lệnh của sát hạch viên.",
+            "at": { "segment": 0, "frac": 0 },
+            "mark": [17.1, 11.26],
+            "rule": "tt12-2025",
+            "view": [0, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Thắt dây an toàn; dừng xe trước vạch xuất phát, bật xi nhan trái, chờ hiệu lệnh của sát hạch viên.",
+            "at": { "segment": 0, "frac": 0 },
+            "mark": [17.1, 11.26],
+            "rule": "tt108-2026",
+            "view": [0, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Có hiệu lệnh: hạ phanh đỗ, cho xe qua vạch xuất phát rồi tắt xi nhan trái.",
+            "at": { "segment": 0, "frac": 0.0203 },
+            "mark": [17.1, 11.26],
+            "rule": "tt108-2026",
+            "view": [0, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Lượn qua cọc 1: đầu xe đi rộng hơn cọc để rơ moóc, đi phía trong, không cắt vào cọc.",
+            "at": { "segment": 0, "frac": 0.0888 },
+            "mark": [38.24, 14.46],
+            "view": [22.39, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Lượn tiếp qua các cọc, mỗi cọc một bên so le.",
+            "at": { "segment": 0, "frac": 0.2405 },
+            "mark": [80.52, 14.46],
+            "view": [57.79, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Qua cọc 5 thì vòng rộng trở lại, không để rơ moóc quét vào cọc.",
+            "at": { "segment": 0, "frac": 0.479 },
+            "mark": [144.75, 14.46],
+            "view": [112.73, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Lượn qua các cọc theo chiều về, mỗi cọc ở phía ngược với lúc đi.",
+            "at": { "segment": 0, "frac": 0.7378 },
+            "mark": [80.52, 14.46],
+            "view": [66.03, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Trước khi kết thúc, bật xi nhan phải.",
+            "at": { "segment": 0, "frac": 0.9417 },
+            "mark": [17.1, 17.66],
+            "rule": "tt108-2026",
+            "view": [8.44, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Đi thẳng tới khi bánh xe sau của rơ moóc qua vạch kết thúc bài thì dừng.",
+            "at": "end",
+            "mark": [17.1, 17.66],
+            "rule": "tt12-2025",
+            "view": [0, 3.06, 35.02, 20.6]
+          },
+          {
+            "text": "Đi thẳng tới khi cả đoàn xe qua vạch kết thúc bài thì dừng.",
+            "at": "end",
+            "mark": [17.1, 17.66],
+            "rule": "tt108-2026",
+            "view": [0, 3.06, 35.02, 20.6]
+          }
+        ],
+        "look": [
+          "Rơ moóc đi phía trong đường của đầu xe ở mỗi khúc lượn: canh đầu xe rộng ra một chút trước mỗi cọc.",
+          "Nhìn gương hai bên để thấy bánh rơ moóc so với cọc.",
+          "Đi chậm, đều; không dừng giữa hình nếu không cần."
+        ],
+        "traps": [
+          [
+            "Đầu xe vừa qua cọc đã đánh lái, rơ moóc cắt vào cọc",
+            "Chờ đầu xe qua cọc thêm một đoạn rồi mới đánh lái."
+          ],
+          ["Vòng quanh cọc cuối quá hẹp", "Mở rộng vòng ngay từ khi qua cọc 5."]
+        ]
+      }
+    }
+  ],
+  "rehearsal": [
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0 },
+      "rule": "tt108-2026",
+      "scene": "Bạn ngồi vào ghế lái, chờ hiệu lệnh xuất phát; dây an toàn chưa cài.",
+      "why": "Không thắt dây an toàn bị trừ 10 điểm (Thông tư 108/2026, áp dụng từ 01/03/2027). Cài dây trước khi xuất phát.",
+      "options": [
+        { "text": "Thắt dây an toàn rồi mới chờ hiệu lệnh.", "fault": null },
+        { "text": "Bài trong sân, không cần thắt dây.", "fault": "belt" }
+      ],
+      "view": [0, 3.06, 35.02, 20.6]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0 },
+      "rule": "tt108-2026",
+      "scene": "Bạn dừng xe trước vạch xuất phát, chờ hiệu lệnh.",
+      "why": "Không bật, tắt đèn xi nhan tại vị trí xuất phát, kết thúc bị trừ 5 điểm mỗi lần (Thông tư 108/2026, áp dụng từ 01/03/2027). Bật xi nhan trái khi dừng chờ, qua vạch xuất phát thì tắt.",
+      "options": [
+        { "text": "Bật xi nhan trái rồi chờ hiệu lệnh; qua vạch xuất phát thì tắt.", "fault": null },
+        { "text": "Chờ có hiệu lệnh, xe chạy rồi mới bật xi nhan.", "fault": "signal" }
+      ],
+      "view": [0, 3.06, 35.02, 20.6]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0.187 },
+      "scene": "Đầu xe đã qua cọc 2; rơ moóc đang ngang cọc.",
+      "why": "Chạm 01 cọc chuẩn nhưng không đổ bị trừ điểm mỗi lần. Rơ moóc đi phía trong đường của đầu xe, nên đánh lái sớm là rơ moóc cắt vào cọc.",
+      "options": [
+        { "text": "Đi thêm một đoạn cho rơ moóc qua cọc rồi mới đánh lái.", "fault": null },
+        { "text": "Đánh lái ngay sang cọc kế tiếp.", "fault": "pole" }
+      ],
+      "view": [44.89, 3.06, 35.02, 20.6]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0.9417 },
+      "rule": "tt108-2026",
+      "scene": "Đoàn xe đang lượn về, sắp tới vạch kết thúc.",
+      "why": "Không bật, tắt đèn xi nhan tại vị trí xuất phát, kết thúc bị trừ 5 điểm mỗi lần (Thông tư 108/2026, áp dụng từ 01/03/2027). Trước khi kết thúc bật xi nhan phải.",
+      "options": [
+        { "text": "Bật xi nhan phải trước khi qua vạch kết thúc.", "fault": null },
+        { "text": "Bài sắp xong, đi thẳng qua vạch không cần xi nhan.", "fault": "signal" }
+      ],
+      "view": [8.49, 3.06, 35.02, 20.6]
+    },
+    {
+      "no": 1,
+      "at": { "segment": 0, "frac": 0.9627 },
+      "scene": "Đầu xe đã qua vạch kết thúc, rơ moóc chưa qua.",
+      "why": "Không hoàn thành bài sát hạch là đình chỉ. Đi tiếp cho cả đoàn xe qua hết vạch kết thúc rồi mới dừng.",
+      "options": [
+        { "text": "Đi tiếp tới khi cả rơ moóc qua vạch kết thúc rồi dừng.", "fault": null },
+        { "text": "Dừng ngay khi đầu xe qua vạch.", "fault": "unfinished" }
+      ],
+      "view": [2.3, 3.06, 35.02, 20.6]
+    }
+  ]
+}

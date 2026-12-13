@@ -475,7 +475,213 @@
       "provisional": true
     }
   ],
-  "simulator": null,
+  "simulator": {
+    "name": "Sa hình hạng B1",
+    "beta": true,
+    "courses": [
+      {
+        "id": "mau",
+        "file": "course.json"
+      }
+    ],
+    "voice": null,
+    "rules": [
+      {
+        "id": "tt12-2025",
+        "name": "Thông tư 12/2025/TT-BCA",
+        "effective": "2025-06-01",
+        "scoring": "examiner",
+        "source": "Thông tư 12/2025/TT-BCA Phụ lục III mục B (giữ hiệu lực tới 28/02/2027 theo Thông tư 108/2026/TT-BCA Điều 41 khoản 6); chấm điểm trực tiếp, sát hạch viên không ngồi trên xe (Điều 4 khoản 2 điểm b). Chết máy trừ 10 điểm theo 2.3.1.5 và dòng 3 của Mẫu số 02; 2.3.1.3 ghi 05 điểm; trang theo 10, cách hiểu của trang",
+        "minutes": 10,
+        "general": [
+          {
+            "id": "line",
+            "text": "Bánh xe đè vào vạch giới hạn hình sát hạch",
+            "points": 10,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "jerk",
+            "text": "Điều khiển xe bị rung giật mạnh",
+            "points": 5,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "stall",
+            "text": "Xe bị chết máy",
+            "points": 10,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "time",
+            "text": "Thời gian thực hiện bài sát hạch quá 10 phút, cứ quá 01 phút",
+            "points": 5,
+            "every": "60s",
+            "limit": {
+              "seconds": 600
+            },
+            "exempt": []
+          },
+          {
+            "id": "order",
+            "text": "Đi không đúng trình tự bài sát hạch",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "out",
+            "text": "Bánh xe đi ra ngoài vạch giới hạn hình sát hạch",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "accident",
+            "text": "Xử lý tình huống không hợp lý gây tai nạn",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "unfinished",
+            "text": "Không hoàn thành bài sát hạch",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          }
+        ],
+        "exercises": [
+          {
+            "id": "zigzag",
+            "no": 1,
+            "name": "Tiến qua hình chữ chi và lùi theo hướng ngược lại",
+            "short": "Chữ chi",
+            "limitSeconds": null,
+            "faults": []
+          }
+        ],
+        "start": 100,
+        "passMark": 80,
+        "extra": []
+      },
+      {
+        "id": "tt108-2026",
+        "name": "Thông tư 108/2026/TT-BCA",
+        "effective": "2027-03-01",
+        "scoring": "device",
+        "source": "Thông tư 108/2026/TT-BCA Phụ lục II mục B; áp dụng từ 01/03/2027 theo Điều 41 khoản 2; sát hạch viên điều hành thiết bị chấm điểm tự động (mục B.I 1, 2)",
+        "minutes": 3,
+        "general": [
+          {
+            "id": "line",
+            "text": "Bánh xe đè vào vạch giới hạn hình sát hạch",
+            "points": 10,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "jerk",
+            "text": "Điều khiển xe bị rung giật mạnh",
+            "points": 5,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "stall",
+            "text": "Xe bị chết máy",
+            "points": 5,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "time",
+            "text": "Thời gian thực hiện bài sát hạch quá 03 phút, cứ quá 15 giây",
+            "points": 5,
+            "every": "15s",
+            "limit": {
+              "seconds": 180
+            },
+            "exempt": []
+          },
+          {
+            "id": "helmet",
+            "text": "Không đội mũ bảo hiểm hoặc đội mũ bảo hiểm nhưng không cài quai đúng quy cách",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "observe",
+            "text": "Không quan sát phía trước phía sau và hai bên trước khi xuất phát",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "order",
+            "text": "Đi không đúng trình tự bài sát hạch",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "out",
+            "text": "Một bánh xe đi ra ngoài vạch giới hạn hình sát hạch",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "accident",
+            "text": "Xử lý tình huống không hợp lý gây tai nạn",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          },
+          {
+            "id": "unfinished",
+            "text": "Không hoàn thành bài sát hạch",
+            "points": null,
+            "every": "once",
+            "limit": null,
+            "exempt": []
+          }
+        ],
+        "exercises": [
+          {
+            "id": "zigzag",
+            "no": 1,
+            "name": "Tiến qua hình chữ chi và lùi theo hướng ngược lại",
+            "short": "Chữ chi",
+            "limitSeconds": null,
+            "faults": []
+          }
+        ],
+        "start": 100,
+        "passMark": 80,
+        "extra": []
+      }
+    ]
+  },
   "day": null,
   "journey": null
 }
