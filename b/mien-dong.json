@@ -1,6 +1,6 @@
 {
   "name": "Sân miền Đông (phỏng đoán)",
-  "note": "Phỏng theo sân Trung tâm sát hạch lái xe miền Đông (TP.HCM). Thứ tự bài và hai điểm tình huống nguy hiểm theo video hướng dẫn tháng 11/2026, điểm thứ ba là đoán; vị trí, kích thước bài là ước lượng; sân thật xoay chéo so với hình. Đi thi, tin thầy hơn tin sơ đồ. Tham khảo OpenStreetMap (© OpenStreetMap contributors).",
+  "note": "Phỏng theo sân Trung tâm sát hạch lái xe miền Đông (TP.HCM). Thứ tự bài và vị trí tình huống nguy hiểm theo hai video hướng dẫn tháng 11/2026; vị trí, kích thước bài là ước lượng; sân thật xoay chéo so với hình. Đi thi, tin thầy hơn tin sơ đồ. Tham khảo OpenStreetMap (© OpenStreetMap contributors).",
   "type": 2,
   "size": [174, 132],
   "car": {
@@ -136,7 +136,7 @@
         [93.5, 117.25, 96.5, 117.75],
         [93.5, 116.25, 96.5, 116.75]
       ],
-      "view": [87, 108, 30, 20],
+      "view": [86.2, 108, 30.8, 20],
       "lesson": {
         "goal": "Dừng trước vạch người đi bộ, mũi xe cách vạch dừng không quá 50 cm, rồi đi tiếp.",
         "steps": [
@@ -376,7 +376,7 @@
           "face": [-1, 0]
         }
       ],
-      "view": [108, 60, 36, 34],
+      "view": [108, 60, 36, 37.8],
       "lesson": {
         "goal": "Dừng đúng vạch khi đèn đỏ, đi khi đèn xanh và qua hết ngã tư trong 20 giây.",
         "steps": [
@@ -428,7 +428,7 @@
       "lines": {
         "start": [140.05, 18, 143.95, 18]
       },
-      "view": [122, 12, 34, 56],
+      "view": [122, 12, 50.2, 57.8],
       "lesson": {
         "goal": "Qua đường cong chữ S không để bánh xe đè vạch.",
         "steps": [
@@ -595,7 +595,7 @@
       "zone": [
         [133.2, 79.95, 145.8, 82.55]
       ],
-      "view": [111.9, 66.95, 46, 22],
+      "view": [111.9, 67, 46, 20],
       "lesson": {
         "goal": "Lùi xe vào chuồng ngang bên phải, xe song song lề, nghe «tút» rồi tiến ra.",
         "steps": [
@@ -670,7 +670,7 @@
         [152, 54.3, 174, 54.3]
       ],
       "deck": [164.35, 53.6, 168.65, 56.4],
-      "view": [140, 47, 30, 28],
+      "view": [140, 47, 32.2, 28],
       "lesson": {
         "goal": "Dừng trước đường sắt đúng vạch, rồi đi qua.",
         "steps": [
@@ -709,30 +709,31 @@
         "start": [13.05, 76.05, 13.05, 79.85]
       },
       "straight": [12.05, 77.95, 116.05, 77.95],
-      "view": [17.05, 66.95, 70, 24],
+      "view": [17.05, 64.9, 70, 26.1],
       "lesson": {
         "goal": "Trong 25 m đầu: lên số 2 và trên 24 km/h; 25 m sau: về số 1 và dưới 24 km/h.",
         "steps": [
           {
             "text": "Tới biển «Bắt đầu tăng số» nghe «tính tong»: đạp côn, lên số 2, tăng tốc quá 24 km/h",
             "auto": "Tới biển «Bắt đầu tăng số»: tăng tốc quá 24 km/h",
-            "at": [31.05, 77.95],
+            "at": [29.85, 77.95],
             "sound": "chime"
           },
           {
             "text": "Tới biển «Bắt đầu giảm số»: nhả ga, phanh cho xe dưới 24 km/h, rồi đạp côn về số 1",
             "auto": "Tới biển «Bắt đầu giảm số»: nhả ga, phanh cho xe dưới 24 km/h",
-            "at": [55.05, 77.95]
+            "at": [54.85, 77.95]
           },
           {
             "text": "Giữ số 1 tới biển «Kết thúc giảm số»",
             "auto": "Giữ dưới 24 km/h tới biển «Kết thúc giảm số»",
-            "at": [80.05, 77.95]
+            "at": [79.85, 77.95]
           }
         ],
         "look": [
           "Lên số 2 xong mới đạp ga mạnh; nhìn đồng hồ tốc độ vượt vạch 24.",
-          "Ở sân miền Đông (theo video hướng dẫn): thầy nói bài thay đổi số nằm ở phía bên kia khu ghép dọc."
+          "Ở sân miền Đông (theo video hướng dẫn): thầy nói bài thay đổi số nằm ở phía bên kia khu ghép dọc.",
+          "Ở sân miền Đông (theo video hướng dẫn): bài thay đổi số chạy trên đoạn đường thẳng rộng, có xe đỗ bên phải; điểm tình huống nguy hiểm thứ ba nằm trên đoạn này, nên qua biển «Kết thúc giảm số» rồi vẫn sẵn sàng phanh."
         ],
         "traps": [
           [
@@ -752,7 +753,7 @@
       "lines": {
         "finish": [120.05, 108, 124.05, 108]
       },
-      "view": [110.05, 90, 30, 28],
+      "view": [95.5, 98, 30, 24],
       "lesson": {
         "goal": "Bật xi nhan phải, qua vạch kết thúc.",
         "steps": [
@@ -887,12 +888,12 @@
       "line": [124, 58, 127.9, 58]
     },
     {
-      "at": [6.05, 52],
-      "line": [4.1, 52, 8, 52]
+      "at": [6.05, 53.5],
+      "line": [4.1, 53.5, 8, 53.5]
     },
     {
-      "at": [47.5, 9.95],
-      "line": [47.5, 8, 47.5, 11.9]
+      "at": [91, 77.95],
+      "line": [91, 76, 91, 79.9]
     }
   ],
   "texts": [
@@ -926,19 +927,13 @@
       [30, 22],
       [96, 22],
       [104, 46],
-      [30, 48],
       [150, 24],
-      [156, 64],
       [150, 100],
       [165, 112],
       [40, 92],
-      [90, 90],
-      [100, 124.5],
-      [60, 124.5],
       [2, 90],
       [2, 120],
-      [171, 90],
-      [134, 108]
+      [171, 90]
     ],
     "buildings": [
       {
@@ -1715,7 +1710,7 @@
     {
       "no": 10,
       "manual": true,
-      "at": [31.05, 77.95],
+      "at": [29.85, 77.95],
       "hear": "chime",
       "scene": "Bài 10. Tới biển «Bắt đầu tăng số», nghe «tính tong».",
       "options": [

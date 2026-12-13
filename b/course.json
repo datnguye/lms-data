@@ -67,7 +67,7 @@
       "yellow": true,
       "lines": { "start": [34.5, 116.05, 34.5, 119.95], "stop": [[38, 116, 38, 120]] },
       "crosswalk": [[39.5, 116.25, 42.5, 116.75], [39.5, 117.25, 42.5, 117.75], [39.5, 118.25, 42.5, 118.75], [39.5, 119.25, 42.5, 119.75]],
-      "view": [24, 108, 34, 20],
+      "view": [24, 108, 34.2, 20],
       "lesson": {
         "goal": "Dừng trước vạch người đi bộ, mũi xe cách vạch dừng không quá 50 cm, rồi đi tiếp.",
         "steps": [
@@ -157,7 +157,7 @@
         [136.25, 55.7, 136.75, 58.3]
       ],
       "lights": [{ "at": [137.8, 58.2], "face": [1, 0] }, { "at": [131.6, 55.8], "face": [0, -1] }],
-      "view": [116, 46, 36, 26],
+      "view": [116, 46, 36.3, 26],
       "lesson": {
         "goal": "Dừng đúng vạch khi đèn đỏ, đi khi đèn xanh và qua hết ngã tư trong 20 giây.",
         "steps": [
@@ -317,7 +317,7 @@
       "lesson": {
         "goal": "Trong 25 m đầu: lên số 2 và trên 24 km/h; 25 m sau: về số 1 và dưới 24 km/h.",
         "steps": [
-          { "text": "Tới biển «Bắt đầu tăng số» nghe «tính tong»: đạp côn, lên số 2, tăng tốc quá 24 km/h", "auto": "Tới biển «Bắt đầu tăng số»: tăng tốc quá 24 km/h", "at": [110, 95], "sound": "chime" },
+          { "text": "Tới biển «Bắt đầu tăng số» nghe «tính tong»: đạp côn, lên số 2, tăng tốc quá 24 km/h", "auto": "Tới biển «Bắt đầu tăng số»: tăng tốc quá 24 km/h", "at": [111.2, 95], "sound": "chime" },
           { "text": "Tới biển «Bắt đầu giảm số»: nhả ga, phanh cho xe dưới 24 km/h, rồi đạp côn về số 1", "auto": "Tới biển «Bắt đầu giảm số»: nhả ga, phanh cho xe dưới 24 km/h", "at": [86, 95] },
           { "text": "Giữ số 1 tới biển «Kết thúc giảm số»", "auto": "Giữ dưới 24 km/h tới biển «Kết thúc giảm số»", "at": [61, 95] }
         ],
@@ -1254,7 +1254,7 @@
     {
       "no": 10,
       "manual": true,
-      "at": [110, 95],
+      "at": [111.2, 95],
       "hear": "chime",
       "scene": "Bài 10. Tới biển «Bắt đầu tăng số», nghe «tính tong».",
       "options": [
