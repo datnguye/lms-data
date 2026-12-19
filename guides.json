@@ -1,0 +1,352 @@
+[
+  {
+    "id": "cau-diem-liet",
+    "title": "60 câu điểm liệt: học theo nhóm, không học vẹt",
+    "practice": { "text": "Ôn câu điểm liệt", "route": "study/critical" },
+    "summary": "60 câu điểm liệt của bộ 600 câu chia thành 11 nhóm theo điều luật phía sau, kèm quy luật để chọn đúng và những đáp án gài bẫy.",
+    "checked": "2026-12-19",
+    "sources": ["Luật Trật tự, an toàn giao thông đường bộ 2024", "Nghị định 168/2024/NĐ-CP", "Luật Phòng, chống tác hại của rượu, bia 2019", "Thông tư 12/2025/TT-BCA", "Thông tư 108/2026/TT-BCA", "Công văn 2262/CSGT-P5"],
+    "sections": [
+      {
+        "id": "la-gi",
+        "heading": "Câu điểm liệt là gì và còn áp dụng tới khi nào",
+        "text": [
+          "Câu điểm liệt hỏi về những tình huống gây mất an toàn giao thông nghiêm trọng. Đề thi hiện nay của mọi hạng có đúng 1 câu loại này. Sai câu đó là trượt lý thuyết, dù mọi câu khác đều đúng: 29/30 câu nghe rất oai, nhưng vẫn phải hẹn ngày thi lại.",
+          "Bộ 600 câu có 60 câu điểm liệt. Hạng A1 và A học 20 câu, hạng B1 học 30 câu, các hạng còn lại học đủ 60 câu.",
+          "Cách tính này áp dụng tới hết ngày 28/02/2027. Từ 01/03/2027, theo Thông tư 108/2026/TT-BCA, đề không còn câu điểm liệt. Chưa thấy thông báo chính thức bộ 600 câu có thay đổi hay không. Dù vậy, điều luật phía sau vẫn đúng ngoài đường, nên học vẫn không phí."
+        ]
+      },
+      {
+        "id": "cach-hoc",
+        "heading": "Cách học nhanh: tìm lý do, rồi mới nhớ đáp án",
+        "text": [
+          "Đáp án đúng gần như luôn là cách làm an toàn nhất. Đáp án nào có chữ tăng tốc, đang vội, đường vắng hay chỉ bị nhắc nhở thì gần như chắc chắn sai (trừ «làn đường tăng tốc» ở câu 117, đó là tên của làn đường).",
+          "Cẩn thận với dòng gộp «Cả hai ý trên», «Cả ba ý trên». Trong 60 câu có 18 câu mang dòng này: 14 câu nó đúng, 4 câu nó là bẫy. Bốn câu bẫy nằm ngay dưới đây; nhớ bốn câu này là bớt được một nửa nỗi lo."
+        ],
+        "questions": [19, 26, 55, 72]
+      },
+      {
+        "id": "ruou-bia-ma-tuy",
+        "heading": "Rượu bia và ma túy",
+        "text": [
+          "Không có mức «uống một chút». Trong máu hoặc hơi thở có nồng độ cồn là không được lái xe, kể cả xe đạp. Lệnh cấm nhắm vào người cầm lái, không nhắm vào người ngồi sau: đó là lý do câu 26 không chọn «Cả hai ý trên».",
+          "Về mức phạt, chú ý từng chữ: có nồng độ cồn thì bị phạt tiền và «có thể» bị tước giấy phép lái xe (mức cao nhất mới bị tước); có ma túy thì bị cả hai."
+        ],
+        "questions": [23, 24, 25, 26]
+      },
+      {
+        "id": "dua-xe-gay-roi",
+        "heading": "Đua xe, lạng lách, gây rối trên đường",
+        "text": [
+          "Đua xe chỉ hợp pháp khi được cơ quan có thẩm quyền cấp phép; người dân ủng hộ hay đường không có ai đều không thay được giấy phép. Đua trái phép thì tùy mức độ mà bị xử lý hành chính hoặc hình sự.",
+          "Cùng nhóm là lạng lách, đánh võng, rú ga, rải vật sắc nhọn, ném gạch đá, lắp còi đèn gây rối và chống lại người thi hành công vụ. Ở câu 19, đi xe đạp trên quốc lộ không nằm trong các hành vi bị nghiêm cấm, nên đừng chọn dòng gộp. Ngoài đường thì xe đạp vẫn không được vào cao tốc và đoạn có biển cấm xe đạp."
+        ],
+        "questions": [19, 21, 22, 28, 30, 32]
+      },
+      {
+        "id": "du-dieu-kien",
+        "heading": "Xe, người lái không đủ điều kiện và việc bỏ trốn",
+        "text": [
+          "Xe hết niên hạn hay không có kiểm định thì không được ra đường. Người chưa đủ tuổi, không có bằng hoặc bằng đã bị trừ hết 12 điểm thì không được giao xe. Gây tai nạn rồi bỏ trốn, hoặc có điều kiện mà cố ý không cứu người, đều bị nghiêm cấm. Không câu nào trong nhóm có chữ «tùy trường hợp» mà đúng."
+        ],
+        "questions": [20, 27, 197]
+      },
+      {
+        "id": "dien-thoai",
+        "heading": "Điện thoại",
+        "text": [
+          "Cấm dùng tay cầm và sử dụng điện thoại khi xe đang chạy. Muốn nghe hay nhắn tin thì giảm tốc độ, dừng xe ở nơi cho phép rồi mới dùng. Giảm tốc độ rồi vừa đi vừa gọi vẫn sai: tin nhắn đợi được."
+        ],
+        "questions": [52, 254]
+      },
+      {
+        "id": "xe-may",
+        "heading": "Người lái và người ngồi sau xe máy",
+        "text": [
+          "Nhóm đông nhất, 11 câu, nhưng có thể gom lại: xe máy không kéo, không đẩy, không bám xe khác, kể cả khi xe hỏng và kể cả xe đạp; không dàn hàng ngang; không buông cả hai tay; không dùng ô, dù lái hay ngồi sau; mũ bảo hiểm thì cả hai người cùng đội và phải cài quai.",
+          "Câu 66 là chỗ hay sụp hầm: câu hỏi về người được chở, mà lệnh cấm cầm điện thoại chỉ áp dụng cho người lái. Vì vậy đáp án là «Ý 1 và ý 2», không phải tất cả."
+        ],
+        "questions": [63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 74]
+      },
+      {
+        "id": "quan-sat-giam-toc",
+        "heading": "Chỗ phải quan sát, giảm tốc độ hoặc dừng lại",
+        "text": [
+          "Công thức của cả nhóm là ba việc theo thứ tự: quan sát, giảm tốc độ hoặc dừng lại. Áp dụng cho nơi người đi bộ và xe lăn qua đường, đường hẹp, đường vòng, đèo dốc, trời mưa gió, khu trường học, chợ, chỗ xe buýt đang đón khách và nơi có biển cảnh báo.",
+          "Câu 34 có hai đáp án nghe đều tử tế. Chọn câu có đủ «Quan sát» và «dừng lại», vì đó là lời của luật. Riêng câu 198 không có đáp án nào như vậy: chọn «Giảm tốc độ và nhường đường cho người đi bộ»."
+        ],
+        "questions": [34, 35, 90, 163, 165, 167, 198]
+      },
+      {
+        "id": "vuot-xe",
+        "heading": "Vượt xe",
+        "text": [
+          "Không vượt trên cầu hẹp có một làn đường, ở đường cong bị hạn chế tầm nhìn, nơi đường giao nhau, nơi giao cùng mức với đường sắt và khi gặp xe ưu tiên. Đường vắng hay có việc gấp không phải là lý do.",
+          "Câu 97 và 98 là một cặp: xe Cảnh sát giao thông không phát tín hiệu ưu tiên thì coi như xe thường, được vượt khi bảo đảm an toàn; xe cứu thương đang phát tín hiệu ưu tiên thì không được vượt. Nhìn tín hiệu, đừng nhìn loại xe."
+        ],
+        "questions": [47, 48, 53, 97, 98]
+      },
+      {
+        "id": "quay-dau-lui-xe",
+        "heading": "Quay đầu và lùi xe",
+        "text": [
+          "Lùi xe thì quan sát hai bên và phía sau, có tín hiệu lùi, và chỉ lùi khi an toàn. Nơi bị che khuất tầm nhìn thì không được lùi; «lùi thật chậm» nghe cẩn thận nhưng vẫn sai.",
+          "Theo câu 55, quay đầu bị cấm ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, đường cao tốc, nơi giao cùng mức với đường sắt, đường hẹp và đường dốc. Phía trước hay phía sau vạch người đi bộ thì không nằm trong danh sách, nên đừng chọn dòng gộp. Luật còn cấm quay đầu ở gầm cầu vượt, ngầm, hầm đường bộ, đường một chiều và đoạn cong khuất tầm nhìn."
+        ],
+        "questions": [55, 58, 85, 86, 246]
+      },
+      {
+        "id": "nhuong-duong",
+        "heading": "Nhường đường và tránh xe ngược chiều",
+        "text": [
+          "Nơi có báo hiệu đi theo vòng xuyến: nhường xe đến từ bên trái. Không có báo hiệu đó: nhường xe đến từ bên phải. Từ đường nhánh ra đường chính: nhường xe trên đường chính, đến từ hướng nào cũng nhường.",
+          "Khi hai xe ngược chiều gặp nhau ở chỗ khó đi: xe xuống dốc nhường xe lên dốc, xe có chướng ngại vật phía trước nhường xe không có, xe ở gần chỗ tránh hơn thì vào tránh."
+        ],
+        "questions": [87, 88, 89, 91, 92, 93, 253]
+      },
+      {
+        "id": "duong-sat-cao-toc",
+        "heading": "Đường sắt và nhập làn cao tốc",
+        "text": [
+          "Trước đường ngang, chỉ cần một trong các dấu hiệu sau là phải dừng trước vạch: nhân viên gác chắn ra hiệu lệnh, đèn đỏ nhấp nháy, chuông kêu, chắn đang dịch chuyển hoặc đã đóng. Đường ngang không có người gác, chắn, chuông, đèn thì vẫn phải dừng trước vạch, nhìn hai phía, không có tàu mới đi.",
+          "Nhập vào cao tốc thì có tín hiệu xin vào, nhường đường cho xe đang chạy, giữ khoảng cách an toàn, và chạy trên làn đường tăng tốc nếu có. Cả hai câu đều chọn «Cả ba ý trên»."
+        ],
+        "questions": [102, 117]
+      },
+      {
+        "id": "ky-thuat-lai",
+        "heading": "Kỹ thuật lái",
+        "text": [
+          "Tay ga xe máy: tăng từ từ, giảm thật nhanh. Phanh xe máy: dùng cả hai phanh, chỉ dùng phanh trước là thói quen nguy hiểm. Xuống dốc dài: xe tay ga không tắt máy, ô tô số tự động về số thấp, không về số N.",
+          "Đường trơn, trời mưa, đường vòng: mọi thao tác đều nhẹ và đều, không phanh gấp, không đánh lái ngoặt. Mở cửa ô tô: nhìn trước, nhìn sau, nhìn bên phía mở cửa, mở hé rồi mới mở rộng vừa đủ."
+        ],
+        "questions": [206, 215, 226, 234, 245, 252, 255, 260]
+      }
+    ]
+  },
+  {
+    "id": "loi-sa-hinh-hang-b",
+    "title": "Sa hình hạng B: lỗi nào trượt ngay, lỗi nào mất điểm dần",
+    "practice": { "text": "Học sa hình", "route": "sim" },
+    "summary": "Đọc bảng lỗi sa hình hạng B theo kiểu người sắp thi: các lỗi bị đình chỉ, các lỗi 5 và 10 điểm hay đi theo cặp, và những gì đổi từ 01/03/2027.",
+    "checked": "2026-12-19",
+    "sources": ["Thông tư 12/2025/TT-BCA", "Thông tư 108/2026/TT-BCA"],
+    "sections": [
+      {
+        "id": "cach-tinh-diem",
+        "heading": "Bạn có 20 điểm để mất",
+        "text": [
+          "Bài thi sa hình hạng B bắt đầu với 100 điểm, đạt từ 80 điểm, trong 18 phút. Nghĩa là bạn được mất tối đa 20 điểm: bốn lỗi 5 điểm thì vẫn đạt, lỗi thứ năm là trượt.",
+          "Bảng lỗi có hai loại khác hẳn nhau. Lỗi trừ điểm thì điểm đã mất không lấy lại được, nhưng vẫn đạt nếu các bài sau đi sạch. Lỗi đình chỉ thì trượt ngay tại chỗ, dù trước đó bạn còn nguyên 100 điểm. Bài viết này xếp theo mức thiệt hại trong bảng lỗi của thông tư, không phải thống kê số người trượt."
+        ]
+      },
+      {
+        "id": "truot-ngay",
+        "heading": "Các lỗi bị đình chỉ: thuộc lòng trước khi lên xe",
+        "text": ["Những lỗi sau không trừ điểm mà cho bạn xuống xe luôn:"],
+        "items": [
+          "Quá 30 giây chưa qua vạch xuất phát (bài 1).",
+          "Bài dốc: không dừng xe ở vạch, dừng quá vạch, quá 30 giây chưa khởi hành qua vạch, hoặc tụt dốc quá 50 cm (bài 3).",
+          "Bánh xe bên phụ không qua vệt bánh xe (bài 4).",
+          "Đi sai hình ở vệt bánh xe, đường vòng quanh co hay hai bài ghép xe (bài 4, 6, 7, 8).",
+          "Ngã tư: quá 30 giây từ lúc đèn xanh mà chưa qua vạch cuối, hoặc đi sai vạch kẻ đường (bài 5).",
+          "Hết bài ghép xe mà vẫn còn một phần thân xe ngoài khu ghép (bài 7, 8).",
+          "Không qua vạch kết thúc (bài 11).",
+          "Ở mọi nơi trên sân: lên vỉa hè, không đi đúng trình tự bài, xử lý tình huống không hợp lý gây tai nạn.",
+          "Mang điện thoại hoặc thiết bị truyền tin lên xe sát hạch: bị đình chỉ và hủy kết quả."
+        ]
+      },
+      {
+        "id": "doc",
+        "heading": "Bài dốc: bốn lỗi đình chỉ trong một lần dừng",
+        "text": [
+          "Dừng xe ngang dốc có bốn cách bị đình chỉ, nhiều nhất trong 11 bài. Dừng non quá 50 cm thì chỉ mất 5 điểm, còn dừng quá vạch là hết. Vậy nếu phân vân, hãy chọn dừng hơi sớm: mất 5 điểm vẫn dễ chịu hơn mất cả buổi. Nhưng đừng dừng quá xa, vì không dừng xe ở vạch cũng bị đình chỉ.",
+          "Sau khi dừng, bạn có 30 giây. Chết máy trên dốc bị trừ 5 điểm chứ chưa trượt, nhưng đồng hồ vẫn chạy: với xe số sàn, cách nhiều trường dạy là đạp hết côn, giữ phanh, kéo phanh tay, nổ máy lại, tìm điểm nửa côn cho xe rung nhẹ rồi mới nhả phanh tay. Nhả phanh tay trước khi xe rung là cách nhanh nhất để tụt quá 50 cm."
+        ],
+        "exercises": [3]
+      },
+      {
+        "id": "dung-dung-vach",
+        "heading": "Dừng đúng vạch: cùng một kỹ năng, bốn bài dùng",
+        "text": [
+          "Bài nhường đường cho người đi bộ, bài dốc, ngã tư và đường sắt đều đòi dừng sát vạch mà không quá vạch. Cách vạch quá 50 cm, hoặc dừng quá vạch, bị trừ 5 điểm (riêng bài dốc, dừng quá vạch là bị đình chỉ). Học một mốc dừng cho chắc là dùng được cho cả bốn bài.",
+          "Bẫy thường gặp: nghe tiếng «tính tong» là dừng ngay. Tiếng đó chỉ báo xe đã vào bài; dừng lúc ấy thì mũi xe còn xa vạch. Ở bài đường sắt, không thấy tàu vẫn phải dừng, vì máy chấm không quan tâm hôm nay tàu có chạy hay không."
+        ],
+        "exercises": [2, 3, 5, 9]
+      },
+      {
+        "id": "de-vach",
+        "heading": "Đè vạch: lỗi 5 điểm biết sinh sôi",
+        "text": [
+          "Ở vệt bánh xe, đường vòng quanh co và hai bài ghép xe, bánh xe đè vạch bị trừ 5 điểm. Bánh còn đè trên vạch thì cứ mỗi 5 giây lại trừ thêm 5 điểm. Vì vậy đè vạch thì đừng ngồi suy ngẫm: đưa bánh xe ra khỏi vạch trước, rồi mới tính cách sửa.",
+          "Mỗi bài này còn có giới hạn 2 phút, cứ quá 2 phút lại trừ 5 điểm. 2 phút đủ để đi rất chậm. Đè vạch thường do đi nhanh nên đánh lái không kịp, hoặc đánh lái sớm ở góc vuông làm bánh sau cắt góc (kinh nghiệm, không phải thống kê)."
+        ],
+        "exercises": [4, 6, 7, 8]
+      },
+      {
+        "id": "nga-tu",
+        "heading": "Ngã tư: lỗi 10 điểm và đồng hồ 20 giây",
+        "text": [
+          "Vượt đèn đỏ bị trừ 10 điểm, bằng nửa số điểm bạn được phép mất. Nhưng đèn xanh mà ngập ngừng cũng tốn kém: quá 20 giây chưa qua vạch cuối thì mất 5 điểm, quá 30 giây là bị đình chỉ. Khi rẽ mà quên xi nhan, mất thêm 5 điểm.",
+          "Tới gần ngã tư thì nhìn đèn từ sớm. Đèn đỏ: dừng đúng vạch, chờ. Đèn xanh: đi luôn, không cần dừng lại cho lịch sự."
+        ],
+        "exercises": [5]
+      },
+      {
+        "id": "xi-nhan",
+        "heading": "Xi nhan ở bài đầu và bài cuối",
+        "text": [
+          "Bài 1: bật xi nhan trái khi xuất phát, rồi tắt khi xe qua vạch khoảng 5 m. Bài 11: bật xi nhan phải khi qua vạch kết thúc. Mỗi lần quên là 5 điểm, và đây là những điểm rẻ nhất trên sân vì không cần kỹ thuật gì.",
+          "Nếu đang còn đúng 80 điểm mà quên xi nhan ở bài 11, bạn trượt khi đã nhìn thấy vạch đích. Cũng ở bài 1, quên thắt dây an toàn mất 5 điểm trước khi xe kịp lăn bánh."
+        ],
+        "exercises": [1, 11]
+      },
+      {
+        "id": "tinh-huong-nguy-hiem",
+        "heading": "Tình huống nguy hiểm: ba việc, mỗi việc 10 điểm",
+        "text": ["Tín hiệu tình huống nguy hiểm vang lên bất ngờ khi xe ở ngoài khu vực các bài. Cả 3 giây và 5 giây đều tính từ lúc có tín hiệu. Làm đủ ba việc:"],
+        "items": [
+          "Phanh dừng xe trong 3 giây.",
+          "Bật đèn khẩn cấp trong 5 giây.",
+          "Khi hết tình huống, tắt đèn khẩn cấp rồi mới đi tiếp."
+        ]
+      },
+      {
+        "id": "tu-2027",
+        "heading": "Từ 01/03/2027 đổi gì",
+        "text": ["Thông tư 108/2026/TT-BCA giữ cách tính điểm, 18 phút và 11 bài của hạng B, nhưng có vài chỗ khác:"],
+        "items": [
+          "Ngã tư: đèn vàng mà xe chưa tới vạch dừng thì phải dừng lại, đã qua vạch thì được đi tiếp. Thông tư chỉ ghi mức trừ 10 điểm cho đèn đỏ; phần diễn tập của trang tính đèn vàng như đèn đỏ.",
+          "Ngã tư: phần yêu cầu cho dừng cách vạch tới 100 cm, nhưng phần các bước vẫn ghi 50 cm. Cứ tập dừng trong 50 cm là chắc nhất; các bài khác vẫn 50 cm.",
+          "Ngoài khu vực bài: không xi nhan khi rẽ, chuyển làn, chuyển hướng, hoặc dừng xe sai vị trí, mỗi lỗi 5 điểm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bien-bao-de-nham",
+    "title": "Biển báo dễ nhầm: học theo cặp, nhìn đúng một chi tiết",
+    "practice": { "text": "Luyện biển báo trong trò chơi", "route": "game" },
+    "summary": "18 nhóm biển báo gần giống nhau hay bị chọn nhầm khi thi lý thuyết, mỗi nhóm có đúng một chi tiết để phân biệt, kèm hình từng biển.",
+    "checked": "2026-12-19",
+    "sources": ["QCVN 41:2024/BGTVT"],
+    "sections": [
+      {
+        "id": "cach-hoc",
+        "heading": "Vì sao nên học theo cặp",
+        "text": [
+          "Người mới học thường nhớ từng biển một, rồi vào phòng thi gặp hai biển giống nhau như anh em sinh đôi đứng cạnh nhau trong cùng một câu. Học theo cặp thì chỉ cần nhớ một chi tiết: cái gì khác.",
+          "Nhìn theo thứ tự: hình dạng và màu nền cho biết biển cấm, cảnh báo, ra lệnh hay chỉ dẫn; sau đó mới tới hình vẽ bên trong; cuối cùng là biển phụ bên dưới."
+        ]
+      },
+      {
+        "id": "duong-cam-nguoc-chieu",
+        "heading": "Đường cấm và cấm đi ngược chiều",
+        "text": ["Vòng đỏ trống ruột là đường cấm: cấm mọi phương tiện đi cả hai chiều, trừ xe ưu tiên. Nền đỏ có vạch trắng nằm ngang là cấm đi ngược chiều: bạn không vào được từ phía này, nhưng xe từ phía kia vẫn đi ra. Vậy thấy nền đỏ vạch trắng thì vẫn phải coi chừng xe ngược lại."],
+        "signs": [24, 25]
+      },
+      {
+        "id": "re-trai-quay-dau",
+        "heading": "Cấm rẽ trái và cấm quay đầu",
+        "text": ["Biển vẽ gì thì cấm đúng thứ đó. Cấm rẽ trái không cấm quay đầu, cấm quay đầu không cấm rẽ trái; muốn cấm cả hai thì biển vẽ cả hai mũi tên. Biển có thêm hình ô tô thì cấm ô tô, xe máy hai bánh không bị cấm; riêng biển cấm ô tô quay đầu còn cấm cả xe máy ba bánh."],
+        "signs": [26, 28, 30, 29, 32]
+      },
+      {
+        "id": "dung-do",
+        "heading": "Cấm đỗ, cấm dừng và đỗ, ngày chẵn, ngày lẻ",
+        "text": ["Đếm gạch đỏ: một gạch là cấm đỗ nhưng vẫn được dừng, hai gạch chéo nhau là cấm cả dừng và đỗ. Đếm vạch trắng: một vạch là ngày lẻ, hai vạch là ngày chẵn. Số 1 là số lẻ, số 2 là số chẵn, nên biển này tự nhắc bài cho bạn."],
+        "signs": [44, 43, 45, 46]
+      },
+      {
+        "id": "cam-vuot",
+        "heading": "Cấm vượt và cấm ô tô tải vượt",
+        "text": ["Nhìn chiếc xe màu đỏ ở bên trái. Hai ô tô con: các loại xe cơ giới không được vượt nhau, trừ khi vượt xe máy hai bánh, xe gắn máy. Xe đỏ là ô tô tải: chỉ ô tô tải có khối lượng chuyên chở trên 3,5 tấn bị cấm vượt, ô tô con vẫn được vượt."],
+        "signs": [34, 35]
+      },
+      {
+        "id": "toc-do",
+        "heading": "Tốc độ tối đa, tốc độ tối thiểu và biển hết hiệu lực",
+        "text": ["Viền đỏ nền trắng là trần: không chạy nhanh hơn. Nền xanh số trắng là sàn: không chạy chậm hơn khi đường thuận lợi và an toàn. Khi hết hiệu lực, biển trần đổi sang viền xanh với các vạch đen chéo, biển sàn bị một gạch đỏ chéo."],
+        "signs": [36, 48, 107, 108]
+      },
+      {
+        "id": "het-cam",
+        "heading": "Hết tốc độ tối đa và hết mọi lệnh cấm",
+        "text": ["Cùng viền xanh, cùng vạch đen chéo. Có con số bên dưới các vạch thì chỉ hết hạn chế tốc độ ghi trên biển. Không có hình gì thì hết các lệnh cấm theo đoạn đường đặt trước đó: cự ly, vượt, tốc độ tối đa, còi, dừng và đỗ."],
+        "signs": [48, 49]
+      },
+      {
+        "id": "so-tan-so-met",
+        "heading": "Số tấn, số mét trên biển cấm",
+        "text": ["Chỉ ghi số tấn là khối lượng toàn bộ, gồm cả xe và hàng. Thêm hình trục xe bên dưới là tải trọng trên một trục. Với số mét, nhìn hai mũi tam giác đen: ở trên và dưới là chiều cao, ở hai bên là chiều ngang; cả hai đều tính cả hàng trên xe."],
+        "signs": [19, 20, 21, 22]
+      },
+      {
+        "id": "duong-hep",
+        "heading": "Qua đường hẹp: ai nhường ai",
+        "text": ["Biển tròn viền đỏ: bạn là bên nhường, để xe ngược chiều qua trước. Biển vuông nền xanh: bạn được ưu tiên. Dù vậy, nếu xe ngược chiều đã vào đường hẹp rồi thì bạn vẫn phải chờ; biển báo không làm đường rộng ra."],
+        "signs": [64, 65]
+      },
+      {
+        "id": "uu-tien",
+        "heading": "Đường ưu tiên, không ưu tiên và cùng cấp",
+        "text": ["Nét đậm đi thẳng với nhánh mảnh: bạn đang ở trên đường ưu tiên. Tam giác lộn ngược, không có hình: sắp tới đường ưu tiên, phải nhường. Dấu cộng nét đều: hai đường cùng cấp, không đường nào được ưu tiên. Hình thoi vàng là bắt đầu đường ưu tiên, có vạch đen chéo đè lên là hết."],
+        "signs": [50, 51, 52, 66, 67]
+      },
+      {
+        "id": "hai-chieu",
+        "heading": "Đường hai chiều và giao nhau với đường hai chiều",
+        "text": ["Hai mũi tên dựng đứng: chính con đường bạn đang đi sắp thành đường hai chiều. Hai mũi tên nằm ngang: phía trước có một đường hai chiều cắt ngang. Mũi tên nằm ngang thì đường kia nằm ngang trước mặt bạn."],
+        "signs": [59, 58]
+      },
+      {
+        "id": "duong-doi",
+        "heading": "Đường đôi và kết thúc đường đôi",
+        "text": ["Khối đen là dải phân cách. Khối nằm phía trên, tức là phía xa, thì dải phân cách còn ở trước mặt: sắp vào đường đôi. Khối nằm phía dưới thì dải phân cách sắp ở sau lưng: hết đường đôi."],
+        "signs": [60, 61]
+      },
+      {
+        "id": "duong-sat",
+        "heading": "Đường sắt có rào chắn và không có rào chắn",
+        "text": ["Vẽ hàng rào là có rào chắn, vẽ đầu tàu là không có rào chắn. Nhiều người suy ngược, vì hình đầu tàu trông giống «có tàu, chắc có rào». Nhớ thế này: không có rào thì thứ bạn gặp trực tiếp là con tàu."],
+        "signs": [54, 55]
+      },
+      {
+        "id": "doc-go",
+        "heading": "Dốc lên, dốc xuống, đường lồi lõm, gồ giảm tốc",
+        "text": ["Đọc biển dốc từ trái sang phải như đọc chữ: mặt dốc cao dần là dốc lên, thấp dần là dốc xuống. Với mặt đường nhô lên thì đếm: một gờ là gồ giảm tốc, hai gờ liền nhau là đường lồi lõm."],
+        "signs": [80, 81, 82, 83]
+      },
+      {
+        "id": "bien-phu",
+        "heading": "Biển phụ: mũi tên làm đổi cả nghĩa",
+        "text": ["Cùng là một con số mét dưới biển chính. Có hai mũi tên đi lên kèm con số: đó là chiều dài đoạn đường phải theo lệnh, tính từ biển. Chỉ có con số, không có mũi tên: đó là khoảng cách từ biển tới nơi lệnh bắt đầu. Biển phụ vẽ một loại xe thì lệnh của biển chính chỉ áp dụng cho loại xe đó."],
+        "signs": [41, 42, 16, 17]
+      },
+      {
+        "id": "o-to-o-to-con",
+        "heading": "Đường dành cho ô tô và cho ô tô con",
+        "text": ["Ở cặp biển này, ô tô vẽ nhìn từ phía trước là đường cho mọi loại ô tô, cả xe tải và xe khách; ô tô con vẽ nhìn ngang thì chỉ dành cho ô tô con. Biển cấm xe ô tô cũng vẽ xe nhìn từ trước: cấm mọi loại ô tô và cả xe máy ba bánh có thùng, không cấm xe máy hai bánh, xe gắn máy. Hình xe có thêm chữ TAXI thì chỉ cấm taxi."],
+        "signs": [109, 111, 1]
+      },
+      {
+        "id": "mui-ten-xanh",
+        "heading": "Mũi tên thẳng trên nền xanh: tròn và vuông",
+        "text": ["Biển tròn là lệnh: đặt trước nơi giao nhau thì chỉ được đi thẳng. Biển vuông là chỉ dẫn: đây là đường một chiều, và không được quay đầu đi ngược lại. Cùng mũi tên, cùng màu, chỉ khác cái khung."],
+        "signs": [99, 120]
+      },
+      {
+        "id": "nguoi-di-bo",
+        "heading": "Bốn biển có hình người đi bộ",
+        "text": ["Tam giác vàng là cảnh báo có người đi bộ qua đường: giảm tốc độ, nhường đường. Tròn xanh là đường dành cho người đi bộ: ô tô, xe máy không được đi vào, trừ khi cắt ngang qua. Biển vuông xanh vẽ người đi lên bậc thang là cầu vượt, đi xuống bậc thang là hầm chui."],
+        "signs": [86, 106, 127, 128]
+      },
+      {
+        "id": "chuong-ngai-vat",
+        "heading": "Vạch vàng đen ở chướng ngại vật",
+        "text": ["Vạch chéo dốc xuống phía nào thì đi về phía đó, như nước chảy chỗ trũng. Vạch xếp hình chữ V ngược, dốc xuống cả hai phía, thì đi bên nào cũng được."],
+        "signs": [138, 139, 140]
+      }
+    ]
+  }
+]

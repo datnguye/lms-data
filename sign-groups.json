@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cam-xe",
+    "name": "Biển cấm theo loại xe, cỡ xe",
+    "intro": "Nhóm này trả lời một câu hỏi: xe của bạn có được đi vào không? Hình trên biển là loại xe bị cấm; biển có con số thì giới hạn khối lượng, chiều cao, chiều ngang hay chiều dài. Chỗ dễ sai nhất là biển cấm ô tô: nó cấm cả ô tô tải và ô tô khách, còn xe máy hai bánh vẫn đi được."
+  },
+  {
+    "id": "cam-lai",
+    "name": "Biển cấm hành vi lái và biển hết cấm",
+    "intro": "Phần lớn biển ở đây cho xe vào nhưng cấm một việc: rẽ, quay đầu, vượt, dừng, đỗ, bấm còi hay chạy quá tốc độ. Riêng hai biển đầu cấm đi vào: đường cấm và cấm đi ngược chiều. Đọc kỹ từng nét: cấm rẽ trái không kéo theo cấm quay đầu, một gạch chéo khác hai gạch chéo. Biển viền xanh với các vạch đen chéo thì báo tin vui: hết cấm."
+  },
+  {
+    "id": "giao-nhau",
+    "name": "Biển báo nơi giao nhau, đường hẹp và đường ưu tiên",
+    "intro": "Các biển này nói phía trước đường của bạn gặp đường nào và ai được đi trước. Nhìn độ đậm của nét vẽ: nét đậm là đường ưu tiên, nét mảnh là đường không ưu tiên. Nhóm có đủ hình dạng (tam giác, tròn, vuông, hình thoi) nên hãy học theo cặp, đừng học theo màu."
+  },
+  {
+    "id": "nguy-hiem",
+    "name": "Biển báo nguy hiểm và cảnh báo",
+    "intro": "Hình tam giác viền đỏ, nền vàng. Biển không cấm gì, chỉ nhắc rằng phía trước có thứ đáng để nhấc chân khỏi ga: khúc cua, dốc, cầu hẹp, trẻ em, gia súc. Thấy biển thì quan sát, giảm tốc độ và sẵn sàng dừng."
+  },
+  {
+    "id": "hieu-lenh",
+    "name": "Biển hiệu lệnh",
+    "intro": "Phần lớn là hình tròn hay hình vuông nền xanh, hình vẽ trắng, và nội dung là bắt buộc chứ không phải gợi ý: phải đi hướng này, phải đi đúng làn này, không được chậm hơn tốc độ này. Biển STOP hình bát giác nền đỏ cũng thuộc nhóm, và không có ngoại lệ cho người đang vội."
+  },
+  {
+    "id": "chi-dan",
+    "name": "Biển chỉ dẫn và biển trên đường cao tốc",
+    "intro": "Biển chỉ dẫn giúp người lái biết mình đang ở đâu và sắp gặp gì: đường cụt, đường một chiều, chỗ quay xe, cầu vượt cho người đi bộ, trạm dừng nghỉ, nơi nhập làn. Phần lớn là hình vuông hay chữ nhật nền xanh; riêng biển báo chướng ngại vật và biển chỉ hướng rẽ ở đường cong có màu vàng đen."
+  }
+]
