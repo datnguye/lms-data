@@ -620,8 +620,8 @@
         "id": "tt108-2026",
         "name": "Thông tư 108/2026/TT-BCA",
         "effective": "2027-03-01",
-        "scoring": null,
-        "source": "Thông tư 108/2026/TT-BCA Phụ lục V mục B.I; áp dụng từ 01/03/2027 theo Điều 41 khoản 2; lên bó vỉa là đình chỉ theo mục B.I 1.4; bài 1 03 phút, bài 2 04 phút (2.4.3), cả lượt 7 phút, cách hiểu của trang; có thiết bị chấm điểm tự động hay không: chưa kiểm được (mục B.I 1.1 nói kiểm tra thiết bị chấm điểm tự động, 1.3 nói sát hạch viên theo dõi để chấm điểm; thân thông tư chưa đọc được)",
+        "scoring": "examiner",
+        "source": "Thông tư 108/2026/TT-BCA Phụ lục V mục B.I; áp dụng từ 01/03/2027 theo Điều 41 khoản 2; lên bó vỉa là đình chỉ theo mục B.I 1.4; bài 1 03 phút, bài 2 04 phút (2.4.3), cả lượt 7 phút, cách hiểu của trang; chấm điểm trực tiếp, sát hạch viên không ngồi trên xe (Điều 4 khoản 2 điểm đ)",
         "minutes": 7,
         "general": [
           {

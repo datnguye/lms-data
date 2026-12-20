@@ -579,8 +579,8 @@
         "id": "tt108-2026",
         "name": "Thông tư 108/2026/TT-BCA",
         "effective": "2027-03-01",
-        "scoring": "device",
-        "source": "Thông tư 108/2026/TT-BCA Phụ lục II mục B; áp dụng từ 01/03/2027 theo Điều 41 khoản 2; sát hạch viên điều hành thiết bị chấm điểm tự động (mục B.I 1, 2)",
+        "scoring": "examiner",
+        "source": "Thông tư 108/2026/TT-BCA Phụ lục II mục B; áp dụng từ 01/03/2027 theo Điều 41 khoản 2; chấm điểm trực tiếp, sát hạch viên không ngồi trên xe (Điều 4 khoản 2 điểm b); Phụ lục II mục B.I 2 ghi sát hạch viên điều hành thiết bị chấm điểm tự động, trang theo Điều 4, cách hiểu của trang",
         "minutes": 3,
         "general": [
           {
