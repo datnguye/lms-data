@@ -58,9 +58,9 @@
         {"label": "Chờ bao lâu", "text": "Luật không bắt chờ 20 ngày sau khi học xong. Chờ bao lâu là tùy lịch kiểm tra cuối khóa của trường và lịch thi của Phòng CSGT, công bố trước ngày 20 của tháng trước."},
         {"label": "Dữ liệu DAT", "text": "Sau khi trường gửi danh sách học xong, Sở Xây dựng có tới 7 ngày để kiểm dữ liệu DAT, nên ngày thi sớm nhất có thể lùi vài ngày."}
       ] },
-      { "title": "Thi lý thuyết", "summary": "Phần 1/3, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 12", "items": [
-        {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2026-12-31"},
-        {"label": "Nhận diện", "text": "Nhận diện bằng thiết bị định danh điện tử. Hỏi trung tâm trước xem cần mang gì.", "from": "2027-01-01"},
+      { "title": "Thi lý thuyết", "summary": "Phần 1/3, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 12, 41", "items": [
+        {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2027-02-28"},
+        {"label": "Nhận diện", "text": "Nhận diện bằng thiết bị định danh điện tử trước khi thi lý thuyết và khi nhận xe. Thông tư 108/2026 không ghi cần ứng dụng hay giấy tờ nào, nên hỏi trung tâm trước.", "from": "2027-01-01"},
         {"label": "Điện thoại", "text": "Mang điện thoại hay tài liệu vào phòng thi hoặc lên xe thi là bị đình chỉ, hủy kết quả."},
         {"label": "Nếu trượt", "text": "Dừng ở đây, chưa được thi sa hình. Đăng ký thi lại ở kỳ khác, không giới hạn số lần."},
         {"label": "Nếu đạt", "text": "Kết quả được giữ 1 năm."}
@@ -608,7 +608,7 @@
       ["Đường trường", "Lái trên đường giao thông, có giám khảo."]
     ],
     "bring": [
-      "Căn cước, CCCD hoặc hộ chiếu (bản gốc); từ 01/01/2027 nhận diện bằng thiết bị định danh điện tử, hỏi trung tâm cần mang gì",
+      "Căn cước, CCCD hoặc hộ chiếu (bản gốc); từ 01/01/2027 có thêm bước nhận diện bằng thiết bị định danh điện tử, hỏi trung tâm cần mang gì",
       "Giấy phép lái xe cũ, nếu bạn thi để cấp lại giấy phép quá hạn",
       "Giày đế mềm, ôm chân (không dép lê, không cao gót)",
       "Nước uống, ăn sáng nhẹ",

@@ -50,10 +50,10 @@
         {"label": "Phạt nguội", "text": "Còn vi phạm giao thông chưa xử lý xong thì chưa được thi. Kiểm tra trước khi đăng ký."},
         {"label": "Lịch thi", "text": "Bạn được báo giờ và nơi thi trước ít nhất 2 ngày làm việc. Đã báo lịch mà không đến thì mất phí."}
       ] },
-      { "title": "Thi lý thuyết", "summary": "Phần 1/2, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 4, 12", "items": [
+      { "title": "Thi lý thuyết", "summary": "Phần 1/2, trên máy tính", "exam": "theory", "source": "Thông tư 12/2025/TT-BCA và Thông tư 108/2026/TT-BCA, Điều 4, 12, 41", "items": [
         {"label": "Được miễn", "text": "Đã có bằng ô tô còn hiệu lực thì không phải thi phần này."},
-        {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2026-12-31"},
-        {"label": "Nhận diện", "text": "Nhận diện bằng thiết bị định danh điện tử. Hỏi trung tâm trước xem cần mang gì.", "from": "2027-01-01"},
+        {"label": "Mang theo", "text": "Căn cước, căn cước công dân hoặc hộ chiếu để đối chiếu.", "until": "2027-02-28"},
+        {"label": "Nhận diện", "text": "Nhận diện bằng thiết bị định danh điện tử trước khi thi lý thuyết và khi nhận xe. Thông tư 108/2026 không ghi cần ứng dụng hay giấy tờ nào, nên hỏi trung tâm trước.", "from": "2027-01-01"},
         {"label": "Điện thoại", "text": "Mang điện thoại hay tài liệu vào phòng thi hoặc lên xe thi là bị đình chỉ, hủy kết quả."},
         {"label": "Nếu trượt", "text": "Dừng ở đây, chưa được thi thực hành. Đăng ký thi lại ở kỳ khác."},
         {"label": "Nếu đạt", "text": "Kết quả được giữ 1 năm."}
