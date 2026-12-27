@@ -13,7 +13,7 @@ Dữ liệu module cho một nền tảng luyện thi lý thuyết: mỗi thư m
 
 ## Lược đồ
 
-- `module.json`: `order`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name, groups }]`, `journey` (lộ trình lấy bằng), `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, provisional, draw }`), `day`, `simulator`.
+- `module.json`: `order`, `name`, `short`, `summary`, `source`, `chapters` `[{ id, short, name, groups }]`, `journey` (lộ trình lấy bằng), `rules` (các bộ luật thi, mỗi bộ `{ id, name, effective, source, questions, minutes, passMark, criticalFails, provisional, draw }`), `day`, `simulator`, `visual` (không bắt buộc: chữ của các bài Học bằng hình; hình nằm bên lms-driver, nối nhau bằng `id`).
 - `classes.json`: 15 hạng bằng của luật, `{ source, groups: [{ id, name }], classes: [{ id, name, group, covers, age, old, keywords }] }`; hạng có thư mục cùng `id` là học được.
 - `signs.json` và `signs/`: **Bộ câu biển báo** cho trò chơi của mọi module, `[{ id, group, code, name, look, image, from, tricky, statements, why, source }]`: biển cắt từ hình của bộ 600 (`from`), còn `statements` `[{ text, right }]` và `why` do trang tự soạn, không phải câu thi. Sửa hay thêm câu phải đối chiếu quy chuẩn báo hiệu đường bộ đang có hiệu lực (lúc soạn: QCVN 41:2024/BGTVT); `id` không đổi, không dùng lại.
 - `sign-groups.json`: sáu nhóm của `signs.json`, `[{ id, name, intro }]`, theo thứ tự hiện trên trang biển báo.
