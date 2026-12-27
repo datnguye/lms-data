@@ -624,7 +624,6 @@
   ],
   "simulator": {
     "name": "Sa hình hạng C1",
-    "beta": true,
     "courses": [
       {
         "id": "mau",

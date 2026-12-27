@@ -490,7 +490,6 @@
   ],
   "simulator": {
     "name": "Sa hình hạng BE",
-    "beta": true,
     "courses": [
       {
         "id": "mau",

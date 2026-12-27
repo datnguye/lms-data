@@ -490,7 +490,6 @@
   ],
   "simulator": {
     "name": "Sa hình hạng D2E",
-    "beta": true,
     "courses": [
       {
         "id": "mau",
