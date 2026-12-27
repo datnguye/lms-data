@@ -76,6 +76,322 @@
       ] }
     ]
   },
+  "visual": [
+    {
+      "id": "moto",
+      "title": "Ga, phanh, gương và xe tay ga",
+      "goal": "Phanh trước, phanh sau hay cả hai?",
+      "start": {"v":40,"opt":"both"},
+      "slider": {"label":"Tốc độ","min":10,"max":70,"step":5,"unit":"kmh"},
+      "options": {"label":"Bóp phanh","items":[{"id":"rear","label":"Chỉ phanh sau"},{"id":"front","label":"Chỉ phanh trước"},{"id":"both","label":"Cả hai"}]},
+      "guess": {"ask":"Xe tay ga, thói quen phanh nào dễ gây tai nạn?","options":["Chỉ dùng phanh trước","Dùng cả hai phanh"],"answer":1,"why":"Dồn hết vào bánh trước thì bánh dễ bó cứng, xe dễ đổ.","at":{"v":40,"opt":"front"}},
+      "steps": [
+        {"title":"Phanh hiệu quả nhất","text":"Giảm hết ga, dùng đồng thời cả phanh trước và phanh sau.","at":{"v":40,"opt":"both"}},
+        {"title":"Chỉ phanh trước","text":"Dễ bó bánh dẫn hướng, xe đổ. Đường xấu, nhỏ, hẹp thì càng không nên dùng phanh trước.","at":{"v":40,"opt":"front"}},
+        {"title":"Tay ga","text":"Tăng ga từ từ, giảm ga thật nhanh. Tay ga cho xe chạy tới và điều chỉnh tốc độ, không cho xe chạy lùi.","at":{"v":60,"opt":"both"}},
+        {"title":"Xe tay ga xuống dốc dài","text":"Không có số để ghìm xe: giữ tay ga ở mức phù hợp, dùng cả phanh trước và phanh sau. Không tắt máy.","at":{"v":30,"opt":"both"}},
+        {"title":"Gương chiếu hậu","text":"Để nhìn phía sau, cả bên trái và bên phải, trước khi chuyển hướng.","at":{"v":20,"opt":"both"}},
+        {"title":"Quay đầu, đường xấu","text":"Quay đầu ở nơi cho phép, báo rẽ, giảm tốc, nhìn quanh và nhường đường. Đường xấu: đi chậm, nhìn trước 5 đến 10 m, giữ người thẳng với xe.","at":{"v":15,"opt":"both"}},
+        {"title":"Cần dùng điện thoại","text":"Giảm tốc, dừng xe ở nơi cho phép rồi mới gọi hay nhắn. Đang chạy thì không.","at":{"v":10,"opt":"both"}},
+        {"title":"Đi cho đỡ tốn xăng","text":"Bảo dưỡng định kỳ, tính trước lộ trình, lốp đủ hơi, tốc độ hợp với đường. Xăng sinh học và khí sinh học ít ô nhiễm hơn xăng, dầu diesel.","at":{"v":40,"opt":"both"}}
+      ],
+      "remember": "Bình thường phanh cả trước và sau, xuống dốc cũng vậy; đường xấu, nhỏ, hẹp thì tránh phanh trước. Tăng ga từ từ, giảm ga thật nhanh. Gương để nhìn phía sau hai bên trước khi chuyển hướng.",
+      "simple": "Quãng dừng là ước tính trên đường khô, 1 giây phản ứng, với mức bám chọn để so sánh ba cách phanh.",
+      "source": "Câu 111, 114, 115, 118, 119, 120, 121, 122, 123, 124, 125; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 15 khoản 2.",
+      "questions": [118,120,124,122,123,121,125,111,114,115,119]
+    },
+    {
+      "id": "curve",
+      "title": "Đường vòng, đường trơn",
+      "goal": "Cùng khúc cua, sao trời mưa lại văng?",
+      "start": {"v":35,"opt":"dry"},
+      "slider": {"label":"Tốc độ vào cua","min":10,"max":90,"step":5,"unit":"kmh"},
+      "options": {"label":"Mặt đường","items":[{"id":"dry","label":"Khô"},{"id":"wet","label":"Ướt"},{"id":"mud","label":"Lầy, trơn"}]},
+      "guess": {"ask":"Khúc cua này đường khô chạy 50 km/h vẫn ổn. Đường lầy trơn thì sao?","options":["Vẫn ổn","Văng ra ngoài cua"],"answer":2,"why":"Lốp bám đường trơn kém hẳn, không đủ sức giữ xe theo khúc cua.","at":{"v":50,"opt":"mud"}},
+      "steps": [
+        {"title":"Giảm tốc trước khi vào cua","text":"Quan sát, báo còi, đèn, giảm tốc, về số thấp. Tốc độ phải hợp với độ cong của đường.","at":{"v":35,"opt":"dry"}},
+        {"title":"Vào cua quá nhanh","text":"Kể cả đường khô, quá sức bám của lốp là xe trượt ra ngoài.","at":{"v":80,"opt":"dry"}},
+        {"title":"Trời mưa","text":"Giảm tốc từ trước khi vào cua. Trong cua không phanh gấp, không tăng ga hay bẻ lái đột ngột.","at":{"v":40,"opt":"wet"}},
+        {"title":"Đường lầy, trơn","text":"Đi chậm, số thấp, ga đều.","at":{"v":25,"opt":"mud"}}
+      ],
+      "remember": "Vào cua: quan sát, báo hiệu, giảm tốc, về số thấp. Không phanh gấp, không bẻ lái ngoặt.",
+      "simple": "Tính cho một khúc cua bán kính 45 m với độ bám ước lượng (khô 0,7; ướt 0,4; lầy 0,2). Số km/h chỉ để so sánh, đừng lấy làm tốc độ an toàn.",
+      "source": "Câu 112; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3.",
+      "questions": [112],
+      "ride": "moto"
+    },
+    {
+      "id": "sight",
+      "title": "Ban đêm, sương mù, mưa to",
+      "goal": "Nhìn thấy tới đâu thì chạy được nhanh tới đó?",
+      "start": {"v":40,"opt":"near"},
+      "slider": {"label":"Tốc độ","min":10,"max":100,"step":5,"unit":"kmh"},
+      "options": {"label":"Trời và đèn","items":[{"id":"far","label":"Đêm, đèn xa"},{"id":"near","label":"Đêm, đèn gần"},{"id":"fog","label":"Sương mù, mưa to"}]},
+      "guess": {"ask":"Ban đêm, thấy xe chạy ngược chiều tới gần thì đổi đèn thế nào?","options":["Từ xa sang gần","Từ gần sang xa"],"answer":1,"why":"Đèn xa làm người lái xe kia chói mắt, không thấy đường. Cả hai cùng nguy hiểm.","at":{"v":40,"opt":"near"}},
+      "steps": [
+        {"title":"Gặp xe ngược chiều","text":"Chuyển sang đèn gần. Đừng nhìn thẳng vào đèn xe kia, nhìn chếch sang lề phải.","at":{"v":40,"opt":"near"}},
+        {"title":"Bị đèn pha làm chói","text":"Giảm tốc, giữ vững tay lái, nhìn chếch sang lề phải. Đừng bật đèn xa đáp trả.","at":{"v":30,"opt":"near"}},
+        {"title":"Đèn gần thấy ngắn hơn","text":"Vẫn chạy nhanh thì lúc thấy vật cản đã không kịp dừng.","at":{"v":80,"opt":"near"}},
+        {"title":"Sương mù, mưa to","text":"Giảm tốc, giữ xa xe trước, bật đèn gần và đèn sương mù. Khó thấy quá thì tìm chỗ an toàn dừng lại.","at":{"v":25,"opt":"fog"}}
+      ],
+      "remember": "Gặp xe ngược chiều: đèn gần, nhìn chếch sang phải. Sương mù, mưa to: chậm lại, đèn gần và đèn sương mù.",
+      "simple": "Tầm nhìn (100, 50 và 30 m) và quãng dừng là ước tính, với 2 giây phản ứng. Kịp dừng ở đây chỉ là khi mọi thứ đều tốt, không phải tốc độ nên chạy.",
+      "source": "Câu 116, 117; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm m, Điều 20.",
+      "questions": [117,116],
+      "ride": "moto"
+    },
+    {
+      "id": "rail",
+      "title": "Qua đường sắt",
+      "goal": "Không thấy tàu thì có cần dừng không?",
+      "start": {"v":0,"opt":"clear"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"clear","label":"Không rào, không có tàu"},{"id":"train","label":"Không rào, có tàu tới"},{"id":"gate","label":"Có chuông hoặc rào hạ"}]},
+      "guess": {"ask":"Thấy tàu nhưng còn xa, tăng ga vượt qua luôn được không?","options":["Được, còn kịp","Không, dừng chờ tàu qua"],"answer":2,"why":"Tàu chạy nhanh hơn mắt mình đoán, mà không phanh kịp được. Dừng trước vạch, tàu qua hẳn mới đi.","at":{"v":50,"opt":"train"}},
+      "steps": [
+        {"title":"Không có rào chắn","text":"Giảm tốc, dừng trước vạch, nhìn cả hai phía.","at":{"v":45,"opt":"clear"}},
+        {"title":"Không có tàu: qua một mạch","text":"Số thấp, tăng ga nhẹ, không đổi số khi đang trên đường ray để khỏi chết máy.","at":{"v":80,"opt":"clear"}},
+        {"title":"Có tàu tới","text":"Dừng trước vạch dừng, chỉ khi tàu qua rồi mới đi.","at":{"v":50,"opt":"train"}},
+        {"title":"Chuông kêu, rào hạ","text":"Dừng ở khoảng cách an toàn. Đường dốc hoặc chờ lâu thì giữ phanh cho xe đứng yên; đáp án trong đề ghi là kéo phanh tay.","at":{"v":60,"opt":"gate"}}
+      ],
+      "remember": "Dừng trước vạch, nhìn hai phía, không có tàu mới qua. Số thấp, không đổi số trên đường ray.",
+      "simple": "Hình vẽ một đường ray. Nơi có hai đường ray, tàu thứ hai có thể tới ngay sau tàu thứ nhất.",
+      "source": "Câu 113; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 24.",
+      "questions": [113],
+      "ride": "moto"
+    },
+    {
+      "id": "prior",
+      "title": "Xe ưu tiên",
+      "goal": "Hai xe ưu tiên gặp nhau, xe nào đi trước?",
+      "start": {"v":0,"opt":"fire"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"fire","label":"Chữa cháy và cứu thương"},{"id":"army","label":"Quân sự và công an"},{"id":"main","label":"Cứu thương có biển nhường đường"}]},
+      "guess": {"ask":"Xe chữa cháy và xe cứu thương cùng đi làm nhiệm vụ, xe nào đi trước?","options":["Xe chữa cháy","Xe cứu thương"],"answer":1,"why":"Thứ tự: chữa cháy; rồi quân sự, công an; rồi cứu thương.","at":{"v":25,"opt":"fire"}},
+      "steps": [
+        {"title":"Chữa cháy đứng đầu","text":"Rồi tới xe quân sự, công an đi làm nhiệm vụ khẩn cấp, rồi xe cứu thương đi cấp cứu. Xe thường đi sau.","at":{"v":30,"opt":"fire"}},
+        {"title":"Cùng nhóm thì nhường bên phải","text":"Xe quân sự và xe công an cùng một nhóm: xe nào đến từ bên phải đi trước.","at":{"v":30,"opt":"army"}},
+        {"title":"Đi trước cả xe trên đường ưu tiên","text":"Xe ưu tiên đang làm nhiệm vụ đi trước từ mọi hướng, kể cả khi bạn ở đường ưu tiên. Họ vẫn phải theo người điều khiển giao thông và biển báo tạm thời.","at":{"v":45,"opt":"main"}}
+      ],
+      "remember": "Chữa cháy, rồi quân sự và công an, rồi cứu thương. Hết xe ưu tiên mới xét biển và hướng đi như bài Đường ưu tiên.",
+      "simple": "Hình không vẽ còi và đèn ưu tiên. Xe chỉ được ưu tiên khi đang đi làm nhiệm vụ.",
+      "source": "Câu 220, 237; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 27 khoản 2.",
+      "questions": [220,237]
+    },
+    {
+      "id": "main",
+      "title": "Đường ưu tiên",
+      "goal": "Đường ưu tiên bẻ góc thì ai đi trước?",
+      "start": {"v":0,"opt":"yield"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"yield","label":"Đường ưu tiên thẳng"},{"id":"bend","label":"Đường ưu tiên bẻ góc"},{"id":"same","label":"Cùng đường không ưu tiên"},{"id":"stop","label":"Biển STOP"}]},
+      "guess": {"ask":"Hai xe cùng trên đường ưu tiên: một xe đi thẳng, một xe ngược chiều rẽ trái. Ai trước?","options":["Xe đi thẳng","Xe rẽ trái"],"answer":1,"why":"Cùng ưu tiên như nhau thì xét hướng đi: rẽ trái phải nhường xe ngược chiều đi thẳng.","at":{"v":30,"opt":"yield"}},
+      "steps": [
+        {"title":"Tìm biển trước","text":"Tam giác ngược là bạn phải nhường. Tam giác có nét dọc đậm, hoặc biển hình thoi vàng, là bạn đang ở đường ưu tiên.","at":{"v":0,"opt":"yield"}},
+        {"title":"Xe trên đường ưu tiên đi hết đã","text":"Trong các xe đó, xe đi thẳng trước, xe rẽ trái sau. Xe có biển nhường đường đi sau.","at":{"v":100,"opt":"yield"}},
+        {"title":"Biển phụ vẽ đường ưu tiên bẻ góc","text":"Nét đậm trên biển phụ là đường ưu tiên. Ai đi theo nét đậm thì đi trước.","at":{"v":25,"opt":"bend"}},
+        {"title":"Cùng ở đường không ưu tiên","text":"Hai xe ngang nhau, nhường xe đến từ bên phải.","at":{"v":40,"opt":"same"}},
+        {"title":"STOP, hay không có xe nào","text":"Biển STOP: phải dừng rồi mới nhường. Biển nhường đường mà đường trống: chỉ cần giảm tốc và đi.","at":{"v":40,"opt":"stop"}}
+      ],
+      "remember": "Đường ưu tiên đi trước. Cùng ở đường ưu tiên: xe rẽ trái nhường xe đi thẳng ngược chiều. Cùng không ưu tiên: nhường bên phải. Gặp STOP: dừng và nhường, kể cả xe ngược chiều đang rẽ trái.",
+      "simple": "Vệt xanh trên mặt đường là để dễ thấy, đường thật không kẻ như vậy; ngoài đường bạn phải đọc biển.",
+      "source": "Câu 217, 219, 231, 246; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1, khoản 2.",
+      "questions": [231,219,217,246],
+      "ride": "moto"
+    },
+    {
+      "id": "equal",
+      "title": "Đường ngang nhau: nhường bên phải",
+      "goal": "Không biển, không đèn thì ai đi trước?",
+      "start": {"v":0,"opt":"three"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"three","label":"Ngã tư, ba xe"},{"id":"tee","label":"Ngã ba, có xe rẽ trái"},{"id":"pair","label":"Hai xe đi cùng lúc"}]},
+      "guess": {"ask":"Ngã tư không có biển, xe nào đi đầu tiên?","options":["Xe to nhất","Xe có bên phải trống","Xe tới từ bên trái"],"answer":2,"why":"Ai cũng phải nhường bên phải. Trong hình, xe máy có bên phải trống nên đi trước.","at":{"v":25,"opt":"three"}},
+      "steps": [
+        {"title":"Tìm xe có bên phải trống","text":"Tưởng tượng ngồi trong từng xe rồi nhìn sang tay phải.","at":{"v":25,"opt":"three"}},
+        {"title":"Xe đó đi rồi, xét lại từ đầu","text":"Xe kế tiếp giờ đã trống bên phải. Cứ vậy tới hết.","at":{"v":60,"opt":"three"}},
+        {"title":"Rẽ trái nhường xe ngược chiều","text":"Hai xe ngược chiều không ai ở bên phải ai: xe rẽ trái nhường xe đi thẳng. Cả hai cùng rẽ trái thì lại xét bên phải (câu 218).","at":{"v":60,"opt":"tee"}},
+        {"title":"Không cắt nhau thì đi cùng lúc","text":"Trong hình, xe máy đi thẳng, xe đạp rẽ phải, hai đường không cắt nhau. Câu 230: xe đạp đi thẳng, xe máy rẽ trái, cũng không cắt nhau.","at":{"v":25,"opt":"pair"}}
+      ],
+      "remember": "Không biển, không đèn: nhường xe bên phải. Bên phải trống thì đi trước, kể cả khi rẽ trái. Chỉ khi xe ngược chiều đi thẳng hoặc rẽ phải thì xe rẽ trái mới phải nhường.",
+      "simple": "Hình coi như các xe tới cùng lúc và đều đi đúng luật.",
+      "source": "Câu 218, 230, 247, 248; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2, Điều 15 khoản 3.",
+      "questions": [218,247,248,230]
+    },
+    {
+      "id": "ring",
+      "title": "Vòng xuyến",
+      "goal": "Vào vòng xuyến nhường bên trái hay bên phải?",
+      "start": {"v":0,"opt":"sign"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"sign","label":"Có biển vòng xuyến"},{"id":"none","label":"Không có biển"}]},
+      "guess": {"ask":"Trước vòng xuyến có biển tròn xanh ba mũi tên. Nhường xe từ bên nào?","options":["Bên trái","Bên phải"],"answer":1,"why":"Xe đang chạy trong vòng xuyến tới từ bên trái bạn. Có biển thì nhường họ.","at":{"v":25,"opt":"sign"}},
+      "steps": [
+        {"title":"Có biển vòng xuyến","text":"Nhường xe đang đi trong vòng, đến từ bên trái.","at":{"v":30,"opt":"sign"}},
+        {"title":"Không có biển","text":"Coi như chỗ giao nhau thường: nhường xe đến từ bên phải.","at":{"v":25,"opt":"none"}}
+      ],
+      "remember": "Có biển vòng xuyến: nhường bên trái. Không có biển: nhường bên phải.",
+      "simple": "Vòng xuyến vẽ một làn, bốn lối. Mũi tên là đường các xe sẽ đi.",
+      "source": "Câu 224; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2, khoản 3.",
+      "questions": [224]
+    },
+    {
+      "id": "give",
+      "title": "Rẽ thì phải nhường",
+      "goal": "Đèn xanh rồi, rẽ luôn được chưa?",
+      "start": {"v":0,"opt":"left"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"left","label":"Rẽ trái, có xe ngược chiều"},{"id":"right","label":"Rẽ phải, có xe đạp"},{"id":"walk","label":"Có người đi bộ"},{"id":"long","label":"Xe container rẽ phải"}]},
+      "guess": {"ask":"Xe container phía trước đang rẽ phải, bên phải nó còn khoảng trống. Lách lên được không?","options":["Được, còn đủ chỗ","Không, chờ nó rẽ xong"],"answer":2,"why":"Thân xe dài quét vào phía trong khi rẽ, khoảng trống đó sẽ mất. Người lái cũng khó thấy bạn.","at":{"v":25,"opt":"long"}},
+      "steps": [
+        {"title":"Rẽ trái","text":"Đèn xanh vẫn phải nhường xe ngược chiều, kể cả xe đó rẽ phải (câu 229). Đi hết phần đường bên phải tới giữa giao lộ rồi mới rẽ, không cắt góc.","at":{"v":30,"opt":"left"}},
+        {"title":"Rẽ phải","text":"Xe đạp đi thẳng ở bên phải bạn: để họ qua rồi rẽ sau. Xe phía trước đang rẽ cùng hướng thì đi sau xe đó. Xe đang chạy trên đường sắp rẽ vào cũng vậy.","at":{"v":30,"opt":"right"}},
+        {"title":"Người đi bộ","text":"Đang qua đường ở chỗ bạn rẽ vào thì dừng chờ.","at":{"v":30,"opt":"walk"}},
+        {"title":"Xe dài","text":"Giữ khoảng cách phía sau, đợi nó rẽ xong.","at":{"v":40,"opt":"long"}}
+      ],
+      "remember": "Muốn rẽ: nhường xe ngược chiều, xe đạp, người đi bộ, xe trên đường sắp vào.",
+      "simple": "Mỗi tình huống chỉ vẽ hai bên liên quan. Mặt cắt đường và chỗ rẽ thật rộng hẹp khác nhau.",
+      "source": "Câu 229, 250; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1, Điều 15 khoản 3.",
+      "questions": [229,250],
+      "ride": "moto"
+    },
+    {
+      "id": "light",
+      "title": "Đèn tín hiệu theo hướng",
+      "goal": "Ba mũi tên khác màu, xe nào được đi?",
+      "start": {"v":0,"opt":"left"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Đèn đỏ ở","items":[{"id":"left","label":"Rẽ trái"},{"id":"ahead","label":"Đi thẳng"},{"id":"only","label":"Thẳng và phải"},{"id":"right","label":"Trái và thẳng"}]},
+      "guess": {"ask":"Mũi tên rẽ trái đỏ, xe khách đứng ở làn rẽ trái. Nó đi thẳng được không?","options":["Được, mũi tên đi thẳng đang xanh","Không, phải chờ"],"answer":2,"why":"Đứng ở làn nào thì theo đèn của làn đó. Làn rẽ trái đang đỏ thì chờ.","at":{"v":30,"opt":"left"}},
+      "steps": [
+        {"title":"Mỗi xe một mũi tên","text":"Xem xe đứng làn nào, định đi hướng nào, rồi nhìn đúng mũi tên đó.","at":{"v":0,"opt":"left"}},
+        {"title":"Đỏ đi thẳng","text":"Xe rẽ trái, rẽ phải vẫn đi. Xe đi thẳng dừng.","at":{"v":50,"opt":"ahead"}},
+        {"title":"Chỉ xanh rẽ trái","text":"Xe đi thẳng và xe rẽ phải đều phải dừng.","at":{"v":50,"opt":"only"}},
+        {"title":"Đèn tròn đỏ kèm mũi tên xanh","text":"Cũng như hình này: chỉ được đi đúng hướng mũi tên xanh. Các hướng khác vẫn đỏ, quay đầu cũng không.","at":{"v":50,"opt":"right"}},
+        {"title":"Nhìn cả xe ở phía đối diện","text":"Phía kia có đèn riêng của họ. Trước khi rẽ, phải chuyển sang làn sát hướng rẽ; làn giữa không có mũi tên rẽ trái mà rẽ trái là sai. Nhìn mũi tên vẽ trên làn mình, đừng đổi làn chỉ để chạy theo đèn xanh.","at":{"v":0,"opt":"ahead"}}
+      ],
+      "remember": "Xét từng xe: làn nào, hướng nào, mũi tên đó màu gì.",
+      "simple": "Hình vẽ một phía có ba làn. Đề thi thường vẽ cả hai phía, xét từng phía một.",
+      "source": "Câu 216, 221, 222, 223, 235, 240, 243, 244, 245; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 4, Điều 15 khoản 2.",
+      "questions": [221,222,216,223,240,243,244,245,235]
+    },
+    {
+      "id": "police",
+      "title": "Người điều khiển giao thông",
+      "goal": "Tay giơ lên, tay dang ngang nghĩa là gì?",
+      "start": {"v":0,"opt":"up"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Hiệu lệnh","items":[{"id":"up","label":"Tay giơ thẳng đứng"},{"id":"side","label":"Hai tay dang ngang"}]},
+      "guess": {"ask":"Người điều khiển dang ngang hai tay, bạn ở phía sau lưng họ. Đi được không?","options":["Được","Không, phải dừng"],"answer":2,"why":"Dang tay: phía trước mặt và sau lưng dừng, bên trái và bên phải đi.","at":{"v":50,"opt":"side"}},
+      "steps": [
+        {"title":"Tay giơ thẳng đứng","text":"Mọi hướng đều dừng. Xe đã ở trong ngã tư thì đi tiếp cho hết.","at":{"v":40,"opt":"up"}},
+        {"title":"Dang ngang tay","text":"Trước mặt và sau lưng dừng. Bên phải và bên trái đi.","at":{"v":50,"opt":"side"}}
+      ],
+      "remember": "Giơ thẳng: tất cả dừng. Dang ngang: trước, sau dừng; hai bên tay đi.",
+      "simple": "Hình nhìn từ trên xuống. Các hiệu lệnh khác không có trong hai câu này nên không vẽ.",
+      "source": "Câu 233, 234; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 11 khoản 3.",
+      "questions": [233,234]
+    },
+    {
+      "id": "lane",
+      "title": "Đi đúng làn",
+      "goal": "Trong hình, xe nào đứng nhầm làn?",
+      "start": {"v":0,"opt":"board"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"board","label":"Biển chia làn theo xe","still":true},{"id":"bus","label":"Làn xe buýt","still":true},{"id":"solid","label":"Vạch vàng liền","still":true},{"id":"change","label":"Chuyển làn"}]},
+      "guess": {"ask":"Bạn muốn chuyển sang làn có xe đang chạy. Ai nhường ai?","options":["Xe chuyển làn nhường","Xe đang ở làn đó nhường"],"answer":1,"why":"Người đổi làn phải đợi đủ khoảng cách an toàn. Xe đang đi thẳng trong làn không phải tránh.","at":{"v":30,"opt":"change"}},
+      "steps": [
+        {"title":"Đọc biển trên giá","text":"Đọc biển trên từng làn. Có làn cho cả ô tô và xe máy (câu 239). Xe nào không có hình trên biển của làn đó thì không được vào.","at":{"opt":"board"}},
+        {"title":"Làn xe buýt","text":"Chỉ xe buýt được đi. Xe tải vào là vi phạm.","at":{"opt":"bus"}},
+        {"title":"Vạch vàng liền","text":"Không đè, không cắt qua, không quay đầu qua vạch. Đường vòng có vạch này: giảm tốc, đi sát bên phải.","at":{"opt":"solid"}},
+        {"title":"Chuyển làn","text":"Nhường xe đang chạy ở làn mình muốn sang, đợi đủ khoảng cách an toàn.","at":{"v":40,"opt":"change"}}
+      ],
+      "remember": "Mỗi xe đúng làn của mình. Vạch vàng liền không được đè. Người chuyển làn phải nhường.",
+      "simple": "Biển trên giá vẽ bằng chữ cho dễ đọc; biển thật vẽ hình xe.",
+      "source": "Câu 232, 238, 239; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 13, Điều 25 khoản 1.",
+      "questions": [238,239,232]
+    },
+    {
+      "id": "ban",
+      "title": "Biển cấm hướng nào",
+      "goal": "Biển cấm rẽ trái có cấm quay đầu không?",
+      "start": {"opt":"left"},
+      "slider": null,
+      "options": {"label":"Biển","items":[{"id":"left","label":"Cấm rẽ trái"},{"id":"car","label":"Cấm ô tô"},{"id":"truck","label":"Chỉ rẽ phải, biển phụ xe tải"},{"id":"ahead","label":"Chỉ đi thẳng"},{"id":"entry","label":"Cấm đi ngược chiều"}]},
+      "guess": {"ask":"Gặp biển cấm rẽ trái, xe con có được quay đầu không?","options":["Được","Không"],"answer":1,"why":"Biển cấm rẽ trái chỉ cấm rẽ trái. Muốn cấm quay đầu phải có biển riêng.","at":{"opt":"left"}},
+      "steps": [
+        {"title":"Biển cấm xe nào, đứng ở đâu","text":"Biển cấm ô tô không cấm xe máy hai bánh: trong hình, xe đó vẫn vào được đường bên phải. Biển cấm mô tô không cấm xe gắn máy (câu 226). Biển ở đầu một nhánh chỉ cấm vào từ chỗ đó.","at":{"opt":"car"}},
+        {"title":"Biển phụ vẽ xe nào","text":"Biển phụ vẽ xe tải thì chỉ xe tải phải theo.","at":{"opt":"truck"}},
+        {"title":"Cấm rẽ trái","text":"Còn được đi thẳng, rẽ phải và quay đầu.","at":{"opt":"left"}},
+        {"title":"Biển chỉ đi thẳng","text":"Biển tròn xanh là lệnh. Mũi tên chỉ thẳng: rẽ hay quay đầu ở giao lộ đó đều sai.","at":{"opt":"ahead"}},
+        {"title":"Quay đầu","text":"Được phép quay đầu thì chỗ quay cũng không được nằm trên vạch đi bộ qua đường, dù đèn xanh.","at":{"opt":"left"}},
+        {"title":"Đường ngược chiều","text":"Xe thường không được vào. Xe chữa cháy đang làm nhiệm vụ thì được.","at":{"opt":"entry"}}
+      ],
+      "remember": "Hỏi ba điều: biển cấm gì, cấm xe nào, cấm từ đâu. Cấm rẽ trái không cấm quay đầu.",
+      "simple": "Mỗi hình vẽ một biển. Đề thi có khi đặt hai ba biển ở các nhánh, xét từng nhánh.",
+      "source": "Câu 226, 236, 242; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 10 khoản 1, Điều 15 khoản 4, Điều 27 khoản 4.",
+      "questions": [242,226,236]
+    },
+    {
+      "id": "park",
+      "title": "Dừng xe, đỗ xe",
+      "goal": "Một gạch và hai gạch khác nhau chỗ nào?",
+      "start": {"opt":"both"},
+      "slider": null,
+      "options": {"label":"Tình huống","items":[{"id":"both","label":"Biển hai gạch"},{"id":"only","label":"Hai gạch, biển phụ xe tải"},{"id":"single","label":"Biển một gạch"},{"id":"zebra","label":"Vạch đi bộ, sai chiều"}]},
+      "guess": {"ask":"Biển tròn xanh viền đỏ chỉ có một gạch chéo. Dừng cho khách xuống được không?","options":["Được","Không"],"answer":1,"why":"Một gạch chỉ cấm đỗ, vẫn cho dừng. Hai gạch chéo mới cấm cả dừng lẫn đỗ.","at":{"opt":"single"}},
+      "steps": [
+        {"title":"Hai gạch: cấm cả hai","text":"Không dừng, không đỗ. Biển phụ mũi tên hai đầu: cấm cả trước và sau biển.","at":{"opt":"both"}},
+        {"title":"Biển phụ vẽ xe","text":"Chỉ loại xe đó bị cấm.","at":{"opt":"only"}},
+        {"title":"Một gạch: cấm đỗ","text":"Vẫn được dừng, nhưng phải sát lề bên phải theo chiều đi. Bên trái đường là sai.","at":{"opt":"single"}},
+        {"title":"Không cần biển vẫn cấm","text":"Trên vạch người đi bộ qua đường, dù chỉ mới lấn đầu xe, và bên trái theo chiều đi đều không được dừng, đỗ.","at":{"opt":"zebra"}}
+      ],
+      "remember": "Một gạch cấm đỗ, hai gạch cấm dừng và đỗ. Luôn dừng sát lề phải theo chiều đi.",
+      "simple": "Hình không vẽ hết các nơi cấm dừng, đỗ của luật.",
+      "source": "Câu 225, 227, 228; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 18.",
+      "questions": [225,227,228]
+    },
+    {
+      "id": "pass",
+      "title": "Vượt xe",
+      "goal": "Khi nào được vượt, vượt bên nào?",
+      "start": {"v":0,"opt":"line"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"line","label":"Vạch liền kèm vạch đứt"},{"id":"right","label":"Xe trước rẽ trái"},{"id":"cross","label":"Sắp tới ngã tư"},{"id":"busy","label":"Có xe ngược chiều"}]},
+      "guess": {"ask":"Xe tải phía trước đang rẽ trái. Vượt bên nào?","options":["Bên trái","Bên phải"],"answer":2,"why":"Bên trái là hướng xe tải đang cắt sang. Đây là trường hợp được vượt bên phải.","at":{"v":65,"opt":"right"}},
+      "steps": [
+        {"title":"Nơi đường giao nhau: không vượt","text":"Xe trước chạy chậm cũng phải chờ qua hết ngã tư.","at":{"v":60,"opt":"cross"}},
+        {"title":"Vạch đôi, một liền một đứt","text":"Vạch đứt nằm phía mình thì được cắt qua để vượt. Phía vạch liền thì không.","at":{"v":50,"opt":"line"}},
+        {"title":"Vượt bên phải","text":"Được khi xe trước có tín hiệu rẽ trái hoặc đang rẽ trái.","at":{"v":70,"opt":"right"}},
+        {"title":"Phía trước không trống","text":"Có xe ngược chiều, hay xe trước đang vượt xe khác: đi chậm lại phía sau. Đoàn xe đạp cũng vậy.","at":{"v":40,"opt":"busy"}},
+        {"title":"Báo hiệu rồi mới vượt","text":"Quan sát trước sau, báo bằng đèn hoặc còi, đủ an toàn mới tăng tốc.","at":{"v":85,"opt":"busy"}}
+      ],
+      "remember": "Vượt bên trái, có báo hiệu, đường trống. Bên phải: khi xe trước rẽ trái, hoặc xe chuyên dùng đang làm việc mà không vượt trái được. Không vượt ở nơi giao nhau.",
+      "simple": "Khoảng cách và tốc độ trong hình ngắn hơn thật nhiều. Ngoài đường cần khoảng trống dài hơn hẳn.",
+      "source": "Câu 241; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3 điểm h, Điều 14, Điều 13 khoản 2, Điều 17 khoản 1, Điều 20 khoản 2.",
+      "questions": [241],
+      "ride": "moto"
+    },
+    {
+      "id": "care",
+      "title": "Giảm tốc và chờ",
+      "goal": "Người đi bộ, tàu, xe lùi: chờ ở đâu?",
+      "start": {"v":0,"opt":"walk"},
+      "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
+      "options": {"label":"Tình huống","items":[{"id":"walk","label":"Người đi bộ sang đường"},{"id":"back","label":"Xe trước đang lùi ra"},{"id":"rail","label":"Đường sắt, đèn đỏ","still":true}]},
+      "guess": {"ask":"Xe phía trước đang lùi ra khỏi chỗ đỗ. Bấm còi rồi đi tiếp được không?","options":["Được","Không, giảm tốc và dừng nhường"],"answer":2,"why":"Người đang lùi khó thấy bạn. Dừng lại chờ vài giây là hết nguy hiểm.","at":{"v":30,"opt":"back"}},
+      "steps": [
+        {"title":"Vạch người đi bộ","text":"Có người chờ sang đường: giảm tốc, để họ qua trước.","at":{"v":30,"opt":"walk"}},
+        {"title":"Xe đang lùi","text":"Giảm tốc, dừng lại nhường.","at":{"v":25,"opt":"back"}},
+        {"title":"Đường sắt","text":"Dừng trước vạch dừng. Rào đang dịch chuyển cũng dừng, đừng cố vượt.","at":{"opt":"rail"}}
+      ],
+      "remember": "Đường sắt có đèn đỏ: dừng trước vạch dừng; quá vạch, sát đường ray là sai. Thấy người đi bộ, xe lùi: giảm tốc, nhường.",
+      "simple": "Hình không vẽ xe khác trên đường.",
+      "source": "Câu 249; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 12 khoản 3, Điều 24 khoản 1.",
+      "questions": [249],
+      "ride": "moto"
+    }
+  ],
   "rules": [
     {
       "id": "tt12-2025",

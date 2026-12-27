@@ -535,7 +535,7 @@
         {"title":"Cùng ở đường không ưu tiên","text":"Hai xe ngang nhau, nhường xe đến từ bên phải.","at":{"v":40,"opt":"same"}},
         {"title":"STOP, hay không có xe nào","text":"Biển STOP: phải dừng rồi mới nhường. Biển nhường đường mà đường trống: chỉ cần giảm tốc và đi.","at":{"v":40,"opt":"stop"}}
       ],
-      "remember": "Đường ưu tiên đi trước. Cùng đường: xe rẽ trái nhường xe đi thẳng ngược chiều. Cùng không ưu tiên: nhường bên phải.",
+      "remember": "Đường ưu tiên đi trước. Cùng ở đường ưu tiên: xe rẽ trái nhường xe đi thẳng ngược chiều. Cùng không ưu tiên: nhường bên phải. Gặp STOP: dừng và nhường, kể cả xe ngược chiều đang rẽ trái.",
       "simple": "Vệt xanh trên mặt đường là để dễ thấy, đường thật không kẻ như vậy; ngoài đường bạn phải đọc biển.",
       "source": "Câu 487, 492, 496, 497, 506, 525, 549, 551, 567, 575, 582, 584, 585, 588; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 1, khoản 2.",
       "questions": [525,492,506,575,588,549,582,487,496,551,497,585,567,584]
@@ -547,14 +547,14 @@
       "start": {"v":0,"opt":"three"},
       "slider": {"label":"Cho xe đi","min":0,"max":100,"step":5,"unit":"percent"},
       "options": {"label":"Tình huống","items":[{"id":"three","label":"Ngã tư, ba xe"},{"id":"tee","label":"Ngã ba, có xe rẽ trái"},{"id":"pair","label":"Hai xe đi cùng lúc"}]},
-      "guess": {"ask":"Ngã tư không có biển, xe nào đi đầu tiên?","options":["Xe to nhất","Xe đi thẳng, bên phải không có xe nào","Xe tới từ bên trái"],"answer":2,"why":"Ai cũng phải nhường bên phải. Đi thẳng mà bên phải trống thì không phải nhường ai.","at":{"v":25,"opt":"three"}},
+      "guess": {"ask":"Ngã tư không có biển, xe nào đi đầu tiên?","options":["Xe to nhất","Xe có bên phải trống","Xe tới từ bên trái"],"answer":2,"why":"Ai cũng phải nhường bên phải. Trong hình, xe máy có bên phải trống nên đi trước.","at":{"v":25,"opt":"three"}},
       "steps": [
         {"title":"Tìm xe có bên phải trống","text":"Tưởng tượng ngồi trong từng xe rồi nhìn sang tay phải.","at":{"v":25,"opt":"three"}},
         {"title":"Xe đó đi rồi, xét lại từ đầu","text":"Xe kế tiếp giờ đã trống bên phải. Cứ vậy tới hết.","at":{"v":60,"opt":"three"}},
-        {"title":"Rẽ trái nhường xe ngược chiều","text":"Hai xe ngược chiều không ai ở bên phải ai: xe rẽ trái nhường xe đi thẳng.","at":{"v":60,"opt":"tee"}},
-        {"title":"Không cắt nhau thì đi cùng lúc","text":"Trong hình, xe máy đi thẳng, xe đạp rẽ phải, hai đường không cắt nhau. Câu 534 cũng vậy: xe khách và xe tải cùng rẽ phải nên đi cùng lúc. Câu 533 thì xe khách đi thẳng nên xe tải đi trước.","at":{"v":25,"opt":"pair"}}
+        {"title":"Rẽ trái nhường xe ngược chiều","text":"Hai xe ngược chiều không ai ở bên phải ai: xe rẽ trái nhường xe đi thẳng. Cả hai cùng rẽ trái thì lại xét bên phải (câu 490).","at":{"v":60,"opt":"tee"}},
+        {"title":"Không cắt nhau thì đi cùng lúc","text":"Trong hình, xe máy đi thẳng, xe đạp rẽ phải, hai đường không cắt nhau. Câu 534 cũng vậy: xe khách và xe tải cùng rẽ phải nên đi cùng lúc. Câu 533 thì xe khách đi thẳng nên xe tải đi trước. Câu 520: xe đạp đi thẳng, xe máy rẽ trái, cũng không cắt nhau.","at":{"v":25,"opt":"pair"}}
       ],
-      "remember": "Không biển, không đèn: nhường xe bên phải. Bên phải trống thì đi trước, trừ khi rẽ trái mà có xe ngược chiều: rẽ trái phải nhường.",
+      "remember": "Không biển, không đèn: nhường xe bên phải. Bên phải trống thì đi trước, kể cả khi rẽ trái. Chỉ khi xe ngược chiều đi thẳng hoặc rẽ phải thì xe rẽ trái mới phải nhường.",
       "simple": "Hình coi như các xe tới cùng lúc và đều đi đúng luật.",
       "source": "Câu 490, 520, 533, 534, 568, 583, 589, 593; Luật Trật tự, an toàn giao thông đường bộ 2024, Điều 22 khoản 2, Điều 15 khoản 3.",
       "questions": [490,593,568,534,533,583,589,520]
@@ -662,7 +662,7 @@
       "guess": {"ask":"Gặp biển cấm rẽ trái, xe con có được quay đầu không?","options":["Được","Không"],"answer":1,"why":"Biển cấm rẽ trái chỉ cấm rẽ trái. Muốn cấm quay đầu phải có biển riêng.","at":{"opt":"left"}},
       "steps": [
         {"title":"Biển đứng ở đâu","text":"Biển trước ngã tư nói về hướng rẽ. Biển ở đầu một nhánh, hay sau chỗ rẽ thứ nhất, chỉ cấm vào từ chỗ đó. Biển phụ có mũi tên thì chỉ cấm hướng mũi tên.","at":{"opt":"car"}},
-        {"title":"Biển nói về xe nào","text":"Biển phụ vẽ xe tải thì chỉ xe tải phải theo. Biển cấm ô tô không cấm xe máy. Biển cấm mô tô không cấm xe gắn máy (câu 507). Biển cấm máy kéo không cấm xe tải.","at":{"opt":"truck"}},
+        {"title":"Biển nói về xe nào","text":"Biển phụ vẽ xe tải thì chỉ xe tải phải theo. Biển cấm ô tô không cấm xe máy hai bánh. Biển cấm mô tô không cấm xe gắn máy (câu 507). Biển cấm máy kéo không cấm xe tải.","at":{"opt":"truck"}},
         {"title":"Cấm rẽ trái","text":"Còn được đi thẳng, rẽ phải và quay đầu.","at":{"opt":"left"}},
         {"title":"Biển chỉ đi thẳng","text":"Biển tròn xanh là lệnh. Mũi tên chỉ thẳng: rẽ hay quay đầu ở giao lộ đó đều sai.","at":{"opt":"ahead"}},
         {"title":"Quay đầu","text":"Được phép quay đầu thì chỗ quay cũng không được nằm trên vạch đi bộ qua đường, dù đèn xanh.","at":{"opt":"left"}},
